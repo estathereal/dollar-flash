@@ -1,0 +1,41 @@
+{
+  "tech": {
+    "label": "Tech & AI",
+    "feeds": [
+      {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
+      {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+      {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+      {"name": "Hacker News", "url": "https://hnrss.org/frontpage?points=200"},
+      {"name": "iThome", "url": "https://www.ithome.com.tw/rss"},
+      {"name": "TechNews 科技新報", "url": "https://technews.tw/feed/"}
+    ]
+  },
+  "markets": {
+    "label": "Markets & Macro",
+    "feeds": [
+      {"name": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"},
+      {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"},
+      {"name": "Bloomberg Markets", "url": "https://feeds.bloomberg.com/markets/news.rss"},
+      {"name": "中央社財經", "url": "https://feeds.feedburner.com/rsscna/finance"},
+      {"name": "經濟日報", "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money"}
+    ]
+  },
+  "crypto": {
+    "label": "Crypto",
+    "feeds": [
+      {"name": "Cointelegraph", "url": "https://cointelegraph.com/rss"},
+      {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+      {"name": "區塊客", "url": "https://blockcast.it/feed/"},
+      {"name": "動區動趨", "url": "https://www.blocktempo.com/feed/"}
+    ]
+  },
+  "security": {
+    "label": "Security",
+    "feeds": [
+      {"name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews"},
+      {"name": "The Record", "url": "https://therecord.media/feed"},
+      {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/"},
+      {"name": "iThome 資安", "url": "https://www.ithome.com.tw/rss/security"}
+    ]
+  }
+}
