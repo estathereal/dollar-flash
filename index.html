@@ -849,6 +849,21 @@ document.addEventListener('keydown',function(e){
  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus()}
 });
 route();
+/* Invisible cover download: ?cover=download#/article/<id> downloads the
+   article's 1200x675 cover once on load, with no visible control. */
+(function(){
+ var wants=false;
+ try{wants=new URLSearchParams(location.search).get('cover')==='download'}catch(e){}
+ if(!wants)return;
+ var parts=location.hash.replace(/^#\/?/,'').split('/').filter(function(p){return p!==''});
+ if(parts[0]==='zh')parts.shift();
+ if(parts[0]!=='article'||!parts[1])return;
+ var id;
+ try{id=decodeURIComponent(parts.slice(1).join('/'))}catch(e){return}
+ if(!ARTICLES.some(function(x){return x.id===id}))return;
+ if(document.readyState==='complete')downloadCover(id);
+ else window.addEventListener('load',function(){downloadCover(id)},{once:true});
+})();
 </script>
 </body>
 </html>
