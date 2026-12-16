@@ -195,7 +195,7 @@ footer .bolt{width:6px;height:19px}footer a:hover{color:var(--lime)}
 </div></header>
 <main class="wrap" id="app"></main>
 <footer><div class="wrap" style="display:flex;gap:20px;flex-wrap:wrap;padding:0">
-  <span><b class="brandline"><span>Dollar</span><svg class="bolt" viewBox="0 0 28 90" aria-hidden="true"><path d="M16 0h12L11 47h9L5 90l5-43H0z" fill="#d4f542"/></svg><span>Flash</span></b><span id="foot-tag"> — daily news, collected every morning.</span></span>
+  <span><b class="brandline"><span>Dollar</span><svg class="bolt" viewBox="0 0 28 90" aria-hidden="true"><path d="M16 0h12L11 47h9L5 90l5-43H0z" fill="#d4f542"/></svg><span>Flash</span></b></span>
   <span id="foot-cats"></span>
   <span id="footdate"></span>
 </div></footer>
@@ -859,7 +859,6 @@ var T={
   copyFail:"Copy failed — the text is selected, copy it manually",downloaded:"Cover downloaded",
   previewNote:"If the download does not start, long-press or right-click this cover to save it.",
   newest:"stories · newest first",bio:"Daily news on AI, crypto, macro and US stocks — collected every morning, every cover in the same style.",
-  footTag:" — daily news, collected every morning.",
   justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow"},
  zh:{author:"作者",authors:"作者",storyCount:function(n){return n+" 則新聞"},latest:"最新",stories:"則新聞",more:function(c){return "更多"+c+" →"},by:"作者",
   search:"搜尋",searchAria:"搜尋新聞",results:function(n,q){return "「"+q+"」共有 "+n+" 則結果"},
@@ -869,7 +868,6 @@ var T={
   copyFail:"複製失敗——文字已選取，請手動複製",downloaded:"封面圖已下載",
   previewNote:"如果下載沒有開始，長按或右鍵這張封面圖即可儲存。",
   newest:"則新聞 · 最新在前",bio:"每天早上收集 AI、加密貨幣、宏觀與美股新聞，每張封面都是同一套版式。",
-  footTag:" — 每日新聞，每天早上收集。",
   justIn:"⚡ 快訊",home:"最新",slideLabel:"最新新聞幻燈片"}
 };
 
@@ -948,7 +946,6 @@ function chrome(activeCat){
    +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('ticker').innerHTML='<b>'+t().justIn+'</b><a class="hide" href="'+articleHref(ARTICLES[0].id)+'">'+esc(titleOf(ARTICLES[0]))+'</a><span class="sp"></span><span class="date" id="ettime">'+etNowText()+'</span>';
  if(!etTimer)etTimer=setInterval(function(){var el=document.getElementById('ettime');if(el)el.textContent=etNowText()},30000);
- document.getElementById('foot-tag').textContent=t().footTag;
  document.getElementById('foot-cats').innerHTML=CATS.map(function(c){
    return '<a href="'+catHref(c)+'">'+esc(catName(c))+'</a>'}).join(' · ');
  document.getElementById('footdate').textContent=(lang==='zh'?'更新於 ':'Updated ')+dateOf(ARTICLES[0])+' · ET';
