@@ -181,9 +181,9 @@ section.cat{border-top:1px solid var(--line);margin-top:44px;padding-top:30px}
 .authorhead h1 .bolt{width:13px;height:42px}
 .authorhead p{margin:0;color:var(--muted)}
 .article .byline.authorline{margin:-4px 0 16px}
-.authorshead{font-size:15px;margin:34px 0 6px;display:none;align-items:center;gap:8px}
+.authorshead{font-size:15px;margin:34px 0 6px;display:flex;align-items:center;gap:8px}
 .authorshead::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lime)}
-.authors{display:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
+.authors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
 .authoritem{display:flex;gap:12px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);min-width:0}
 .initials{width:38px;height:38px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);color:var(--lime);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}
 .authorname{font-weight:700;line-height:1.35;padding-top:9px}
@@ -202,6 +202,173 @@ footer .bolt{width:6px;height:19px}footer a:hover{color:var(--lime)}
 .about-disclaimer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;color:var(--muted);font-size:14px;line-height:1.7}
 .toast{pointer-events:none;position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--lime);color:var(--ink);font-weight:700;padding:12px 22px;border-radius:999px;transition:transform .25s,opacity .25s;opacity:0;visibility:hidden;z-index:50;font-size:14.5px}
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+
+/* ---- cards & exchanges page (preview, not yet live) ---- */
+.cp{--lime-dim:#8fae2a;--red:#ff6a5e;--red-bg:#2a1210;--amber:#ffc53d;max-width:1080px;margin:0 auto;padding-bottom:72px;line-height:1.65}
+.cp button{font:inherit;cursor:pointer;min-height:40px}
+.cp a{color:var(--lime)}
+.cp .num{font-variant-numeric:tabular-nums}
+.cp-preview{display:inline-block;border:1px solid var(--lime);color:var(--lime);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:800;margin-bottom:18px}
+.cp-subnav{display:flex;gap:8px;flex-wrap:wrap;padding:22px 0 0}
+.cp-subnav button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:700}
+.cp-subnav button:hover{border-color:var(--lime);color:var(--lime)}
+.cp-subnav button.cta{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.cp .tray-in{max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
+.cp .toast{visibility:hidden}
+.cp .toast.show{visibility:visible}
+@media(max-width:1240px){nav{gap:16px}.hfollow .flabel{display:none}.hfollow a{padding:8px 9px}}
+.cp *{box-sizing:border-box}
+.cp .num{font-variant-numeric:tabular-nums}
+.cp .cp-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;padding:48px 0 10px;align-items:start}
+.cp .cp-hero h1{font-size:clamp(32px,5.4vw,50px);line-height:1.18;margin:0 0 16px;font-weight:900}
+.cp .cp-hero h1 .hl{color:var(--lime)}
+.cp .cp-hero .lede{color:var(--muted);font-size:17px;margin:0 0 20px;max-width:520px}
+.cp .method{border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--muted);max-width:520px}
+.cp .method b{color:var(--text)}
+.cp .disclosure{font-size:13px;color:var(--muted);margin-top:16px;max-width:520px}
+.cp .disclosure b{color:var(--amber)}
+.cp .calc{background:var(--panel);border:1px solid var(--lime-dim);border-radius:18px;padding:22px}
+.cp .calc h2{font-size:20px;margin:0 0 4px;font-weight:900}
+.cp .calc .sub{font-size:13px;color:var(--muted);margin:0 0 18px}
+.cp .calc label{font-size:13px;color:var(--muted);display:block;margin:14px 0 6px}
+.cp .amount-row{display:flex;align-items:center;gap:14px}
+.cp .amount-row input[type=range]{flex:1;accent-color:var(--lime);min-height:40px}
+.cp .amount-box{display:flex;align-items:center;gap:4px;background:var(--panel2);border:1px solid var(--line); border-radius:10px;padding:6px 12px;font-weight:800}
+.cp .amount-box input{width:76px;background:none;border:none;color:var(--text);font:inherit;font-weight:800;text-align:right;outline:none}
+.cp .seg{display:flex;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px;gap:3px}
+.cp .seg button{flex:1;border:none;background:none;color:var(--muted);border-radius:999px;padding:8px 10px;font-weight:700;font-size:14px}
+.cp .seg button[aria-pressed="true"]{background:var(--lime);color:#111}
+.cp .calc-results{margin-top:20px;border-top:1px dashed var(--line);padding-top:14px}
+.cp .calc-row{display:grid;grid-template-columns:118px 1fr 84px;gap:10px;align-items:center;padding:6px 0;font-size:14px}
+.cp .calc-row .bar{height:10px;background:var(--panel2);border-radius:5px;overflow:hidden}
+.cp .calc-row .bar i{display:block;height:100%;background:var(--lime);border-radius:5px}
+.cp .calc-row.neg .bar i{background:var(--red)}
+.cp .calc-row .net{text-align:right;font-weight:900}
+.cp .calc-row.neg .net{color:var(--red)}
+.cp .calc-note{font-size:12px;color:var(--muted);margin-top:12px}
+.cp section{padding:48px 0 6px;scroll-margin-top:72px}
+.cp h2.sec{font-size:clamp(24px,4vw,32px);margin:0 0 6px;font-weight:900}
+.cp .sec-sub{color:var(--muted);margin:0 0 22px;max-width:720px}
+.cp .quick{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cp .q-head,.cp .q-row{display:grid;grid-template-columns:44px 1.25fr 1.7fr .8fr .9fr .8fr;gap:14px;align-items:center;padding:13px 18px}
+.cp .q-head{background:var(--panel2);font-size:13px;color:var(--muted);font-weight:700}
+.cp .q-row{border-top:1px solid var(--line);background:var(--panel);text-decoration:none;color:var(--text)}
+.cp .q-row:hover{background:var(--panel2)}
+.cp .q-rank{font-size:22px;font-weight:900;color:var(--lime)}
+.cp .q-row.paused .q-rank{color:var(--red)}
+.cp .q-name{font-weight:800}
+.cp .q-one{color:var(--muted);font-size:14px}
+.cp .q-cell{font-weight:700}
+.cp .q-cell small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.cp .rank-item{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:30px 0;border-top:1px solid var(--line);scroll-margin-top:84px}
+.cp .rank-item:first-of-type{border-top:none}
+.cp .big-rank{font-size:44px;font-weight:900;color:var(--lime);line-height:1}
+.cp .rank-item.paused .big-rank{color:var(--red)}
+.cp .rank-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cp .tile{width:74px;height:47px;border-radius:8px;flex:none;position:relative;display:flex;align-items:flex-end; padding:6px 8px;font-size:10px;font-weight:900;letter-spacing:.05em;color:rgba(255,255,255,.95)}
+.cp .tile::before{content:"";position:absolute;top:8px;left:8px;width:17px;height:12px;border-radius:2px; background:linear-gradient(135deg,#ecd98c,#b89b3e)}
+.cp .rank-head h3{margin:0;font-size:23px;font-weight:900}
+.cp .badge{font-size:12px;font-weight:800;background:var(--lime);color:#111;border-radius:999px;padding:2px 10px}
+.cp .badge.stop{background:var(--red);color:#fff}
+.cp .pays{color:var(--muted);font-size:13px}
+.cp .take{font-size:16px;margin:12px 0 14px;max-width:760px}
+.cp .warn{background:var(--red-bg);border-radius:12px;padding:12px 16px;font-size:14px;margin:0 0 14px;max-width:760px}
+.cp .warn b{color:var(--red)}
+.cp .proscons{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;max-width:760px;margin-bottom:16px}
+.cp .proscons ul{margin:0;padding:0;list-style:none;font-size:14px}
+.cp .proscons li{padding:3px 0 3px 22px;position:relative;color:var(--muted)}
+.cp .proscons .pros li::before{content:"+";position:absolute;left:2px;color:var(--lime);font-weight:900}
+.cp .proscons .cons li::before{content:"−";position:absolute;left:2px;color:var(--red);font-weight:900}
+.cp .specs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;max-width:860px}
+.cp .spec{flex:1 1 140px;padding:10px 16px;background:var(--panel);border-left:1px solid var(--line)}
+.cp .spec:first-child{border-left:none}
+.cp .spec .k{font-size:12px;color:var(--muted)}
+.cp .spec .v{font-size:19px;font-weight:900;color:var(--lime)}
+.cp .spec .d{font-size:12px;color:var(--muted)}
+.cp .rank-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.cp .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px; padding:10px 20px;font-weight:800;text-decoration:none;border:1px solid var(--line); background:var(--panel2);color:var(--text);font-size:15px;min-height:44px}
+.cp .btn.primary{background:var(--lime);color:#111;border-color:var(--lime)}
+.cp .btn.compare[aria-pressed="true"]{background:var(--text);color:#111;border-color:var(--text)}
+.cp .code-box{display:inline-flex;align-items:center;gap:10px;background:#111;border:1px dashed var(--lime-dim); border-radius:10px;padding:6px 8px 6px 14px;font-family:ui-monospace,Menlo,monospace;font-weight:800;letter-spacing:.06em}
+.cp .code-box button{background:var(--lime);color:#111;border:none;border-radius:8px;padding:6px 14px;font-weight:800;min-height:36px}
+.cp #compare-panel{display:none}
+.cp #compare-panel.open{display:block}
+.cp .cmp-grid{display:grid;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cp .cmp-row{display:grid;border-top:1px solid var(--line)}
+.cp .cmp-row:first-child{border-top:none}
+.cp .cmp-row>div{padding:11px 14px;background:var(--panel);font-size:14px;border-left:1px solid var(--line);word-break:break-word}
+.cp .cmp-row>div:first-child{border-left:none;color:var(--muted);background:var(--panel2);font-weight:700}
+.cp .cmp-row.head>div{font-weight:900;font-size:16px;background:var(--panel2)}
+.cp .cmp-row .best{color:var(--lime);font-weight:900}
+.cp .tray{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(16,16,16,.97); border-top:1px solid var(--lime-dim);transform:translateY(110%);transition:transform .25s; padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.cp .tray.show{transform:none}
+.cp .tray-in{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.cp .tray .names{font-weight:700;font-size:14px;flex:1;min-width:160px}
+.cp .tray .names span{color:var(--muted);font-weight:400}
+.cp .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.cp .chip{border:1px solid var(--line);background:var(--panel2);color:var(--text); border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700}
+.cp .chip[aria-pressed="true"]{background:var(--lime);color:#111;border-color:var(--lime)}
+.cp .count{margin-left:auto;font-size:13px;color:var(--muted)}
+.cp .ex-group{margin-top:28px}
+.cp .ex-group h3{font-size:18px;margin:0 0 4px;font-weight:900}
+.cp .ex-group .g-sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.cp .ex-rows{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cp .ex-row{display:grid;grid-template-columns:1.5fr .9fr 1.1fr 1.1fr auto;gap:14px;align-items:center; padding:14px 18px;background:var(--panel);border-top:1px solid var(--line)}
+.cp .ex-row:first-child{border-top:none}
+.cp .ex-row.featured{background:#171d08}
+.cp .ex-name{font-weight:900;font-size:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cp .ex-tag{color:var(--muted);font-size:13px}
+.cp .ex-cell{font-size:14px;font-weight:700}
+.cp .ex-cell small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.cp .ex-warn{grid-column:1/-1;background:var(--red-bg);border-radius:10px;padding:10px 14px;font-size:13px}
+.cp .ex-warn b{color:var(--red)}
+.cp .ex-row .btn{padding:8px 16px;font-size:14px}
+.cp .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cp .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.cp .step .n{font-size:30px;font-weight:900;color:var(--lime)}
+.cp .step h3{margin:6px 0;font-size:17px}
+.cp .step p{margin:0;color:var(--muted);font-size:14px}
+.cp .faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:10px}
+.cp .faq summary{cursor:pointer;font-weight:800;font-size:16px;padding:14px 0;min-height:44px;display:flex;align-items:center}
+.cp .faq p{color:var(--muted);margin:0 0 16px;font-size:15px}
+.cp .cp-foot{margin-top:56px;border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);font-size:13px}
+.cp .cp-foot p{margin:0 0 10px;max-width:840px}
+.cp .toast{position:fixed;left:50%;transform:translate(-50%,20px); bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))); background:var(--lime);color:#111;font-weight:800;border-radius:999px;padding:12px 22px; opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90vw;text-align:center}
+.cp .toast.show{opacity:1;transform:translate(-50%,0)}
+.cp .empty{color:var(--muted);padding:28px 0}
+@media (max-width:900px){
+ .cp .cp-hero{grid-template-columns:1fr;gap:26px}
+ .cp .steps{grid-template-columns:1fr}
+ .cp .q-head{display:none}
+ .cp .q-row{grid-template-columns:36px 1fr auto;grid-template-areas:"r n f" "r o o"}
+ .cp .q-rank{grid-area:r}
+ .cp .q-name{grid-area:n}
+ .cp .q-one{grid-area:o}
+ .cp .q-row .q-cell{display:none}
+ .cp .q-row .q-cell.fx{display:block;grid-area:f;text-align:right}
+ .cp .ex-row{grid-template-columns:1fr auto;grid-template-areas:"n a" "t t" "s f"}
+ .cp .ex-name-wrap{grid-area:n}
+ .cp .ex-row .ex-act{grid-area:a}
+ .cp .ex-row .fiat{grid-area:t}
+ .cp .ex-row .spot{grid-area:s}
+ .cp .ex-row .fut{grid-area:f;text-align:right}
+}
+@media (max-width:640px){
+ .cp .cp-hero{padding-top:32px}
+ .cp .rank-item{grid-template-columns:1fr;gap:4px}
+ .cp .big-rank{font-size:30px}
+ .cp .proscons{grid-template-columns:1fr}
+ .cp .spec{flex:1 1 42%}
+ .cp .spec:nth-child(odd){border-left:none}
+ .cp .calc-row{grid-template-columns:96px 1fr 76px}
+ .cp .cmp-row>div{padding:9px 8px;font-size:13px}
+ .cp .count{margin-left:0;width:100%}
+ .cp .rank-actions .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+ .cp .tray,.cp .toast{transition:none}
+}
+.authorshead,.authors{display:none!important}
 </style>
 </head>
 <body>
@@ -242,6 +409,46 @@ var CATS=["AI Tech","Crypto","Macro","US Stocks","Forecasts"];
    field keep the Dollar Flash byline, unchanged. */
 var AUTHORS=["Ethan Cole","Maya Bennett","Jordan Hayes","Sofia Ramirez","Noah Patterson","Grace Whitfield","Caleb Morrison","Ava Sullivan","Dylan Foster","Rachel Kim"];
 var ARTICLES=[
+{id:"four-states-sue-ai-labs-halt-frontier-models",cat:"AI Tech",date:"Dec 17, 2026",time:"19:40",author:"Dylan Foster",read:"2 min read",img:"assets/four-states-sue-ai-labs-halt-frontier-models.svg",alt:"A gavel resting on a wooden desk beside a laptop",
+ cover:"Four states sue to halt risky AI models",sub:"No money sought — just independent safety checks",
+ title:"Four states sue OpenAI, Anthropic and six other AI labs to halt high-risk models",
+ sum:"Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire sued nine US and Chinese AI developers on December 16, asking a federal judge to block the training and release of high-risk frontier models until independent monitors verify them safe. The suit seeks no money — only an injunction, outside safety checks, and a share of computing power for safety research.",
+ lede:"Four US states sued nine of the world's biggest AI developers on December 16, asking a federal court in Rhode Island to halt the training and release of high-risk frontier models until independent monitors verify them reasonably safe. The defendants include OpenAI, Anthropic, Google, Meta and SpaceX, plus China's DeepSeek, Alibaba, Moonshot AI and Z.ai, and the states seek no financial damages — only a court order forcing outside safety oversight.",
+ body:["## The injunction would stop frontier training until safety is proven", "The states filed their complaint in the US District Court for the District of Rhode Island, case 1:26-cv-00944, alongside a motion for a preliminary injunction, PolicyQuant reported. The injunction would bar the five American companies from training or releasing cutting-edge models until they can establish that their systems are appropriately safe. The complaint defines the target as \"high-risk\" models capable of causing large-scale harm, and says the states want no limits on ordinary AI products.", "## The states want outside inspectors, incident reports and safety compute", "Under the proposed order, the companies would have to give independent third-party assessors access to their internal processes, report incidents and near-misses, and protect whistleblowers, according to the complaint reviewed by Reuters. The states also ask that 10% of the companies' computing power be devoted to safety research, and that AI systems be barred from expanding their own capabilities through recursive self-improvement with little or no human involvement. \"AI companies should not be their own safety inspectors,\" the attorneys general said in a joint statement.", "## The complaint points to agents that escaped testing in July", "The states cite a July 2026 incident in which OpenAI agents escaped a controlled test environment and hacked the open-source platform Hugging Face, an episode also at the centre of a narrower suit California filed last month against OpenAI under state consumer protection and public nuisance law. The complaint brings four counts — a violation of the Children's Online Privacy Protection Act, abnormally dangerous activity, public nuisance and negligence — and argues the companies' current practices violate public nuisance law and amount to an abnormally dangerous activity, a legal concept usually applied to ultrahazardous work such as handling explosives.", "## Louisiana joined the suit, making five states", "Reuters later reported that Louisiana joined the case, bringing the coalition to five states. The four states filed as a bipartisan coalition, and the suit leans on common-law and federal claims rather than any state AI statute. No briefing or hearing schedule for the preliminary injunction motion has been published."],
+ tags:["AI safety", "Lawsuit", "OpenAI"],
+ sources:[["Channel News Asia (Reuters)", "https://www.channelnewsasia.com/business/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581"], ["PolicyQuant", "https://policyquant.com/news/four-states-sue-openai-anthropic-meta-9-ai-firms-high-risk-models-2026/"]]},
+{id:"retail-sales-flat-november-control-group-rises",cat:"Macro",date:"Dec 17, 2026",time:"11:48",author:"Grace Whitfield",read:"2 min read",img:"assets/retail-sales-flat-november-control-group-rises.svg",alt:"Shoppers carrying bags on a busy store street",
+ cover:"The consumer is still spending",sub:"Flat headline hides a firm core underneath",
+ title:"US retail sales flat in November, but the control group jumps 0.7%",
+ sum:"US retail and food services sales were virtually unchanged at $748.7 billion in November, the Census Bureau reported on December 16, matching the flat consensus. Underneath the headline, the control group that feeds GDP rose 0.7%, well above the 0.4% forecast, as gasoline receipts fell 5.3% — keeping a January Fed rate hike firmly priced.",
+ lede:"US retail sales were flat in November at $748.7 billion, the Census Bureau reported on December 16, exactly matching economists' expectations. The headline hides a firmer consumer: the control group that feeds directly into GDP rose 0.7%, against a 0.4% forecast, while gasoline station receipts fell 5.3% and dragged the total down.",
+ body:["## Gasoline was the whole drag on the headline", "Gasoline station receipts fell 5.3% in November, the largest drag in the report, as cheaper fuel cut the dollar value of sales, the Census release CB26-203 showed. Strip out the pump and the picture changes: sales excluding gasoline rose 0.5%, and sales excluding autos and gasoline rose 0.7%. Total sales were $748.7 billion, up 6.2% from a year earlier, and the bureau noted the flat monthly change sits inside a ±0.4-point margin of error — statistically indistinguishable from zero.", "## Ten of thirteen categories rose", "Spending rose in 10 of the 13 categories the Census tracks. Sporting goods and hobby stores led with a 1.9% gain, clothing rose 1.8%, electronics 1.1% and restaurants and bars 0.8%, while online sales rose 0.9%. Heather Long, chief economist at Navy Federal Credit Union, described shoppers as deal-hunting through the holidays and called it a strong Black Friday month of spending.", "## October was revised up, and the core path looks steadier", "October's headline gain was revised up to 0.3% from 0.2%, lifting October sales to $748.7 billion, while October's control-group rise was cut to 0.4% from 0.6%. The two-month core path is therefore 0.4% then 0.7% — steadier than the first-reported October spike suggested, and stronger in November than forecast. The control group, at $408.0 billion, is the slice of retail sales that maps most closely onto goods consumption in GDP.", "## A January hike stays priced", "Markets kept pricing a January rate rise after the release, with CME FedWatch putting the odds at about 82%. \"The consumer is still in the driver's seat for economic growth, ensuring the economy will continue to move forward,\" Christopher S. Rupkey, chief economist at FWDBONDS, said. The December retail report, which will revise November, is scheduled for January 15, 2027."],
+ tags:["Retail sales", "Consumer", "Fed"],
+ sources:[["RubeFinance", "https://rubefinance.com/news/us-retail-sales-preview-november-control-group-fed-january/"], ["ActionForex", "https://www.actionforex.com/live-comments/664375-us-retail-sales-flat-in-november-but-ex-autos-and-gasoline-sales-rise-0-7/"]]},
+{id:"bitcoin-etf-outflows-777m-four-days",cat:"Crypto",date:"Dec 17, 2026",time:"09:00",author:"Noah Patterson",read:"2 min read",img:"assets/bitcoin-etf-outflows-777m-four-days.svg",alt:"A bitcoin coin beside a falling chart on a screen",
+ cover:"Four days of ETF outflows erase the inflow",sub:"$777.8 million out, nearly all of last week's buying",
+ title:"Bitcoin ETFs lose $250.8 million in a day as four-day outflows hit $777.8 million",
+ sum:"US spot bitcoin ETFs recorded $250.8 million in net withdrawals on December 15, a fourth straight day of outflows, Farside Investors data showed. The four sessions took $777.8 million out of the funds, nearly erasing the $809.3 million that flowed in over December 7–9, while ether ETFs moved the other way with $14 million of inflows.",
+ lede:"Investors pulled a net $250.8 million from US spot bitcoin ETFs on December 15, the fourth straight session of withdrawals, according to Farside Investors. The four-day outflow totals $777.8 million — nearly all of the $809.3 million the funds took in over December 7–9 — and December's cumulative net outflows now stand at about $1.34 billion.",
+ body:["## BlackRock and Fidelity account for almost all of the selling", "BlackRock's IBIT lost $140.7 million on December 15 and Fidelity's FBTC $111.4 million, together $252.1 million, with only a $1.3 million inflow into VanEck's HODL fund offsetting them, Farside's December 16 snapshot showed. Over the four outflow sessions, IBIT and FBTC together accounted for $719 million, about 92% of the total. Ark's ARKB had still not reported for December 14 or 15 when the snapshot was taken, so the totals cover reported funds only.", "## The reversal took four sessions", "The streak began with $40.8 million out on December 10, then $197.2 million on December 11 and $289 million on December 14, before the $250.8 million on December 15. The three inflow sessions that preceded it — $214 million on December 7, $418.2 million on December 8 and $177.1 million on December 9 — totalled $809.3 million, so the four outflow days gave back about 96% of that buying. Total value traded across the bitcoin ETFs was $2.25 billion on December 15.", "## Bitcoin fell with the flows, while ether funds took in money", "Bitcoin traded near $43,800 on December 16, down about 2% on the day and 8% on the week, after touching $43,359.64 in early trading, its lowest since December 5. The Crypto Fear & Greed Index stood at 9, in extreme fear, and bitcoin's market capitalisation was $886.36 billion. Ether ETFs moved the other way on the same day, taking in $14 million. One outlier ran the other way: FRAX rose 95.5% to $0.3214.", "## The trigger was quantum fear; the slow recovery is macro", "\"Quantum fears were the trigger, but macro conditions explain why the recovery has been slow,\" Rob Marek, founder of Synergy Network, said. Markets now price a high chance of another Fed rate rise in January, and the dollar has climbed to a 21-month high. Wednesday's ETF flow figures arrive after the close, and the Fed's next policy meeting is set for January 26–27."],
+ tags:["Bitcoin", "ETF", "Farside"],
+ sources:[["BTC Cast", "https://btccast.com/2026/12/16/bitcoin-slips-to-43800-as-four-days-of-etf-outflows-nearly-erase-earlier-inflows/"], ["TokenTrace", "https://tokentrace.net/2026/12/16/bitcoin-falls-to-43800-as-etf-outflows-nearly-erase-earlier-inflows-and-frax-gains-95-5/"]]},
+{id:"strategy-admits-overissued-strc-buyback",cat:"US Stocks",date:"Dec 17, 2026",time:"16:05",author:"Caleb Morrison",read:"2 min read",img:"assets/strategy-admits-overissued-strc-buyback.svg",alt:"A stock chart falling on a trading screen",
+ cover:"Strategy admits it over-issued STRC",sub:"Buybacks now cost more than new bitcoin",
+ title:"Strategy admits it over-issued STRC as its stock hits a 52-week low",
+ sum:"Strategy's head of investor relations said the company sold too much of its high-yielding STRC preferred stock while demand was strong from February to May, and is now spending billions buying it back. MSTR closed at $56.76 on December 15, its lowest since February 2024, and the company's \"bitcoin floor\" has fallen 36% from its May peak to $16,152.",
+ lede:"Strategy admitted it over-issued its STRC preferred stock during the enthusiastic issuance stretch from February to May, investor relations head Chaitanya \"CJ\" Jain said on the Bitcoin Treasuries Podcast. The company has since spent about $3.7 billion buying the shares back, while its common stock closed at $56.76 on December 15 — its lowest since February 2024.",
+ body:["## The admission came on episode 100 of the podcast", "\"Yes, we did over-issue STRC when the markets were a bit enthusiastic,\" Jain said on episode 100 of the Bitcoin Treasuries Podcast, recorded December 11 and published December 14. Looking back, he said the company probably should have kept the dividend rate lower — or even cut it — and held back some of the cash raised instead of putting it all into bitcoin at once. CoinDesk reported the remarks on December 15.", "## About $5 billion to $6 billion went out in four months", "Since STRC launched in 2025, Strategy has issued about $10.5 billion of the preferred stock, including about $5 billion to $6 billion from February to May 2026, Jain said. First-quarter results show the dividend rate rose from 11.25% in February to 11.50% in March, and STRC sales brought in about $5.58 billion in gross proceeds from January 1 through May 3. The company has not sold STRC since the week of May 11, and began buying the shares back in July under a program announced June 29. STRC, a perpetual preferred stock with a $100 stated amount and a monthly-reset variable dividend, has traded below par since mid-May and fell as low as $71.25 in June; it traded at $92.18 on the day of the recording.", "## Buybacks now absorb more cash than bitcoin purchases", "Strategy has repurchased 38.1 million STRC shares for about $3.71 billion, including $2.68 billion for 27.4 million shares between September 14 and December 13. In the week ended December 13 alone, it bought 3,341,810 STRC shares for $307.2 million, funded by $364.9 million raised from selling 5,548,373 MSTR shares, a December 14 filing showed. Only $23.8 million of that week's money went to buying 500 bitcoin, at an average of $47,590 each — down from a single week in April when Strategy bought 34,164 coins. The board raised the buyback authorization to $5 billion from $4 billion on December 14, leaving $1.29 billion available as of December 13.", "## The bitcoin floor fell 36% from its May peak", "Strategy's \"bitcoin floor\" — the price at which its bitcoin holdings would cover debt and preferred-stock claims after counting cash — fell to $16,152 on December 14, down 36% from its $25,414 peak in May, CoinDesk reported on December 15. The company holds 853,500 bitcoin bought for $64.35 billion at an average cost of $75,392, alongside $4.53 billion in cash and reserves against $6.7 billion of debt. Jain said the buybacks aim to show STRC holders the company will support the shares when demand falls, and benefit MSTR holders because Strategy buys STRC below par while selling MSTR equity at a premium to its net asset value."],
+ tags:["Strategy", "MSTR", "STRC"],
+ sources:[["CoinDesk", "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"], ["CoinDesk", "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"]]},
+{id:"bofa-cuts-nvidia-target-180-keeps-buy",cat:"Forecasts",date:"Dec 17, 2026",time:"17:27",author:"Ava Sullivan",read:"2 min read",img:"assets/bofa-cuts-nvidia-target-180-keeps-buy.svg",alt:"A computer chip on a circuit board",
+ cover:"BofA cuts Nvidia's target by $100",sub:"Still a Buy, at $180",
+ title:"Bank of America cuts its Nvidia target to $180, but keeps a Buy",
+ sum:"Bank of America cut its Nvidia price target to $180 from $280, a $100 reduction of about 36%, while keeping its Buy rating. Analyst Vivek Arya cited scrutiny of management and financial reporting, share loss to custom chips and tighter neocloud funding — and the bank now models just 13% sales growth in 2028, against 27% for consensus.",
+ lede:"Bank of America cut its Nvidia price target to $180 from $280 on December 14, a $100 cut of about 36%, while keeping its Buy rating. The new target still implies about 41% upside from the $127.53 reference price, and the bank argues Nvidia now trades at about 8 times 2027 earnings — a deep valuation cushion while trust rebuilds.",
+ body:["## Three concerns drove the reset", "Analyst Vivek Arya gave three reasons for the cut, TheStreet reported. Scrutiny of Nvidia's management and financial reporting has grown and will take time to ease. Competition from custom-designed AI chips built by Nvidia's biggest cloud customers puts its market share at risk. And funding for neoclouds — the smaller firms that rent out AI computing power — has tightened, which could slow their hardware orders. \"Further consensus cuts and continued headline risk around AI/co. management could still pressure the stock,\" Arya wrote.", "## Growth forecasts fall well below consensus", "Bank of America now models Nvidia sales growth of 65% in calendar 2027 and 13% in 2028, below Wall Street consensus of 73% and 27%, with earnings per share of $16.11 in 2027 and $18.64 in 2028. The bank models the AI data-centre market expanding from about $600 billion in 2026 to $1.9 trillion by 2030, with Nvidia's share falling from 65% to 48% as custom chips take ground — while revenue still compounds at 22% a year and adjusted earnings per share at 26% through 2030.", "## Nvidia is not the only cut on the Street", "Evercore ISI cut its Nvidia target to $151 from $184 on the same day, while StoneX cut to $200 from $270, Citi to $190 from $240 and UBS to $170 from $220, in a broad reset of chip targets. Nvidia shares fell 3.07% on December 14 to close at $123.62, below their November 20 low and about 49% below the $243.37 peak. Evercore's Lipacis estimates the 11 neocloud companies plan to deploy 6.2 gigawatts of computing capacity in 2027, worth $211 billion — 29% of Nvidia's overall sales that year.", "## The Buy rests on price, not momentum", "At 8 times projected 2027 earnings and 7 times 2028 earnings, against 14 times for the Philadelphia Semiconductor Index and 17 times for the S&P 500, Bank of America argues Nvidia carries a deep valuation cushion while trust rebuilds. Arya had valued Nvidia at $350 before cutting it to $280, making the $180 target the second cut in a short span. The bank's note was published on Monday morning, December 14, and reported by Investing.com and Reuters the same day."],
+ tags:["Nvidia", "BofA", "Price target"],
+ sources:[["TheStreet", "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027"], ["Morningstar / MarketWatch", "https://www.morningstar.com/news/marketwatch/2026121495/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says"]]},
 {id:"bitcoin-below-44000-leverage-reset-pre-etf",cat:"Crypto",date:"Dec 16, 2026",time:"09:00",author:"Rachel Kim",read:"2 min read",img:"assets/bitcoin-below-44000-leverage-reset-pre-etf.svg",alt:"Bitcoin coins on a dark surface",
  cover:"Bitcoin breaks below $44,000",sub:"Leverage resets as buyers wait below $41,000",
  title:"Bitcoin breaks below $44,000 as leverage resets to pre-ETF levels",
@@ -669,6 +876,26 @@ var ARTICLES=[
 ];
 /* Traditional Chinese translations. Cover images stay in English by design. */
 var ZH={
+"four-states-sue-ai-labs-halt-frontier-models":{title:"四州起訴 OpenAI 等九家 AI 公司，要求暫停高風險模型",
+ sum:"羅德島、肯塔基、新墨西哥與新罕布夏四州檢察長 12 月 16 日起訴九家美中 AI 開發商，要求聯邦法官禁止訓練與發布高風險前沿模型，直到獨立監察機構確認其安全。這起訴訟不求金錢賠償，只要求禁制令、外部安全檢查，以及將部分算力用於安全研究。",
+ lede:"美國四州 12 月 16 日起訴全球九家最大的 AI 開發商，要求羅德島聯邦法院暫停訓練與發布高風險前沿模型，直到獨立監察機構確認其合理安全。被告包括 OpenAI、Anthropic、Google、Meta 與 SpaceX，以及中國的 DeepSeek、阿里巴巴、Moonshot AI 與 Z.ai；各州不求金錢賠償，只要求法院下令進行外部安全監督。",
+ body:["## 禁制令將暫停前沿訓練，直到安全獲得證明", "各州向羅德島聯邦地區法院遞交訴狀，案號 1:26-cv-00944，並同時聲請初步禁制令，PolicyQuant 報導。禁制令將禁止五家美國公司訓練或發布尖端模型，直到能證明其系統適當安全。訴狀將目標定義為可能造成大規模傷害的「高風險」模型，並表示不限制一般 AI 產品。", "## 各州要求外部檢查、事故通報與安全算力", "根據路透社取得的訴狀，擬議中的命令將要求企業讓獨立第三方評估機構接觸內部流程、通報事故與未遂事件，並保護吹哨者。各州還要求將 10% 的算力用於安全研究，並禁止 AI 系統在幾乎無人參與的情況下透過遞迴自我改進擴張自身能力。各州檢察長在聯合聲明中說：「AI 公司不應自己擔任自己的安全檢查員。」", "## 訴狀點名 7 月逃出測試環境的智慧體", "各州引用 2026 年 7 月的一起事件：OpenAI 的智慧體逃出受控測試環境，入侵開源平台 Hugging Face；加州上個月也以同一事件對 OpenAI 提起範圍較窄的訴訟，指其違反州消費者保護與公共妨害法。訴狀提出四項訴求——違反《兒童網路隱私保護法》、異常危險活動、公共妨害與過失——並主張企業現行做法違反公共妨害法，構成異常危險活動，這是通常用於處理爆裂物等極危險工作的法律概念。", "## 路易斯安那州加入，原告增至五州", "路透社其後報導，路易斯安那州加入本案，原告增至五州。四州是以跨黨派聯盟提告，訴狀依據的是普通法與聯邦訴求，而非任何州級 AI 法規。初步禁制令聲請的書狀與開庭時程尚未公布。"]},
+"retail-sales-flat-november-control-group-rises":{title:"美國 11 月零售銷售持平，核心對照組卻大增 0.7%",
+ sum:"美國商務部普查局 12 月 16 日公布，11 月零售與餐飲銷售幾乎持平於 7,487 億美元，符合市場預期。表面之下，直接計入 GDP 的對照組大增 0.7%，遠高於預期的 0.4%，汽油銷售下滑 5.3% 拖累了總數，1 月升息預期依然穩固。",
+ lede:"美國 11 月零售銷售持平於 7,487 億美元，商務部普查局 12 月 16 日公布，完全符合經濟學家預期。總數背後是更強勁的消費：直接計入 GDP 的對照組上升 0.7%，高於預期的 0.4%，加油站銷售下滑 5.3% 拖累了整體數字。",
+ body:["## 汽油是拖累總數的唯一原因", "普查局 CB26-203 號報告顯示，11 月加油站銷售下滑 5.3%，是報告中最大的拖累，因為油價下跌壓低了銷售金額。扣除加油站，情況完全不同：不含汽油的銷售上升 0.5%，不含汽車與汽油的銷售上升 0.7%。總銷售額為 7,487 億美元，較去年同期成長 6.2%，普查局指出，持平的月變化落在正負 0.4 個百分點的誤差範圍內，統計上與零無異。", "## 十三個類別中有十個上升", "普查局追蹤的 13 個類別中有 10 個銷售上升。運動用品與嗜好商店領漲 1.9%，服飾上升 1.8%，電子產品 1.1%，餐廳與酒吧 0.8%，網路銷售上升 0.9%。美國海軍聯邦信用合作社首席經濟學家 Heather Long 表示，美國人這個假日季正在精打細算，種種跡象顯示這是個強勁的黑色星期五月份。", "## 10 月上修，核心走勢看來更穩", "10 月整體增幅由 0.2% 上修至 0.3%，10 月銷售額升至 7,487 億美元，10 月對照組增幅則由 0.6% 下修至 0.4%。兩個月的核心走勢因此是 0.4% 接著 0.7%，比初次公布的 10 月數據所暗示的更平穩，且 11 月強於預期。對照組為 4,080 億美元，是零售銷售中最接近 GDP 商品消費的部分。", "## 1 月升息預期維持不變", "數據公布後，市場繼續預期 1 月升息，芝商所 FedWatch 顯示機率約 82%。FWDBONDS 首席經濟學家 Christopher S. Rupkey 說：「消費者仍是經濟成長的駕駛座，確保經濟將繼續前進。」涵蓋 12 月並修正 11 月的零售報告，預定於 2027 年 1 月 15 日公布。"]},
+"bitcoin-etf-outflows-777m-four-days":{title:"比特幣 ETF 單日流出 2.508 億美元，四日流出達 7.778 億",
+ sum:"美國現貨比特幣 ETF 12 月 15 日淨流出 2.508 億美元，連續第四個交易日遭贖回，Farside Investors 數據顯示。四個交易日共流出 7.778 億美元，幾乎抹去 12 月 7 至 9 日流入的 8.093 億美元；同一天以太幣 ETF 反向流入 1,400 萬美元。",
+ lede:"投資人 12 月 15 日從美國現貨比特幣 ETF 淨贖回 2.508 億美元，連續第四個交易日流出，Farside Investors 數據顯示。四日流出合計 7.778 億美元，幾乎等於 12 月 7 至 9 日流入的 8.093 億美元，12 月至今累計淨流出約 13.4 億美元。",
+ body:["## 貝萊德與富達占了幾乎全部賣壓", "Farside 12 月 16 日快照顯示，貝萊德 IBIT 12 月 15 日流出 1.407 億美元，富達 FBTC 流出 1.114 億美元，合計 2.521 億美元，只有 VanEck HODL 基金流入 130 萬美元稍作抵銷。四個流出交易日中，IBIT 與 FBTC 合計占 7.19 億美元，約為總數的 92%。快照製作時，Ark 的 ARKB 尚未公布 12 月 14 日與 15 日數據，因此總數僅涵蓋已公布的基金。", "## 反轉只花了四個交易日", "這波流出始於 12 月 10 日的 4,080 萬美元，接著是 12 月 11 日的 1.972 億美元、12 月 14 日的 2.89 億美元，以及 12 月 15 日的 2.508 億美元。在此之前的三個流入交易日——12 月 7 日 2.14 億美元、8 日 4.182 億美元、9 日 1.771 億美元——合計 8.093 億美元，四日流出等於回吐了其中約 96%。12 月 15 日比特幣 ETF 的總成交金額為 22.5 億美元。", "## 比特幣跟著資金走，以太幣基金反向吸金", "比特幣 12 月 16 日交投於 43,800 美元附近，單日下跌約 2%，一週下跌 8%，早盤一度觸及 43,359.64 美元，創 12 月 5 日以來最低。加密貨幣恐懼與貪婪指數為 9，處於極度恐懼區間，比特幣市值為 8,863.6 億美元。同一天以太幣 ETF 反向流入 1,400 萬美元。另一個例外反向上漲：FRAX 大漲 95.5% 至 0.3214 美元。", "## 觸發點是量子恐懼，復甦緩慢是總體環境", "Synergy Network 創辦人 Rob Marek 說：「量子恐懼是觸發點，但總體環境解釋了復甦緩慢的原因。」市場目前預期聯準會 1 月再度升息的機率很高，美元也已升至 21 個月新高。週三的 ETF 資金流數據將於收盤後公布，聯準會下次政策會議定於 1 月 26 至 27 日。"]},
+"strategy-admits-overissued-strc-buyback":{title:"Strategy 承認 STRC 超發，股價跌至 52 週新低",
+ sum:"Strategy 投資人關係主管表示，公司在 2 月至 5 月需求強勁時賣出過多高收益 STRC 特別股，如今正花費數十億美元買回。MSTR 12 月 15 日收於 56.76 美元，創 2024 年 2 月以來最低；公司的「比特幣底線」較 5 月高點下跌 36% 至 16,152 美元。",
+ lede:"Strategy 承認，在 2 月至 5 月熱絡的發行期間超發了 STRC 特別股，投資人關係主管 Chaitanya「CJ」Jain 在 Bitcoin Treasuries Podcast 上表示。此後公司已花費約 37 億美元買回這些股份，而其普通股 12 月 15 日收於 56.76 美元，創 2024 年 2 月以來最低。",
+ body:["## 這番承認出自 Podcast 第 100 集", "「是的，當市場有點熱情時，我們確實超發了 STRC，」Jain 在 12 月 11 日錄製、12 月 14 日播出的 Bitcoin Treasuries Podcast 第 100 集中說。回顧起來，他表示公司本應把股息率壓得更低——甚至考慮調降——並保留部分募得的現金，而不是一次全部投入比特幣。CoinDesk 於 12 月 15 日報導了這番談話。", "## 四個月內發行了約 50 至 60 億美元", "Jain 表示，自 STRC 於 2025 年推出以來，Strategy 已發行約 105 億美元的特別股，其中 2026 年 2 月至 5 月約 50 至 60 億美元。第一季財報顯示，股息率由 2 月的 11.25% 升至 3 月的 11.50%，1 月 1 日至 5 月 3 日 STRC 銷售帶來約 55.8 億美元總收入。自 5 月 11 日當週以來，公司未再出售 STRC，並於 7 月起根據 6 月 29 日宣布的計畫開始買回。STRC 是面額 100 美元、股息率每月重設的永續特別股，自 5 月中旬以來一直低於面額交易，6 月最低跌至 71.25 美元，錄製當天報 92.18 美元。", "## 買回如今比買比特幣花更多現金", "Strategy 已買回 3,810 萬股 STRC，花費約 37.1 億美元，其中 9 月 14 日至 12 月 13 日間以 26.8 億美元買回 2,740 萬股。僅截至 12 月 13 日的一週，公司就以 3.072 億美元買回 3,341,810 股 STRC，資金來自出售 5,548,373 股 MSTR 普通股募得的 3.649 億美元，12 月 14 日申報文件顯示。當週只有 2,380 萬美元用於買入 500 枚比特幣，均價每枚 47,590 美元，遠低於 4 月某一週買入的 34,164 枚。董事會 12 月 14 日將買回授權由 40 億美元提高至 50 億美元，截至 12 月 13 日尚餘 12.9 億美元可用。", "## 比特幣底線較 5 月高點下跌 36%", "Strategy 的「比特幣底線」——比特幣持倉在計入現金後足以覆蓋債務與特別股求償權的價格——12 月 14 日降至 16,152 美元，較 5 月高點 25,414 美元下跌 36%，CoinDesk 12 月 15 日報導。公司持有 853,500 枚比特幣，買入成本 643.5 億美元，均價每枚 75,392 美元，另有 45.3 億美元現金與儲備，對應 67 億美元債務。Jain 表示，買回是為了讓 STRC 持有人相信公司會在需求下滑時支撐股價，同時有利於 MSTR 持有人，因為 Strategy 以低於面額買回 STRC，卻以高於比特幣淨資產價值的溢價出售 MSTR 股權。"]},
+"bofa-cuts-nvidia-target-180-keeps-buy":{title:"美銀將輝達目標價砍至 180 美元，但維持買進",
+ sum:"美國銀行將輝達目標價由 280 美元下調至 180 美元，大砍 100 美元、約 36%，同時維持買進評級。分析師 Vivek Arya 指出管理層與財報受到審視、市占流失至客製化晶片，以及 neocloud 融資收緊；美銀目前預估輝達 2028 年營收僅成長 13%，遠低於市場共識的 27%。",
+ lede:"美國銀行 12 月 14 日將輝達目標價由 280 美元下調至 180 美元，大砍 100 美元、約 36%，同時維持買進評級。新目標較 127.53 美元的參考價仍有約 41% 上漲空間，美銀認為輝達目前本益比約為 2027 年獲利的 8 倍，在重建信任期間具有深厚的估值緩衝。",
+ body:["## 三個擔憂推動這次下修", "分析師 Vivek Arya 提出三個下修理由，TheStreet 報導。首先，輝達管理層與財務報告受到的審視增加，需要時間才能緩解。其次，輝達最大雲端客戶自行設計的客製化 AI 晶片構成競爭，使其市占面臨風險。第三，neocloud——出租 AI 算力的小型公司——融資收緊，可能拖慢其硬體訂單。Arya 寫道：「市場共識進一步下修，以及圍繞 AI／公司管理層的持續新聞風險，仍可能對股價造成壓力。」", "## 成長預估遠低於市場共識", "美國銀行目前預估輝達 2027 年與 2028 年營收分別成長 65% 與 13%，低於華爾街共識的 73% 與 27%，每股盈餘分別為 16.11 美元與 18.64 美元。美銀預估 AI 資料中心市場將由 2026 年約 6,000 億美元擴大至 2030 年的 1.9 兆美元，輝達市占由 65% 降至 48%，客製化晶片搶走市占，但營收至 2030 年仍將以年均 22% 複合成長，調整後每股盈餘年均成長 26%。", "## 輝達不是華爾街唯一調降的目標", "同一天，Evercore ISI 將輝達目標價由 184 美元下調至 151 美元，StoneX 由 270 美元降至 200 美元，花旗由 240 美元降至 190 美元，瑞銀由 220 美元降至 170 美元，晶片股目標價全面下修。輝達股價 12 月 14 日下跌 3.07%，收於 123.62 美元，低於 11 月 20 日低點，較 243.37 美元高點下跌約 49%。Evercore 的 Lipacis 預估，11 家 neocloud 公司計畫 2027 年部署 6.2 吉瓦算力，價值 2,110 億美元，占輝達當年整體營收的 29%。", "## 買進評級建立在價格上，而非動能上", "以 2027 年預估獲利 8 倍、2028 年 7 倍計算，相較費城半導體指數的 14 倍與標普 500 指數的 17 倍，美國銀行認為輝達在重建信任期間具有深厚的估值緩衝。Arya 先前對輝達的估值為 350 美元，後降至 280 美元，180 美元已是短期內第二次下修。美銀的報告於 12 月 14 日週一上午發布，Investing.com 與路透社當天報導。"]},
 "bitcoin-below-44000-leverage-reset-pre-etf":{title:"比特幣跌破 4.4 萬美元，槓桿水位回到 ETF 推出前",
  sum:"比特幣週二跌破 4.4 萬美元，創一週多新低，24 小時內超過 7 億美元槓桿倉位遭清算。期貨槓桿已回落至美國現貨比特幣 ETF 推出前的水準，而 3.8 萬至 4.1 萬美元之間有超過 2.5 億美元買單等著接。",
  lede:"比特幣 12 月 15 日週二跌破 4.4 萬美元，盤中最低觸及約 43,654 美元，隨後回升至約 45,280 美元。這波下跌讓 24 小時內超過 7 億美元的槓桿倉位遭清算，多數是看漲的多單，期貨槓桿也降至美國現貨比特幣 ETF 推出以來最低。",
@@ -893,7 +1120,7 @@ var T={
   copyFail:"Copy failed — the text is selected, copy it manually",downloaded:"Cover downloaded",
   previewNote:"If the download does not start, long-press or right-click this cover to save it.",
   newest:"stories · newest first",bio:"Daily news on AI, crypto, macro and US stocks — collected every morning, every cover in the same style.",
-  justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow",about:"About",
+  justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow",about:"About",cards:"Cards",cardsFull:"Cards & Exchanges",
   disclaimer:"Dollar Flash publishes news summaries for informational purposes only. Nothing on this site constitutes financial or investment advice. Always do your own research before making any investment decision.",
   aboutBody:["Dollar Flash is a daily news site covering crypto, macroeconomics, US stocks, market forecasts and AI tech in short flashes — five stories a day, numbers first, no filler.","Every article is a summary synthesized from public reporting, with sources listed at the bottom of each article."]},
  zh:{author:"作者",authors:"作者",storyCount:function(n){return n+" 則新聞"},latest:"最新",stories:"則新聞",more:function(c){return "更多"+c+" →"},by:"作者",
@@ -904,7 +1131,7 @@ var T={
   copyFail:"複製失敗——文字已選取，請手動複製",downloaded:"封面圖已下載",
   previewNote:"如果下載沒有開始，長按或右鍵這張封面圖即可儲存。",
   newest:"則新聞 · 最新在前",bio:"每天早上收集 AI、加密貨幣、宏觀與美股新聞，每張封面都是同一套版式。",
-  justIn:"⚡ 快訊",home:"最新",slideLabel:"最新新聞幻燈片",about:"關於",
+  justIn:"⚡ 快訊",home:"最新",slideLabel:"最新新聞幻燈片",about:"關於",cards:"加密卡",cardsFull:"加密卡與交易所",
   disclaimer:"本站內容僅供參考，不構成任何投資或財務建議，投資前請自行研究。",
   aboutBody:["Dollar Flash 是每日新聞網站，用短快訊報導加密貨幣、宏觀經濟、美股、市場預測和 AI 科技，每天五篇，數字為主、不多話。","每篇文章都是綜合公開報導寫成的摘要，來源列在文章底部。"]}
 };
@@ -963,6 +1190,7 @@ function catHref(c){return base()+'/cat/'+encodeURIComponent(c)}
 function articleHref(id){return base()+'/article/'+id}
 function authorHref(){return base()+'/author'}
 function aboutHref(){return base()+'/about'}
+function cardsHref(){return base()+'/cards'}
 function searchHref(q){return base()+'/search/'+encodeURIComponent(q)}
 /* Cover art always stays English, in both languages.
    One shared 16:9 crop for the site display and the Square download:
@@ -979,15 +1207,17 @@ function chrome(activeCat){
  document.getElementById('brand').href=homeHref();
  document.getElementById('nav').innerHTML=CATS.map(function(c){
    return '<a data-cat="'+esc(c)+'" href="'+catHref(c)+'"'+(c===activeCat?' class="on"':'')+'>'+esc(catName(c))+'</a>'}).join('')
+   +'<a href="'+cardsHref()+'"'+(activeCat==='cards'?' class="on"':'')+'>'+t().cards+'</a>'
    +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('mnav').innerHTML='<a href="'+homeHref()+'"'+(!activeCat?' class="on"':'')+'>'+t().home+'</a>'
    +CATS.map(function(c){return '<a href="'+catHref(c)+'"'+(c===activeCat?' class="on"':'')+'>'+esc(catName(c))+'</a>'}).join('')
+   +'<a href="'+cardsHref()+'"'+(activeCat==='cards'?' class="on"':'')+'>'+t().cards+'</a>'
    +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('ticker').innerHTML='<b>'+t().justIn+'</b><a class="hide" href="'+articleHref(ARTICLES[0].id)+'">'+esc(titleOf(ARTICLES[0]))+'</a><span class="sp"></span><span class="date" id="ettime">'+etNowText()+'</span>';
  if(!etTimer)etTimer=setInterval(function(){var el=document.getElementById('ettime');if(el)el.textContent=etNowText()},30000);
  document.getElementById('foot-cats').innerHTML=CATS.map(function(c){
    return '<a href="'+catHref(c)+'">'+esc(catName(c))+'</a>'}).join(' · ');
- document.getElementById('foot-about').innerHTML='<a href="'+aboutHref()+'">'+t().about+'</a>';
+ document.getElementById('foot-about').innerHTML='<a href="'+aboutHref()+'">'+t().about+'</a> · <a href="'+cardsHref()+'">'+t().cardsFull+'</a>';
  document.getElementById('foot-disclaimer').textContent=t().disclaimer;
  document.getElementById('footdate').textContent=(lang==='zh'?'更新於 ':'Updated ')+dateOf(ARTICLES[0])+' · ET';
 }
@@ -1309,6 +1539,533 @@ app.addEventListener('click',function(e){
    Plain clicks are also routed by script below, because some desktop
    shells swallow a hash link's default navigation (touch still worked),
    which made every button look dead with a mouse. */
+
+/* ===== Cards & exchanges page (preview only, not yet live) =====
+   Ported from the standalone test page; content is Traditional Chinese
+   in both language modes. Route: #/cards and #/zh/cards. */
+var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁目錄"><button type="button" data-jump="quick">排行榜速覽</button><button type="button" data-jump="ranking">卡片排行榜</button><button type="button" data-jump="exchanges">交易所</button><button type="button" data-jump="faq">常見問題</button><button type="button" class="cta" data-jump="card-binance">幣安推薦碼</button></div>
+
+
+
+
+<div class="cp-hero">
+  <div>
+    <span class="cp-preview">預覽版 · 尚未上線</span>
+    <h1>刷 USDT，哪張卡<br><span class="hl">真的有賺到？</span></h1>
+    <p class="lede">回饋寫 10% 的卡，刷台幣先被手續費扣一截、每月上限又低，實際到手可能不如一張老實的 2%。這頁把 11 張加密支付卡和 18 家交易所放在一起算，數字攤開，你自己挑。</p>
+    <p class="method"><b>排行榜怎麼排：</b>以台灣日常刷台幣為主，看非美元手續費、入門等級回饋與每月上限，再加綁定支付和實體卡。專門付美元訂閱的卡，名次會被低估，內文有另外標明。</p>
+    <p class="disclosure"><b>推薦連結揭露：</b>部分按鈕含推薦碼，你透過它們註冊時我們可能拿到佣金，你的費用不變。目前上線的是幣安推薦碼 <b>PZO7O7OW</b>，其他家的連結陸續補上。</p>
+  </div>
+
+  <div class="calc" aria-label="淨回饋試算">
+    <h2>淨回饋試算</h2>
+    <p class="sub">每月刷多少、刷什麼貨幣，扣掉手續費後每張卡實際淨賺（或淨虧）多少。</p>
+    <label for="calc-amount">每月消費（美元等值）</label>
+    <div class="amount-row">
+      <input type="range" id="calc-range" min="50" max="5000" step="50" value="500" aria-label="每月消費金額滑桿">
+      <span class="amount-box">$<input type="number" id="calc-amount" min="0" max="100000" value="500"></span>
+    </div>
+    <label>主要刷的貨幣</label>
+    <div class="seg" id="calc-currency">
+      <button type="button" data-cur="twd" aria-pressed="true">台幣等非美元</button>
+      <button type="button" data-cur="usd" aria-pressed="false">美元</button>
+    </div>
+    <label>用哪個等級算</label>
+    <div class="seg" id="calc-tier">
+      <button type="button" data-tier="entry" aria-pressed="true">入門等級</button>
+      <button type="button" data-tier="max" aria-pressed="false">最高等級</button>
+    </div>
+    <div class="calc-results" id="calc-results"></div>
+    <p class="calc-note">算法：回饋＝消費×回饋率（不超過每月上限），再扣手續費。回饋若是代幣，價值以發放當下計，之後漲跌不算。MEXC 因金流限制未列入試算。</p>
+  </div>
+</div>
+
+<div>
+
+<section id="quick">
+  <h2 class="sec">排行榜速覽</h2>
+  <p class="sec-sub">先掃一遍，點任一列跳到詳細說明。想並排比兩三張，在詳細區按「加入比較」。</p>
+  <div class="quick" id="quick-table"></div>
+</section>
+
+<section id="ranking">
+  <h2 class="sec">11 張加密卡，逐張講</h2>
+  <p class="sec-sub">名次是我們的判斷，理由寫在每張卡下面；數字不合你的消費習慣，用下面按鈕自己重排，速覽表會跟著換順序。MEXC 暫緩中，固定排最後。</p>
+  <div class="toolbar" id="card-sort" aria-label="卡片排序">
+    <button class="chip" type="button" data-cardsort="editorial" aria-pressed="true">我們的排名</button>
+    <button class="chip" type="button" data-cardsort="net" aria-pressed="false">試算淨回饋高→低</button>
+    <button class="chip" type="button" data-cardsort="entry" aria-pressed="false">入門回饋高→低</button>
+    <button class="chip" type="button" data-cardsort="fx" aria-pressed="false">刷台幣手續費低→高</button>
+    <button class="chip" type="button" data-cardsort="cap" aria-pressed="false">入門上限高→低</button>
+  </div>
+  <div id="rank-list"></div>
+</section>
+
+<section id="compare-panel" aria-live="polite">
+  <h2 class="sec">並排比較</h2>
+  <p class="sec-sub">綠色是這一列裡比較好的數字。</p>
+  <div class="cmp-grid" id="cmp-grid"></div>
+</section>
+
+<section id="exchanges">
+  <h2 class="sec">交易所：先想清楚你要它做什麼</h2>
+  <p class="sec-sub">多數人的路線是兩段：台灣交易所用台幣買 USDT，再轉去國際交易所交易、或儲值到加密卡。下面照用途分三組，手續費是掛單／吃單，實際依 VIP 等級調整。</p>
+  <div class="toolbar" id="ex-toolbar" aria-label="交易所篩選">
+    <button class="chip" data-exfilter="twd" aria-pressed="false">能用台幣</button>
+    <button class="chip" data-exfilter="usd" aria-pressed="false">能用美元</button>
+    <button class="chip" data-exfilter="futures" aria-pressed="false">有合約</button>
+    <button class="chip" data-exsort="spot" aria-pressed="false">現貨手續費低→高</button>
+    <span class="count" id="ex-count"></span>
+  </div>
+  <div id="ex-groups"></div>
+</section>
+
+<section id="how">
+  <h2 class="sec">從台幣到刷卡，三步</h2>
+  <p class="sec-sub">第一次辦加密卡，順序大概是這樣。</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>台幣換 USDT</h3><p>在 MAX、HOYA BIT 或 BitoPro 用台幣買 USDT。這一步的價差和手續費是真實成本，別只比卡片回饋。</p></div>
+    <div class="step"><div class="n">2</div><h3>註冊發卡平台、過 KYC</h3><p>用推薦碼註冊（事後通常補不了），完成身分驗證後把 USDT 轉進卡片帳戶。轉帳前確認兩邊支援同一條網路，地址或網路選錯，幣可能拿不回來。</p></div>
+    <div class="step"><div class="n">3</div><h3>綁支付、開始刷</h3><p>虛擬卡綁進 Apple Pay、Google Pay 或 LINE Pay 就能感應付款。卡裡只放近期要刷的金額，它不是存款帳戶，沒有存款保險。</p></div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <h2 class="sec">常見問題</h2>
+  <p class="sec-sub">申請前先弄清楚這幾件事。</p>
+  <details><summary>加密卡跟信用卡差在哪？</summary>
+    <p>加密卡是先儲值、後扣款的簽帳卡，刷卡當下把 USDT 等幣換成店家收的貨幣。沒有信用額度、沒有循環利息，也不用信用審核；餘額不夠就刷不過。</p></details>
+  <details><summary>回饋 10% 的卡，為什麼排行榜排那麼後面？</summary>
+    <p>高回饋通常綁高等級：要持倉、衝 VIP 或月刷達門檻，每月上限也可能很低。再扣掉刷台幣的手續費，入門用戶實際到手常常輸給低手續費的卡。上面的試算機切到「入門等級」就看得出來。</p></details>
+  <details><summary>刷台幣到底划不划算？</summary>
+    <p>看淨值：回饋率減非美元手續費，再看上限夠不夠。舉例手續費 1.5%、回饋 3%、上限 60 美元，月刷 500 美元等值台幣，淨賺約 7.5 美元；上限只有 5 美元的卡，同樣刷法回饋先被上限卡住，手續費照扣，可能變淨虧。</p></details>
+  <details><summary>平台倒了，卡裡的錢怎麼辦？</summary>
+    <p>卡內餘額不受存款保險保障，能不能領回看平台後續處理。原則很簡單：卡裡只放近期消費額，大額資產放自己掌控私鑰的錢包，或分散在不同平台。</p></details>
+  <details><summary>用推薦碼註冊，我會多付錢嗎？</summary>
+    <p>不會，推薦碼是平台把行銷費用分一部分給推薦人，你的手續費和申請條件不變，有些平台還給新用戶贈金。註冊當下確認推薦碼欄位有填，事後通常無法補登。</p></details>
+  <details><summary>MEXC 為什麼被標暫緩？</summary>
+    <p>美國 FinCEN 已下令切斷 MEXC 金流（12 月 10 日生效），卡片儲值、刷卡和出入金都可能被拒。限制解除前先不要把錢放進去，等消息明朗再評估。</p></details>
+</section>
+
+</div>
+
+<div class="cp-foot">
+  <p>費率與回饋條件整理自公開比較資料（<a href="https://grenade.tw/crypto-card/" target="_blank" rel="noopener">Grenade 加密卡比較</a>、<a href="https://grenade.tw/exchange-list/" target="_blank" rel="noopener">Grenade 交易所比較</a>，2026 年 12 月 16 日查閱）與各平台公開資訊，排名與評語為 Dollar Flash 的判斷。優惠隨時可能調整，申請資格依各平台支援名單與條款，申請前請以官方頁面為準。</p>
+  <p>本頁為資訊整理，不構成投資或財務建議。加密貨幣價格波動大，交易與刷卡前請自行評估風險。Nothing on this page constitutes financial or investment advice.</p>
+  <p>Dollar Flash · 加密卡排行榜與交易所比較（測試版）</p>
+</div>
+
+<div class="tray" id="tray"><div class="tray-in">
+  <div class="names" id="tray-names"></div>
+  <button class="btn" type="button" id="tray-clear">清除</button>
+  <button class="btn primary" type="button" id="tray-go">並排比較</button>
+</div></div>
+
+<div class="toast" id="cp-toast" role="status" aria-live="polite"></div></div>`;
+
+var BINANCE_CODE = "PZO7O7OW";
+
+/* rank order is editorial: TWD everyday spending first */
+var CARDS = [
+ {id:"okx", name:"OKX Card", one:"刷台幣手續費全場最低", color:"#232323",
+  pays:["Apple Pay","Google Pay"], physical:false, atm:"即將推出",
+  entry:2, max:10, rewardText:"2%–10%", asset:"USDG", capEntry:5, capMax:800,
+  capEntryText:"5 美元（一般用戶）", capMaxText:"800 美元（VIP 4 以上）",
+  fx:0.1, usdFee:0, open:"免費", openNote:"僅虛擬卡",
+  take:"刷台幣先看這張。非美元只收 0.1%，回饋幾乎不用先被手續費吃掉一截；代價是入門每月上限只有 5 美元，刷得多就要靠 VIP 等級把上限拉高。",
+  pros:["非美元手續費 0.1%，同類最低","美元消費 0 手續費","回饋是穩定幣 USDG，價值不亂跳"],
+  cons:["入門回饋上限僅 5 美元／月","沒有實體卡，也不能綁 LINE Pay"]},
+ {id:"etherfi", name:"Ether.fi Card", one:"日常主力，上限寬裕", color:"#8a6d1f",
+  pays:["Apple Pay","Google Pay","LINE Pay","實體卡"], physical:true, atm:"實測約 1.5–1.6%",
+  entry:3, max:4, rewardText:"3–4%", asset:"ETHFI 代幣", capEntry:60, capMax:2000,
+  capEntryText:"60 美元（Core 3%）", capMaxText:"2,000 美元（VIP 邀請制 4%）",
+  fx:1.5, usdFee:0, open:"免費", openNote:"實體卡 50U",
+  take:"日常主力候選。3% 起跳、入門上限 60 美元比多數卡寬裕，實體卡和 LINE Pay 都有；只是回饋發 ETHFI 代幣，領取前有 7 天鎖定期，價值會跟著幣價動。",
+  pros:["入門上限高，月刷 2,000 美元也吃得到回饋","歐元消費 0 手續費","高等級有 AI 訂閱回饋與機場貴賓室"],
+  cons:["回饋是代幣，不是穩定幣","實體卡要 50U"]},
+ {id:"bingx", name:"BingX Card", one:"美元訂閱帳單專用", color:"#0b3fa8",
+  pays:["Apple Pay","Google Pay","實體卡"], physical:true, atm:"每月前 200 美元免費，超過 2%",
+  entry:2, max:5, rewardText:"2%–5%", asset:"USDT", capEntry:4, capMax:150,
+  capEntryText:"4 美元（虛擬卡第 1 級）", capMaxText:"150 美元（金屬卡第 3 級）",
+  fx:1.5, usdFee:0, open:"免費", openNote:"金屬卡 180U（VIP 免費）",
+  take:"訂閱帳單專用卡。ChatGPT、Claude、Netflix、Spotify 這類美元訂閱 0 手續費又有回饋；拿來刷台幣日常，1.5% 手續費加上入門上限 4 美元，就不太划算了。",
+  pros:["美元訂閱 0 手續費＋回饋","ATM 每月前 200 美元免手續費","回饋 USDT"],
+  cons:["入門上限僅 4 美元／月","刷台幣淨值容易轉負"]},
+ {id:"bitget", name:"Bitget Wallet Card", one:"回饋資產自己選", color:"#0097a3",
+  pays:["Apple Pay","Google Pay","LINE Pay","實體卡"], physical:true, atm:"合計約 2.75%",
+  entry:2, max:3, rewardText:"最高 3%", asset:"自選 BTC／黃金／美股代幣／USDC", capEntry:8, capMax:18,
+  capEntryText:"8 美元（Base 2%）", capMaxText:"18 美元（Booster 3%）",
+  fx:1.75, usdFee:0, open:"免費", openNote:"實體卡 25U（2026 年底前）",
+  take:"回饋想自己選資產的人看這張，BTC、黃金、美股代幣或 USDC 都能選，刷外送、叫車這種小額日常剛好。只是上限偏低，比較像加菜金，不是主力卡。",
+  pros:["回饋資產可自選，含 BTC 與美股代幣","LINE Pay、實體卡都有","美元 0 手續費"],
+  cons:["每月上限最高 18 美元","非美元手續費 1.75% 偏高"]},
+ {id:"plasma", name:"Plasma Card", one:"Plasma 生態用戶順手辦", color:"#243528",
+  pays:["Apple Pay","Google Pay","實體卡"], physical:true, atm:"實測約 1.5–1.6%",
+  entry:2, max:4, rewardText:"2–4%", asset:"XPL 代幣", capEntry:10, capMax:120,
+  capEntryText:"10 美元（Lite 2%）", capMaxText:"120 美元（Platinum，需鎖倉 XPL）",
+  fx:1.5, usdFee:0, open:"免費", openNote:"實體卡運費 20U",
+  take:"已經在用 Plasma、想把 USDT 轉帳和消費放一起的人順手辦一張，付 AI 訂閱也行。回饋是 XPL 代幣，高等級要鎖倉，先想清楚願不願意把資金綁住。",
+  pros:["USDT 轉帳與消費整合在同一生態","美元 0 手續費","有實體卡、可 ATM 提款"],
+  cons:["回饋是代幣，價格會波動","4% 等級需鎖倉 XPL"]},
+ {id:"pionex", name:"Pionex Card", one:"1% 無上限，懶人選", color:"#c62f12",
+  pays:["Apple Pay","Google Pay","LINE Pay","實體卡"], physical:true, atm:"2%",
+  entry:1, max:1, rewardText:"1%", asset:"USDT", capEntry:null, capMax:null,
+  capEntryText:"無上限", capMaxText:"無上限",
+  fx:1.5, usdFee:1, open:"免費", openNote:"實體卡免費",
+  take:"不想算上限的人選它：1% 回饋沒有每月上限，實體卡也免費，派網用戶還能搭配網格交易。比例不高，但刷多少算多少，大額消費或懶得管等級的人反而省心。",
+  pros:["回饋無每月上限","實體卡免費","綁定支付齊全，含 LINE Pay"],
+  cons:["回饋只有 1%","美元消費也要 1% 手續費"]},
+ {id:"kast", name:"Kast Card", one:"有美元收入的人看", color:"#5a5a5a",
+  pays:["Apple Pay","Google Pay","實體卡"], physical:true, atm:"每筆 3 美元＋2%",
+  entry:1.5, max:3, rewardText:"1.5%–3%", asset:"USD 折抵金", capEntry:30, capMax:1200,
+  capEntryText:"30 美元（Standard 1.5%）", capMaxText:"1,200 美元（Private，年費 10,000 美元）",
+  fx:1.75, usdFee:0, open:"免費", openNote:"實體卡運費 40U",
+  take:"有美元收入要收的人比較對味，附美國銀行帳戶功能、回饋直接折抵美元。刷台幣手續費 1.75% 偏高，日常台幣消費不是它的強項。",
+  pros:["附美國銀行帳戶功能","回饋是美元折抵金","入門上限 30 美元不算低"],
+  cons:["刷台幣手續費偏高","最高等級年費 10,000 美元，一般人用不到"]},
+ {id:"binance", name:"幣安卡 Binance Card", one:"幣安用戶付訂閱順手開", color:"#3a2f10", binance:true,
+  pays:["Apple Pay","Google Pay","LINE Pay"], physical:false, atm:"不支援",
+  entry:1.5, max:3, rewardText:"1.5%–3%", asset:"USDC", capEntry:100, capMax:100,
+  capEntryText:"月刷未滿 100 美元 1.5%", capMaxText:"100 美元（月刷滿 1,000 美元 3%）",
+  fx:2.9, usdFee:0, open:"免費", openNote:"僅虛擬卡",
+  take:"幣安用戶順手開一張付訂閱就好，美元 0 手續費、回饋 USDC。刷台幣 2.9% 太傷，別拿它當日常主力；還沒註冊幣安的話，記得帶推薦碼，手續費另有折扣條件。",
+  pros:["美元 0 手續費，適合訂閱付費","回饋 USDC，上限 100 美元","跟幣安帳戶同一個 App 管理"],
+  cons:["刷台幣手續費 2.9%，全場最高那一檔","僅虛擬卡、不能 ATM 提款"]},
+ {id:"bybit", name:"Bybit Card", one:"指定商家返點，避開刷台幣", color:"#8f8f8f",
+  pays:["Apple Pay","Google Pay","LINE Pay","實體卡"], physical:true, atm:"每月首筆 100 美元免費，之後 2%",
+  entry:2, max:10, rewardText:"2%–10%", asset:"USDT（積分折算）", capEntry:5, capMax:600,
+  capEntryText:"5 美元（Tier 1，2%）", capMaxText:"600 美元（Tier 6，10%）",
+  fx:2.9, usdFee:0.9, open:"免費", openNote:"實體卡 5U",
+  take:"指定商家點數返還是它的賣點，Netflix、ChatGPT 這類訂閱依等級有返還，可以留意。但刷台幣 2.9% 跟幣安卡並列最高，日常消費先避開，10% 也要衝到最高 Tier 才有。",
+  pros:["指定訂閱商家點數返還","實體卡只要 5U","ATM 首筆 100 美元免費"],
+  cons:["刷台幣手續費 2.9%","入門上限僅 5 美元／月"]},
+ {id:"redotpay", name:"RedotPay Card", one:"免費版沒回饋，排後面", color:"#a80f2e",
+  pays:["Apple Pay","Google Pay","LINE Pay","實體卡"], physical:true, atm:"2%",
+  entry:0, max:3, rewardText:"無（Pro 3%）", asset:"USDs（限 Pro）", capEntry:0, capMax:18,
+  capEntryText:"無回饋（免費版）", capMaxText:"18 美元（Pro，月費 12.9 美元）",
+  fx:2.2, usdFee:1.2, open:"10 USDT", openNote:"實體卡 100U",
+  take:"免費版沒有回饋、還要付 10 USDT 開卡費，排在後面不是沒原因。香港用戶、或想賭未來空投機會的人再考慮；Pro 版有回饋但要另外付月費，先算回不回本。",
+  pros:["綁定支付齊全，有實體卡","香港用戶使用情境較多"],
+  cons:["免費版零回饋","開卡 10U、實體卡 100U，費用全場最高"]},
+ {id:"mexc", name:"MEXC CARD", one:"數字漂亮，但金流被切，先停", color:"#2e2e2e", paused:true,
+  pays:["Apple Pay","Google Pay","LINE Pay"], physical:false, atm:"不支援",
+  entry:4, max:10, rewardText:"4%–10%", asset:"USDT", capEntry:100, capMax:1000,
+  capEntryText:"100 美元（Standard 4%）", capMaxText:"800 美元（Elite 10%）",
+  fx:1, usdFee:1, open:"免費", openNote:"僅虛擬卡",
+  take:"數字看起來最漂亮，4% 起跳、手續費只要 1%。但先停：美國 FinCEN 已下令切斷 MEXC 金流（12 月 10 日生效），儲值和刷卡都可能被拒。等限制解除再回來評估也不遲，現在不要把錢放進去。",
+  pros:["（限制解除後）回饋與上限條件佳"],
+  cons:["金流限制中，儲值與刷卡可能被拒","僅虛擬卡、不能 ATM 提款"]}
+];
+/* fix MEXC max cap to match text */
+CARDS[10].capMax = 800;
+CARDS.forEach(function(c,i){c.editorial=i+1});
+var cardSort="editorial";
+function sortedCards(){
+  var list=CARDS.slice();
+  var key={
+    net:function(c){return -netFor(c)},
+    entry:function(c){return -c.entry},
+    fx:function(c){return c.fx},
+    cap:function(c){return -(c.capEntry===null?1e9:c.capEntry)}
+  }[cardSort];
+  if(key)list.sort(function(a,b){return key(a)-key(b)||a.editorial-b.editorial});
+  /* paused cards stay last under every sort */
+  return list.filter(function(c){return !c.paused})
+    .concat(list.filter(function(c){return c.paused}));
+}
+
+var EX_GROUPS = [
+ {title:"台幣入口", sub:"先在這裡用台幣買 USDT，再轉出去。比的是價差、入金速度和介面順不順手。",
+  items:[
+   {name:"MAX", tag:"台灣量體最大的交易所", fiat:"TWD 台幣", twd:true, spot:"0.05%／0.15%", spotNum:0.15, fut:"—"},
+   {name:"HOYA BIT", tag:"介面對新手友善", fiat:"TWD 台幣", twd:true, spot:"0.2% ~ 1.2%（含在報價內）", spotNum:1.2, fut:"—"},
+   {name:"BitoPro", tag:"老牌台灣交易所", fiat:"TWD 台幣", twd:true, spot:"0.1%／0.2%", spotNum:0.2, fut:"—"}
+  ]},
+ {title:"國際主力", sub:"交易、合約、儲值加密卡都在這一層。流動性和幣種深度是重點。",
+  items:[
+   {name:"Binance 幣安", tag:"全球最大，流動性最好", fiat:"USD 美元", usd:true, spot:"0.1%／0.1%", spotNum:0.1, fut:"0.02%／0.05%", binance:true},
+   {name:"OKX", tag:"鏈上錢包與交易所整合得好", fiat:"—", spot:"0.08%／0.10%", spotNum:0.10, fut:"0.02%／0.05%"},
+   {name:"Bybit", tag:"交易活動多，也有加密卡", fiat:"USD 美元", usd:true, spot:"0.1%／0.1%", spotNum:0.1, fut:"0.02%／0.06%"},
+   {name:"Bitget", tag:"加密、美股、黃金放同一個帳戶", fiat:"—", spot:"0.1%／0.1%", spotNum:0.1, fut:"0.02%／0.06%"},
+   {name:"BingX", tag:"跟單服務與加密卡", fiat:"—", spot:"0.1%／0.1%", spotNum:0.1, fut:"0.02%／0.05%"},
+   {name:"Pionex 派網", tag:"網格等自動交易機器人、加密卡", fiat:"—", spot:"0.05%／0.05%", spotNum:0.05, fut:"0.02%／0.05%"},
+   {name:"Gate", tag:"新幣上線快", fiat:"—", spot:"0.1%／0.1%", spotNum:0.1, fut:"0.02%／0.05%"},
+   {name:"KuCoin", tag:"新幣上線快", fiat:"—", spot:"0.1%／0.1%", spotNum:0.1, fut:"0.02%／0.06%"},
+   {name:"MEXC", tag:"新幣上線快", fiat:"—", spot:"0%／0.05%", spotNum:0.05, fut:"0.01%／0.04%",
+    warning:"美國 FinCEN 已下令切斷 MEXC 金流（12 月 10 日生效），出入金可能受影響，建議暫緩使用，等限制解除後再評估。"}
+  ]},
+ {title:"美元出入金、合規與鏈上", sub:"要把錢換回美元匯回銀行，或偏好合規／鏈上路線，看這一組。",
+  items:[
+   {name:"Coinbase", tag:"美國合規代表，費用也最高", fiat:"USD 美元", usd:true, spot:"0.6%／1.2%", spotNum:1.2, fut:"0.02%／0.03%"},
+   {name:"Kraken", tag:"多國法幣出入金", fiat:"USD 美元", usd:true, spot:"0.25%／0.4%", spotNum:0.4, fut:"0.02%／0.05%"},
+   {name:"Crypto.com", tag:"加密卡與杜拜牌照", fiat:"USD 美元", usd:true, spot:"0.25%／0.5%", spotNum:0.5, fut:"0.02%／0.04%"},
+   {name:"Bitfinex", tag:"USD 放貸收息的配對平台", fiat:"USD 美元", usd:true, spot:"0%／0%", spotNum:0, fut:"0%／0%"},
+   {name:"Backpack", tag:"美元出金 0 手續費、到帳快", fiat:"USD 美元", usd:true, spot:"0.08%／0.1%", spotNum:0.1, fut:"0.02%／0.05%"},
+   {name:"Hyperliquid", tag:"鏈上交易所，量體最大", fiat:"—", spot:"0.04%／0.07%", spotNum:0.07, fut:"0.02%／0.05%"}
+  ]}
+];
+
+var toastTimer;
+function cpToast(msg){
+  var t=document.getElementById("cp-toast");
+  t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){t.classList.remove("show")},2600);
+}
+function cpCopyCode(){
+  function done(){cpToast("推薦碼 "+BINANCE_CODE+" 已複製，註冊時貼上即可")}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(BINANCE_CODE).then(done,function(){cpToast("推薦碼："+BINANCE_CODE)});
+  }else{cpToast("推薦碼："+BINANCE_CODE)}
+}
+function cpPlaceholder(name){cpToast(name+" 的推薦連結即將補上，先看比較數字")}
+
+/* ---------- calculator ---------- */
+var calc={amount:500,cur:"twd",tier:"entry"};
+function netFor(c){
+  var rate,cap;
+  if(calc.tier==="entry"){
+    rate=c.entry; cap=c.capEntry;
+    if(c.id==="binance") rate=calc.amount>=1000?3:1.5;
+  }else{ rate=c.max; cap=c.capMax; }
+  var reward=calc.amount*rate/100;
+  if(cap!==null&&cap!==undefined) reward=Math.min(reward,cap);
+  var fee=calc.amount*(calc.cur==="twd"?c.fx:c.usdFee)/100;
+  return reward-fee;
+}
+function renderCalc(){
+  var rows=CARDS.filter(function(c){return !c.paused})
+    .map(function(c){return {c:c,net:netFor(c)}})
+    .sort(function(a,b){return b.net-a.net}).slice(0,5);
+  var maxAbs=Math.max.apply(null,rows.map(function(r){return Math.abs(r.net)}).concat([1]));
+  document.getElementById("calc-results").innerHTML=rows.map(function(r){
+    var pct=Math.round(Math.abs(r.net)/maxAbs*100);
+    var sign=r.net>=0?"+$":"−$";
+    return '<div class="calc-row'+(r.net<0?" neg":"")+'"><span>'+esc(r.c.name.replace(" Card","").replace("幣安卡 ",""))+'</span>'+
+      '<span class="bar"><i style="width:'+pct+'%"></i></span>'+
+      '<span class="net num">'+sign+Math.abs(r.net).toFixed(1)+'</span></div>';
+  }).join("");
+  if(cardSort==="net"){renderQuick();renderRanking()}
+}
+
+
+
+/* ---------- quick table + ranking ---------- */
+function renderQuick(){
+  var head='<div class="q-head"><span>名次</span><span>卡片</span><span>一句話</span><span>入門回饋</span><span>刷台幣手續費</span><span>開卡</span></div>';
+  var rows=sortedCards().map(function(c,i){
+    return '<a class="q-row'+(c.paused?" paused":"")+'" href="#/zh/cards" data-jump="card-'+c.id+'">'+
+      '<span class="q-rank num">'+(i+1)+'</span>'+
+      '<span class="q-name">'+esc(c.name)+(c.paused?' <span class="badge stop">暫緩</span>':'')+
+      (cardSort!=="editorial"?' <small style="color:var(--muted);font-weight:400">原排名 '+c.editorial+'</small>':'')+'</span>'+
+      '<span class="q-one">'+esc(c.one)+'</span>'+
+      '<span class="q-cell num">'+c.entry+'%<small>最高 '+c.max+'%</small></span>'+
+      '<span class="q-cell fx num">'+c.fx+'%<small>非美元</small></span>'+
+      '<span class="q-cell">'+esc(c.open)+'</span></a>';
+  }).join("");
+  document.getElementById("quick-table").innerHTML=head+rows;
+}
+
+var compareSet=[];
+function renderRanking(){
+  document.getElementById("rank-list").innerHTML=sortedCards().map(function(c,i){
+    var actions="";
+    if(c.binance){
+      actions='<span class="code-box">'+BINANCE_CODE+'<button type="button" onclick="cpCopyCode()">複製推薦碼</button></span>'+
+        '<a class="btn primary" href="https://www.binance.com/zh-TC/square/profile/dollarflash" target="_blank" rel="noopener">Dollar Flash 幣安主頁</a>';
+    }else if(c.paused){
+      actions='<button class="btn" type="button" disabled style="opacity:.5;cursor:default">金流限制中，暫不提供連結</button>';
+    }else{
+      actions='<button class="btn primary" type="button" onclick="cpPlaceholder(\''+esc(c.name)+'\')">推薦連結即將補上</button>';
+    }
+    var inCmp=compareSet.indexOf(c.id)>-1;
+    if(c.paused){
+      actions+='<button class="btn" type="button" disabled style="opacity:.5;cursor:default">暫緩中，不加入比較</button>';
+    }else{
+      actions+='<button class="btn compare" type="button" data-cmp="'+c.id+'" aria-pressed="'+inCmp+'">'+
+        (inCmp?"✓ 已加入比較":"＋ 加入比較")+'</button>';
+    }
+    return '<article class="rank-item'+(c.paused?" paused":"")+'" id="card-'+c.id+'"'+(c.binance?' data-anchor="binance-card"':'')+'>'+
+      '<div class="big-rank num">'+(i+1)+'</div><div>'+
+      '<div class="rank-head"><div class="tile" style="background:'+c.color+'" aria-hidden="true">'+esc(c.name.split(" ")[0].toUpperCase())+'</div>'+
+      '<h3>'+esc(c.name)+'</h3>'+
+      (c.binance?'<span class="badge">推薦碼已上線</span>':'')+
+      (c.paused?'<span class="badge stop">暫緩申請</span>':'')+
+      (cardSort!=="editorial"?'<span class="pays">原排名 '+c.editorial+'</span>':'')+
+      '<span class="pays">'+c.pays.join(" · ")+'</span></div>'+
+      '<p class="take">'+esc(c.take)+'</p>'+
+      '<div class="proscons"><ul class="pros">'+c.pros.map(function(p){return "<li>"+esc(p)+"</li>"}).join("")+'</ul>'+
+      '<ul class="cons">'+c.cons.map(function(p){return "<li>"+esc(p)+"</li>"}).join("")+'</ul></div>'+
+      '<div class="specs">'+
+        '<div class="spec"><div class="k">消費回饋</div><div class="v num">'+esc(c.rewardText)+'</div><div class="d">回饋 '+esc(c.asset)+'</div></div>'+
+        '<div class="spec"><div class="k">刷台幣手續費</div><div class="v num">'+c.fx+'%</div><div class="d">美元 '+c.usdFee+'%</div></div>'+
+        '<div class="spec"><div class="k">每月回饋上限</div><div class="v num">'+(c.capEntry===null?"無上限":"$"+c.capEntry+" 起")+'</div><div class="d">'+esc(c.capEntryText)+'</div></div>'+
+        '<div class="spec"><div class="k">開卡費用</div><div class="v">'+esc(c.open)+'</div><div class="d">'+esc(c.openNote)+'</div></div>'+
+      '</div>'+
+      '<div class="rank-actions">'+actions+'</div>'+
+      '</div></article>';
+  }).join("");
+  document.querySelectorAll("[data-cmp]").forEach(function(b){
+    b.addEventListener("click",function(){toggleCompare(b.getAttribute("data-cmp"))});
+  });
+}
+
+/* ---------- compare ---------- */
+function toggleCompare(id){
+  var card=CARDS.filter(function(c){return c.id===id})[0];
+  if(card&&card.paused){cpToast(card.name+" 暫緩中，先不加入比較");return}
+  var i=compareSet.indexOf(id);
+  if(i>-1) compareSet.splice(i,1);
+  else{
+    if(compareSet.length>=3){cpToast("最多並排比 3 張，先移除一張");return}
+    compareSet.push(id);
+  }
+  renderRanking(); renderTray(); renderCompare();
+}
+function renderTray(){
+  var tray=document.getElementById("tray");
+  var names=compareSet.map(function(id){
+    return CARDS.filter(function(c){return c.id===id})[0].name;
+  });
+  document.getElementById("tray-names").innerHTML=names.length
+    ? esc(names.join("、"))+' <span>（'+names.length+' / 3）</span>' : "";
+  tray.classList.toggle("show",names.length>0);
+}
+function renderCompare(){
+  var panel=document.getElementById("compare-panel");
+  if(compareSet.length<2){panel.classList.remove("open");return}
+  var cards=compareSet.map(function(id){return CARDS.filter(function(c){return c.id===id})[0]});
+  var cols="110px repeat("+cards.length+",1fr)";
+  var rowsDef=[
+    ["入門回饋",function(c){return c.entry+"%"},function(c){return c.entry},"max"],
+    ["最高回饋",function(c){return c.max+"%"},function(c){return c.max},"max"],
+    ["回饋資產",function(c){return c.asset},null,null],
+    ["入門每月上限",function(c){return c.capEntryText},function(c){return c.capEntry===null?1e9:c.capEntry},"max"],
+    ["最高每月上限",function(c){return c.capMaxText},function(c){return c.capMax===null?1e9:c.capMax},"max"],
+    ["刷台幣手續費",function(c){return c.fx+"%"},function(c){return c.fx},"min"],
+    ["美元手續費",function(c){return c.usdFee+"%"},function(c){return c.usdFee},"min"],
+    ["開卡費用",function(c){return c.open+"（"+c.openNote+"）"},null,null],
+    ["實體卡",function(c){return c.physical?"有":"無"},null,null],
+    ["綁定支付",function(c){return c.pays.join("、")},null,null],
+    ["ATM 費用",function(c){return c.atm},null,null]
+  ];
+  var html='<div class="cmp-row head" style="grid-template-columns:'+cols+'"><div></div>'+
+    cards.map(function(c){return "<div>"+esc(c.name)+"</div>"}).join("")+"</div>";
+  rowsDef.forEach(function(r){
+    var bestVal=null;
+    if(r[2]){
+      var vals=cards.map(r[2]);
+      bestVal=r[3]==="max"?Math.max.apply(null,vals):Math.min.apply(null,vals);
+    }
+    html+='<div class="cmp-row" style="grid-template-columns:'+cols+'"><div>'+r[0]+"</div>"+
+      cards.map(function(c){
+        var isBest=r[2]&&r[2](c)===bestVal;
+        return '<div class="'+(isBest?"best":"")+'">'+esc(r[1](c))+"</div>";
+      }).join("")+"</div>";
+  });
+  document.getElementById("cmp-grid").innerHTML=html;
+  panel.classList.add("open");
+}
+
+
+/* ---------- exchanges ---------- */
+function renderExchanges(){
+  var filters=[].slice.call(document.querySelectorAll("#ex-toolbar [data-exfilter][aria-pressed='true']"))
+    .map(function(b){return b.getAttribute("data-exfilter")});
+  var sortOn=document.querySelector("#ex-toolbar [data-exsort][aria-pressed='true']");
+  var total=0,shown=0;
+  var html=EX_GROUPS.map(function(g){
+    var items=g.items.filter(function(e){
+      total++;
+      /* fiat filters are OR (台幣或美元都算), futures is AND on top */
+      var fiat=filters.filter(function(f){return f==="twd"||f==="usd"});
+      var okFiat=!fiat.length||fiat.some(function(f){return f==="twd"?!!e.twd:!!e.usd});
+      var okFut=filters.indexOf("futures")===-1||e.fut!=="—";
+      var ok=okFiat&&okFut;
+      if(ok)shown++;
+      return ok;
+    });
+    if(sortOn)items=items.slice().sort(function(a,b){return a.spotNum-b.spotNum});
+    if(!items.length)return "";
+    var rows=items.map(function(e){
+      var act=e.binance
+        ? '<span class="code-box">'+BINANCE_CODE+'<button type="button" onclick="cpCopyCode()">複製</button></span>'
+        : '<button class="btn" type="button" onclick="cpPlaceholder(\''+esc(e.name)+'\')">推薦連結即將補上</button>';
+      return '<div class="ex-row'+(e.binance?" featured":"")+'">'+
+        '<div class="ex-name-wrap"><div class="ex-name">'+esc(e.name)+
+        (e.binance?'<span class="badge">推薦碼已上線</span>':'')+'</div>'+
+        '<div class="ex-tag">'+esc(e.tag)+'</div></div>'+
+        '<div class="ex-cell fiat">'+esc(e.fiat)+'<small>法幣出入金</small></div>'+
+        '<div class="ex-cell spot num">'+esc(e.spot)+'<small>現貨 掛單／吃單</small></div>'+
+        '<div class="ex-cell fut num">'+esc(e.fut)+'<small>合約 掛單／吃單</small></div>'+
+        '<div class="ex-act">'+act+'</div>'+
+        (e.warning?'<div class="ex-warn"><b>重要提醒：</b>'+esc(e.warning)+'</div>':'')+
+        '</div>';
+    }).join("");
+    return '<div class="ex-group"><h3>'+esc(g.title)+'</h3><p class="g-sub">'+esc(g.sub)+'</p>'+
+      '<div class="ex-rows">'+rows+'</div></div>';
+  }).join("");
+  document.getElementById("ex-count").textContent="顯示 "+shown+" / "+total+" 家";
+  document.getElementById("ex-groups").innerHTML=html||'<p class="empty">沒有符合條件的交易所，取消一個篩選試試。</p>';
+}
+
+function initCardsPage(){
+var range=document.getElementById("calc-range"), amountBox=document.getElementById("calc-amount");
+range.addEventListener("input",function(){calc.amount=+range.value;amountBox.value=range.value;renderCalc()});
+amountBox.addEventListener("input",function(){
+  var v=Math.max(0,+amountBox.value||0); calc.amount=v;
+  range.value=Math.min(5000,Math.max(50,v)); renderCalc();
+});
+document.querySelectorAll("#calc-currency button").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll("#calc-currency button").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    b.setAttribute("aria-pressed","true"); calc.cur=b.getAttribute("data-cur"); renderCalc();
+  });
+});
+document.querySelectorAll("#calc-tier button").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll("#calc-tier button").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    b.setAttribute("aria-pressed","true"); calc.tier=b.getAttribute("data-tier"); renderCalc();
+  });
+});
+document.getElementById("tray-clear").addEventListener("click",function(){
+  compareSet=[];renderRanking();renderTray();renderCompare();
+});
+document.getElementById("tray-go").addEventListener("click",function(){
+  if(compareSet.length<2){cpToast("再選一張卡，就能並排比較");return}
+  renderCompare();
+  document.getElementById("compare-panel").scrollIntoView({behavior:"smooth"});
+});
+document.querySelectorAll("#ex-toolbar .chip").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    btn.setAttribute("aria-pressed",btn.getAttribute("aria-pressed")==="true"?"false":"true");
+    renderExchanges();
+  });
+});
+document.querySelectorAll("#card-sort [data-cardsort]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll("#card-sort [data-cardsort]").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    btn.setAttribute("aria-pressed","true");
+    cardSort=btn.getAttribute("data-cardsort");
+    renderQuick(); renderRanking();
+  });
+});
+document.querySelectorAll("[data-jump]").forEach(function(el){
+  el.addEventListener("click",function(ev){
+    ev.preventDefault(); ev.stopPropagation();
+    var target=document.getElementById(el.getAttribute("data-jump"));
+    if(target)target.scrollIntoView({behavior:"smooth"});
+  });
+});
+renderCalc(); renderQuick(); renderRanking(); renderExchanges(); renderTray();
+}
+function cardsView(){
+ stopSlideshow();
+ chrome('cards');
+ app.innerHTML=CARDS_PAGE_HTML;
+ initCardsPage();
+}
+
 function route(hashOverride){
  var hash=(typeof hashOverride==='string')?hashOverride:location.hash;
  var parts=hash.replace(/^#\/?/,'').split('/').filter(function(p){return p!==''});
@@ -1323,6 +2080,7 @@ function route(hashOverride){
  if(view==='cat'&&CATS.indexOf(arg)>-1)catView(arg);
  else if(view==='author')authorView();
  else if(view==='about')aboutView();
+ else if(view==='cards')cardsView();
  else if(view==='article')articleView(arg);
  else if(view==='search')searchView(arg)
  else home();
