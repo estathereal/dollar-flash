@@ -107,7 +107,15 @@ section.cat{border-top:1px solid var(--line);margin-top:44px;padding-top:30px}
 .textrow .d{color:var(--muted);font-size:12.5px}
 .textrow h4{margin:5px 0 0;font-size:16.5px;line-height:1.42;font-weight:600}
 .midrow:hover h4,.textrow:hover h4,.lat:hover .t,.feat:hover h3{color:var(--lime)}
-@media(max-width:900px){.catgrid{grid-template-columns:1fr 1fr}.catgrid .col3{grid-column:1/-1}}
+/* Three-column homepage grid: the middle and right columns stack
+   independently, so unequal headline lengths pushed each column's
+   covers out of alignment row by row. Clamp every headline to the
+   same four lines (ellipsis beyond that; full title on hover and on
+   the article page) so all rows are the same height and the covers
+   line up. Below three columns there is no cross-column row to align,
+   so headlines show in full there. */
+@media(min-width:1101px){.midrow h4{display:-webkit-box;-webkit-line-clamp:4;line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;min-height:calc(4*1.42em)}}
+@media(max-width:1100px){.catgrid{grid-template-columns:1fr 1fr}.catgrid .col3{grid-column:1/-1}}
 @media(max-width:600px){.catgrid{grid-template-columns:1fr}.cathead h2{font-size:28px}}
 /* article */
 .article{max-width:780px;margin:0 auto;padding:34px 0 10px}
@@ -1062,8 +1070,8 @@ function home(){
    h+='<section class="cat"><div class="cathead"><h2><a href="'+catHref(c)+'">'+esc(catName(c))+'</a></h2><span class="n">'+list.length+' '+t().stories+'</span><a class="more" href="'+catHref(c)+'">'+esc(t().more(catName(c)))+'</a></div>'
     +'<div class="chips">'+tags.slice(0,6).map(function(x){return '<a href="'+searchHref(x)+'">'+esc(tagName(x))+'</a>'}).join('')+'</div>'
     +'<div class="catgrid"><a class="feat" href="'+articleHref(feat.id)+'">'+cover(feat,'md')+'<div class="d">'+dateOf(feat)+'</div><h3>'+esc(titleOf(feat))+'</h3><p>'+esc(sumOf(feat))+'</p></a>'
-    +'<div>'+mid.map(function(a){return '<a class="midrow" href="'+articleHref(a.id)+'">'+cover(a,'sm')+'<div><div class="d">'+dateOf(a)+'</div><h4>'+esc(titleOf(a))+'</h4></div></a>'}).join('')+'</div>'
-    +'<div class="col3">'+rest.map(function(a){return '<a class="midrow" href="'+articleHref(a.id)+'">'+cover(a,'sm')+'<div><div class="d">'+dateOf(a)+'</div><h4>'+esc(titleOf(a))+'</h4></div></a>'}).join('')+'</div>'
+    +'<div>'+mid.map(function(a){return '<a class="midrow" title="'+esc(titleOf(a))+'" href="'+articleHref(a.id)+'">'+cover(a,'sm')+'<div><div class="d">'+dateOf(a)+'</div><h4>'+esc(titleOf(a))+'</h4></div></a>'}).join('')+'</div>'
+    +'<div class="col3">'+rest.map(function(a){return '<a class="midrow" title="'+esc(titleOf(a))+'" href="'+articleHref(a.id)+'">'+cover(a,'sm')+'<div><div class="d">'+dateOf(a)+'</div><h4>'+esc(titleOf(a))+'</h4></div></a>'}).join('')+'</div>'
     +'</div></section>';
  });
  app.innerHTML=h;
