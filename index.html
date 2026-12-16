@@ -142,7 +142,6 @@ section.cat{border-top:1px solid var(--line);margin-top:44px;padding-top:30px}
 .listhead h1{font-size:40px;margin:0 0 8px;letter-spacing:-.02em}
 .listhead p{color:var(--muted);line-height:1.6;max-width:640px}
 .rows{margin:18px 0 10px}
-.showmore{display:flex;justify-content:center;padding:26px 0 8px}.showmore .btn{padding:12px 28px}.showmore .btn:hover{border-color:var(--lime);color:var(--lime)}
 .rowitem{display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}@media(max-width:600px){.rowitem{grid-template-columns:168px minmax(0,1fr);gap:14px}.rowitem h3{font-size:17px}.rowitem p{font-size:14px}}
 .rowitem h3{margin:6px 0 6px;font-size:20px;line-height:1.35}
 .rowitem p{margin:0;color:var(--muted);line-height:1.55;font-size:15px}
@@ -851,7 +850,7 @@ var T={
   copy:"Copy Square post",download:"Download cover 1200×675",copied:"Square post copied",
   copyFail:"Copy failed — the text is selected, copy it manually",downloaded:"Cover downloaded",
   previewNote:"If the download does not start, long-press or right-click this cover to save it.",
-  newest:"stories · newest first",showAll:function(n){return "Show all "+n+" stories"},bio:"Daily news on AI, crypto, macro and US stocks — collected every morning, every cover in the same style.",
+  newest:"stories · newest first",bio:"Daily news on AI, crypto, macro and US stocks — collected every morning, every cover in the same style.",
   footTag:" — daily news, collected every morning.",
   justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow"},
  zh:{author:"作者",authors:"作者",storyCount:function(n){return n+" 則新聞"},latest:"最新",stories:"則新聞",more:function(c){return "更多"+c+" →"},by:"作者",
@@ -861,7 +860,7 @@ var T={
   copy:"複製 Square 貼文",download:"下載封面 1200×675",copied:"Square 貼文已複製",
   copyFail:"複製失敗——文字已選取，請手動複製",downloaded:"封面圖已下載",
   previewNote:"如果下載沒有開始，長按或右鍵這張封面圖即可儲存。",
-  newest:"則新聞 · 最新在前",showAll:function(n){return "顯示全部 "+n+" 則新聞"},bio:"每天早上收集 AI、加密貨幣、宏觀與美股新聞，每張封面都是同一套版式。",
+  newest:"則新聞 · 最新在前",bio:"每天早上收集 AI、加密貨幣、宏觀與美股新聞，每張封面都是同一套版式。",
   footTag:" — 每日新聞，每天早上收集。",
   justIn:"⚡ 快訊",home:"最新",slideLabel:"最新新聞幻燈片"}
 };
@@ -1074,14 +1073,13 @@ function home(){
 function rowItem(a){
  return '<a class="rowitem" href="'+articleHref(a.id)+'">'+cover(a,'sm')+'<div><span class="kicker" style="font-size:13px">'+esc(catName(a.cat))+'</span><span class="meta">'+dateOf(a)+' · '+readOf(a)+'</span><h3>'+esc(titleOf(a))+'</h3><p>'+esc(sumOf(a))+'</p></div></a>';
 }
-function catView(c,showAll){
+function catView(c){
  stopSlideshow();
  chrome(c);
  var list=byCat(c);
- /* at most 9 stories up front; older ones are hidden until Show all */
- var shown=showAll?list:list.slice(0,9);
- app.innerHTML='<div class="listhead"><h1>'+esc(catName(c))+'</h1><p>'+list.length+' '+t().newest+'</p></div><div class="rows">'+shown.map(rowItem).join('')+'</div>'
-  +(!showAll&&list.length>9?'<div class="showmore"><button type="button" class="btn ghost" data-show-all="'+esc(c)+'">'+esc(t().showAll(list.length))+'</button></div>':'');
+ /* the category page (via the More link) shows every story;
+    only the homepage caps each topic at 9 */
+ app.innerHTML='<div class="listhead"><h1>'+esc(catName(c))+'</h1><p>'+list.length+' '+t().newest+'</p></div><div class="rows">'+list.map(rowItem).join('')+'</div>';
 }
 function authorView(){
  stopSlideshow();
@@ -1251,9 +1249,6 @@ function downloadCover(id){
 app.addEventListener('click',function(e){
  var copy=e.target.closest?e.target.closest('[data-copy]'):null;
  var dl=e.target.closest?e.target.closest('[data-download]'):null;
- var more=e.target.closest?e.target.closest('[data-show-all]'):null;
- if(more){catView(more.getAttribute('data-show-all'),true);
-   var rows=app.querySelectorAll('.rowitem');if(rows[9])rows[9].focus()}
  if(copy)copySquare(copy.getAttribute('data-copy'));
  if(dl)downloadCover(dl.getAttribute('data-download'));
 });
