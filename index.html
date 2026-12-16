@@ -51,6 +51,14 @@ nav a:hover,nav a.on{color:var(--lime)}
 .mobilenav a{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:9px 14px;white-space:nowrap;font-size:14px}
 .mobilenav a.on{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:700}
 @media(max-width:900px){.mobilenav{display:flex}}
+/* follow links — Threads / Binance Square */
+.follow{display:flex;gap:6px;flex:none;align-items:center}
+.follow a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel2);color:var(--muted);border-radius:999px;padding:8px 12px;font-size:12.5px;font-weight:700;line-height:1;white-space:nowrap}
+.follow a:hover{color:var(--lime);border-color:var(--lime)}
+.follow .fmark{font-size:14px;font-weight:800;line-height:1}
+.follow svg{width:13px;height:13px;fill:currentColor;flex:none}
+@media(max-width:640px){.hfollow a{padding:8px 9px}.hfollow .flabel{display:none}.hfollow .fmark{font-size:15px}.hfollow svg{width:15px;height:15px}}
+@media(max-width:480px){.head{gap:8px}.search{min-width:52px;padding:0 8px}}
 /* cover — one uniform style everywhere: wide 16:9, full-bleed photo,
    brand top-left, one lime-block headline + one white sub-headline, no % change.
    The site and Binance Square share this same 16:9 image: the Square
@@ -175,9 +183,9 @@ section.cat{border-top:1px solid var(--line);margin-top:44px;padding-top:30px}
 .authorhead h1 .bolt{width:13px;height:42px}
 .authorhead p{margin:0;color:var(--muted)}
 .article .byline.authorline{margin:-4px 0 16px}
-.authorshead{font-size:15px;margin:34px 0 6px;display:flex;align-items:center;gap:8px}
+.authorshead{font-size:15px;margin:34px 0 6px;display:none;align-items:center;gap:8px}
 .authorshead::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lime)}
-.authors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
+.authors{display:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
 .authoritem{display:flex;gap:12px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);min-width:0}
 .initials{width:38px;height:38px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);color:var(--lime);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}
 .authorname{font-weight:700;line-height:1.35;padding-top:9px}
@@ -207,6 +215,10 @@ footer .bolt{width:6px;height:19px}footer a:hover{color:var(--lime)}
     <div class="sp"></div>
     <label class="search"><input id="q" type="search" placeholder="Search" aria-label="Search news"></label>
     <div class="langtoggle" role="group" aria-label="Language / 語言"><a id="lang-en" href="#/" hreflang="en">EN</a><a id="lang-zh" href="#/zh" hreflang="zh-Hant">中文</a></div>
+    <div class="follow hfollow">
+      <a href="https://www.threads.net/@timu.dolares" target="_blank" rel="noopener" aria-label="Follow Dollar Flash on Threads" title="Threads"><span class="fmark" aria-hidden="true">@</span><span class="flabel">Threads</span></a>
+      <a href="https://www.binance.com/zh-TC/square/profile/square-creator-621492548" target="_blank" rel="noopener" aria-label="Follow Dollar Flash on Binance Square" title="Binance Square"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4 16.6 12 12 16.6 7.4 12Z"/><path d="M12 1.4 14.9 4.3 12 7.2 9.1 4.3Z"/><path d="M12 16.8 14.9 19.7 12 22.6 9.1 19.7Z"/><path d="M4.3 9.1 7.2 12 4.3 14.9 1.4 12Z"/><path d="M19.7 9.1 22.6 12 19.7 14.9 16.8 12Z"/></svg><span class="flabel">Binance Square</span></a>
+    </div>
   </div>
   <div class="mobilenav" id="mnav"></div>
 </div></header>
@@ -215,6 +227,10 @@ footer .bolt{width:6px;height:19px}footer a:hover{color:var(--lime)}
   <span><b class="brandline"><span>Dollar</span><svg class="bolt" viewBox="0 0 28 90" aria-hidden="true"><path d="M16 0h12L11 47h9L5 90l5-43H0z" fill="#d4f542"/></svg><span>Flash</span></b></span>
   <span id="foot-cats"></span>
   <span id="foot-about"></span>
+  <span class="follow">
+    <a href="https://www.threads.net/@timu.dolares" target="_blank" rel="noopener" aria-label="Follow Dollar Flash on Threads"><span class="fmark" aria-hidden="true">@</span><span class="flabel">Threads</span></a>
+    <a href="https://www.binance.com/zh-TC/square/profile/square-creator-621492548" target="_blank" rel="noopener" aria-label="Follow Dollar Flash on Binance Square"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4 16.6 12 12 16.6 7.4 12Z"/><path d="M12 1.4 14.9 4.3 12 7.2 9.1 4.3Z"/><path d="M12 16.8 14.9 19.7 12 22.6 9.1 19.7Z"/><path d="M4.3 9.1 7.2 12 4.3 14.9 1.4 12Z"/><path d="M19.7 9.1 22.6 12 19.7 14.9 16.8 12Z"/></svg><span class="flabel">Binance Square</span></a>
+  </span>
   <span id="footdate"></span>
   <p id="foot-disclaimer"></p>
 </div></footer>
