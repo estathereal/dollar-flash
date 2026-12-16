@@ -6,6 +6,21 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="assets/logo.svg">
 <title>Dollar ⚡ Flash — Daily News</title>
+<!-- Google Analytics 4 (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H54VCR2D95"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-H54VCR2D95');
+  // Hash routing (#/article/...): send a page_view on every route change.
+  window.addEventListener('hashchange', function () {
+    gtag('event', 'page_view', {
+      page_path: location.pathname + location.hash,
+      page_title: document.title
+    });
+  });
+</script>
 <style>
 :root{--bg:#090c0b;--panel:#121715;--panel2:#171d1a;--line:#232b27;--text:#f2f4f1;--muted:#9aa69e;--lime:#d4f542;--ink:#10130a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -160,9 +175,9 @@ section.cat{border-top:1px solid var(--line);margin-top:44px;padding-top:30px}
 .authorhead h1 .bolt{width:13px;height:42px}
 .authorhead p{margin:0;color:var(--muted)}
 .article .byline.authorline{margin:-4px 0 16px}
-.authorshead{font-size:15px;margin:34px 0 6px;display:none;align-items:center;gap:8px}
+.authorshead{font-size:15px;margin:34px 0 6px;display:flex;align-items:center;gap:8px}
 .authorshead::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lime)}
-.authors{display:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
+.authors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
 .authoritem{display:flex;gap:12px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);min-width:0}
 .initials{width:38px;height:38px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);color:var(--lime);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}
 .authorname{font-weight:700;line-height:1.35;padding-top:9px}
