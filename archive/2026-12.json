@@ -1,0 +1,333 @@
+[
+  {
+    "id": "nvidia-mellanox",
+    "cat": "AI Tech",
+    "date": "Dec 8, 2026",
+    "time": "07:45",
+    "read": "2 min read",
+    "img": "assets/nvidia-mellanox.svg",
+    "alt": "An NVIDIA chip on a circuit board",
+    "cover": "Nvidia's secret Beijing pact",
+    "sub": "Seven binding conditions, two never made public",
+    "title": "Transcript Confirms Nvidia Accepted Seven Binding Conditions From Beijing in Mellanox Deal",
+    "sum": "The House Select Committee on China released the full transcript of Nvidia general counsel Tim Teter's interview, confirming conditions accepted to win approval of the 2020 Mellanox acquisition.",
+    "lede": "A released transcript confirms Nvidia accepted seven legally binding conditions from Chinese regulators to win approval of its 2020 Mellanox acquisition, two of them never made public. Nvidia also filed a late-filing notice on December 4 instead of its 10-Q, with a filing deadline of December 9.",
+    "body": [
+      "## Two concessions covered engineering in Israel and supply to China",
+      "The House Select Committee on China released the full transcript of Nvidia general counsel Tim Teter's transcribed interview, AI Daily Digest reported. One concession was to keep Mellanox engineering operations in Israel rather than move them to the United States. Another was a commitment to keep supplying the Chinese market with Nvidia accelerators and Mellanox networking hardware, which connects servers inside data centres.",
+      "## Nvidia filed a late notice instead of its quarterly report",
+      "| Date | Event |",
+      "| 2020 | Mellanox acquisition approved and closed, with seven binding conditions |",
+      "| October 25 | Quarter covered by the delayed 10-Q ended |",
+      "| December 4 | Nvidia filed a late-filing notice and disclosed material weaknesses |",
+      "| December 9 | Filing deadline for the delayed report |",
+      "A 10-Q is the quarterly report US-listed companies must file, AI Breakfast noted. Nvidia disclosed material weaknesses in internal control over financial reporting, meaning the controls meant to catch errors in the numbers were found deficient.",
+      "## Two of the seven conditions remain undisclosed",
+      "Two of the seven legally binding conditions were never made public, AI Daily Digest reported. The conditions described in the interview are engineering kept in Israel and continued supply of accelerators and networking hardware to the Chinese market."
+    ],
+    "tags": [
+      "Nvidia",
+      "China",
+      "Chips",
+      "Export Controls"
+    ],
+    "sources": [
+      [
+        "AI Daily Digest — December 8, 2026",
+        "https://github.com/diclogic/ai-daily-digest/issues/237"
+      ],
+      [
+        "AI Breakfast — Nvidia missed its 10-Q and told investors not to rely on its auditor",
+        "https://aibreakfast.beehiiv.com/p/openai-and-anthropic-say-their-models-found-major-weaknesses-in-cryptography-in-use-today"
+      ]
+    ],
+    "zh": {
+      "title": "紀錄證實：Nvidia 為 Mellanox 交易接受北京七項具約束力條件",
+      "sum": "美國眾議院中國問題特別委員會公布 Nvidia 法務長 Tim Teter 訪談的完整紀錄，證實該公司為取得 2020 年 Mellanox 收購案批准所接受的條件。",
+      "lede": "已發布的紀錄證實 Nvidia 為取得 2020 年 Mellanox 收購批准，接受中國監管機構七項具法律約束力的條件，其中兩項從未公開。Nvidia 也於 12 月 4 日提交延遲申報通知而非 10-Q，申報期限為 12 月 9 日。",
+      "body": [
+        "## 兩項讓步涉及以色列工程業務與對中國供應",
+        "美國眾議院中國問題特別委員會發布 Nvidia 總法律顧問 Tim Teter 訪談的完整紀錄，據 AI Daily Digest 報道。其中一項讓步是把 Mellanox 工程業務留在以色列，而非遷往美國。另一項是承諾繼續向中國市場供應 Nvidia 加速器與 Mellanox 網絡硬件，網絡硬件負責連接數據中心內的伺服器。",
+        "## Nvidia 提交延遲通知而非季度報告",
+        "| 日期 | 事件 |",
+        "| 2020 年 | Mellanox 收購獲批並完成，附七項具約束力條件 |",
+        "| 10 月 25 日 | 延遲 10-Q 所涵蓋季度結束 |",
+        "| 12 月 4 日 | Nvidia 提交延遲申報通知並披露重大弱點 |",
+        "| 12 月 9 日 | 延遲報告的申報期限 |",
+        "10-Q 是美國上市公司必須提交的季度報告，AI Breakfast 指。Nvidia 披露財務報告內部控制存在重大弱點，即旨在發現數字錯誤的控制被認定不足。",
+        "## 七項條件中有兩項仍未披露",
+        "七項具法律約束力的條件中有兩項從未公開，據 AI Daily Digest 報道。訪談中描述的條件是工程業務留在以色列，以及繼續向中國市場供應加速器與網絡硬件。"
+      ]
+    }
+  },
+  {
+    "id": "tesla-spacex",
+    "cat": "US Stocks",
+    "date": "Dec 8, 2026",
+    "time": "06:10",
+    "read": "2 min read",
+    "img": "assets/tesla-spacex.svg",
+    "alt": "A SpaceX rocket launching at dusk",
+    "cover": "Tesla–SpaceX merger talks end",
+    "sub": "Both sides failed to agree on valuation",
+    "title": "Tesla and SpaceX Suddenly End Mega-Merger Talks Over Valuation Deadlock",
+    "sum": "Tesla and SpaceX abruptly called off months-long merger talks after failing to agree on terms including valuation, ending what could have been the largest corporate merger in history.",
+    "lede": "Tesla and SpaceX called off months-long merger talks on Monday after failing to agree on terms including valuation and disbanded special committees formed in October. Tesla was valued at $1.62 trillion at Friday's close and SpaceX at $1.79 trillion.",
+    "body": [
+      "## SpaceX carried the larger valuation of the two companies",
+      "Tesla was valued at $1.62 trillion at Friday's close and fell sharply after the announcement, OilPrice reported. SpaceX was valued at $1.79 trillion. A completed deal could have been the largest corporate merger in history, Channel News Asia reported.",
+      "## Both companies disbanded committees formed in October",
+      "Tesla and SpaceX formed special committees in October to explore a merger, Channel News Asia reported. A special committee is the body each side uses to evaluate terms independently when a deal involves related parties. Both companies said on Monday they had disbanded those committees after failing to agree on terms including valuation.",
+      "## The two companies are still building the Terafab chip plant in Texas",
+      "Tesla and SpaceX are still jointly building Terafab, a chip plant in Texas, OilPrice reported. Elon Musk has called Terafab central to securing enough semiconductors for the companies' AI and robotics ambitions. Tesla's valuation is set by public trading, while SpaceX's valuation is set by private negotiation, Channel News Asia noted."
+    ],
+    "tags": [
+      "Tesla",
+      "SpaceX",
+      "Elon Musk",
+      "M&A"
+    ],
+    "sources": [
+      [
+        "Channel News Asia — Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+        "https://www.channelnewsasia.com/business/tesla-spacex-suddenly-end-mega-merger-talks-over-valuation-deadlock-6636716"
+      ],
+      [
+        "OilPrice — Tesla and SpaceX Call Off Merger Over Valuation",
+        "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html"
+      ]
+    ],
+    "zh": {
+      "title": "特斯拉與 SpaceX 因估值僵局，突然終止巨型合併談判",
+      "sum": "特斯拉與 SpaceX 在未能就包括估值在內的條款達成共識後，突然叫停長達數月的合併談判，結束了本可能成為史上最大企業合併的交易。",
+      "lede": "特斯拉與 SpaceX 週一因未能就包括估值在內的條款達成一致，終止歷時數月的合併談判，並解散 10 月成立的特別委員會。特斯拉週五收盤估值為 1.62 兆美元，SpaceX 為 1.79 兆美元。",
+      "body": [
+        "## SpaceX 的估值高於特斯拉",
+        "特斯拉週五收盤估值為 1.62 兆美元，公告後股價急跌，據 OilPrice 報道。SpaceX 估值為 1.79 兆美元。交易若完成，可能成為史上最大企業合併，Channel News Asia 指。",
+        "## 兩家公司解散 10 月成立的委員會",
+        "特斯拉與 SpaceX 於 10 月成立特別委員會探索合併，據 Channel News Asia 報道。特別委員會是交易涉及關聯方時，各方用來獨立評估條款的組織。兩家公司週一表示，因未能就包括估值在內的條款達成一致，已解散委員會。",
+        "## 兩家公司仍在德州合建 Terafab 晶片廠",
+        "特斯拉與 SpaceX 仍在合建德州的 Terafab 晶片廠，OilPrice 指。Elon Musk 稱 Terafab 對確保兩家公司 AI 與機器人業務所需半導體至關重要。特斯拉估值由公開交易決定，SpaceX 估值由私人談判決定，據 Channel News Asia 報道。"
+      ]
+    }
+  },
+  {
+    "id": "fed-hike-dots",
+    "cat": "Macro",
+    "date": "Dec 8, 2026",
+    "time": "21:00",
+    "read": "2 min read",
+    "img": "assets/fed-hike-dots.svg",
+    "alt": "The Federal Reserve building in Washington",
+    "cover": "Fed hike is priced in",
+    "sub": "The 2027 dot plot is the real event",
+    "title": "Fed Set to Hike Rates Wednesday: The Decision Is Priced, the 2027 Dots Are Not",
+    "sum": "Futures price a near-certain quarter-point hike on December 9, taking the target range to 4.00%–4.25%. The new information will be the 2027 path in the projections.",
+    "lede": "Futures priced a 99% chance of a 25 basis point Federal Reserve hike on December 9, taking the target range to 4.00%–4.25%. Forecasters expected the new projections to show at least one more hike in 2027, after September's median dot showed none.",
+    "body": [
+      "## The decision and projections are due at 2:00 p.m. Eastern on Wednesday",
+      "| Date and time | Event |",
+      "| December 8–9 | Federal Open Market Committee meeting |",
+      "| Wednesday 2:00 p.m. Eastern | Rate decision and new economic projections |",
+      "| Wednesday 2:30 p.m. Eastern | Press conference by Chair Kevin Warsh |",
+      "| Thursday | November CPI inflation reading |",
+      "The target range going into the meeting was 3.75% to 4.00%, CNBC TV18 reported. Fed funds futures priced a 99% chance of a 25 basis point hike on the morning of December 8, with no chance of a cut; a basis point is one hundredth of a percentage point.",
+      "## September's median dot pointed to no hikes in 2027",
+      "The dot plot records each participant's view of where the rate should be at the end of coming years, and the median dot is treated as the committee's central path, Tech Bulletin explained. September's median dot pointed to no hikes in 2027. Most forecasters expected the new dots to show at least one more hike in 2027, and some expected two.",
+      "## The dots are participant projections published four times a year",
+      "The Federal Open Market Committee publishes economic projections four times a year, Tech Bulletin reported. Each participant submits the rate path they judge appropriate, and the December projections are the first updated path since September."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Rates",
+      "Inflation"
+    ],
+    "sources": [
+      [
+        "Tech Bulletin — What Happens to Tech Stocks When the Fed Cuts Rates?",
+        "https://www.techbulletin.io/insights/fed-rate-cuts-and-tech-stocks"
+      ],
+      [
+        "CNBC TV18 via TradingView — Fed December 2026 meeting",
+        "https://www.tradingview.com/news/cnbctv:0135bdd1b094b:0/"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會週三料升息：決策已被定價，2027 年點陣圖才是關鍵",
+      "sum": "期貨市場定價 12 月 9 日幾乎確定升息一碼，目標區間升至 4.00%–4.25%。真正的新資訊將是經濟預測中的 2027 年路徑。",
+      "lede": "期貨定價聯準會 12 月 9 日升息 25 個基點的機率為 99%，目標區間升至 4.00%–4.25%。預測者預期新預測顯示 2027 年至少再升息一次，9 月點陣圖中位數則顯示不升息。",
+      "body": [
+        "## 決策與預測於週三東部時間下午 2 時公布",
+        "| 日期與時間 | 事件 |",
+        "| 12 月 8 至 9 日 | 聯邦公開市場委員會會議 |",
+        "| 週三東部時間下午 2 時 | 利率決策與新經濟預測 |",
+        "| 週三東部時間下午 2 時 30 分 | 主席 Kevin Warsh 記者會 |",
+        "| 週四 | 11 月 CPI 通膨數據 |",
+        "會議前的目標區間為 3.75% 至 4.00%，據 CNBC TV18 報道。12 月 8 日上午聯邦基金期貨定價升息 25 個基點的機率為 99%，減息機率為零；一個基點是百分之一個百分點。",
+        "## 9 月點陣圖中位數指向 2027 年不升息",
+        "點陣圖記錄每位成員對未來幾年利率應在何處的看法，中位數被視為委員會的中心路徑，Tech Bulletin 指。9 月點陣圖中位數指向 2027 年不升息。多數預測者預期新點陣圖顯示 2027 年至少再升息一次，部分預期兩次。",
+        "## 點陣圖是每年公布四次的成員預測",
+        "聯邦公開市場委員會每年公布四次經濟預測，據 Tech Bulletin 報道。每位成員提交其認為合適的利率路徑，12 月預測是 9 月以來首份更新路徑。"
+      ]
+    }
+  },
+  {
+    "id": "rba-hold",
+    "cat": "Macro",
+    "date": "Dec 8, 2026",
+    "time": "13:25",
+    "read": "2 min read",
+    "img": "assets/rba-hold.svg",
+    "alt": "Sydney harbour and skyline",
+    "cover": "RBA holds at 4.85%",
+    "sub": "Inflation seen above 3% for most of 2027",
+    "title": "Australia's Central Bank Holds Cash Rate at 4.85% in Final Decision of 2026",
+    "sum": "The Reserve Bank of Australia held its cash rate at 4.85% in a unanimous decision and said inflation is likely to stay above 3% for most of 2027.",
+    "lede": "The Reserve Bank of Australia held its cash rate at 4.85% on Tuesday in a unanimous decision, its final decision of 2026. The bank said inflation was likely to stay above 3% for most of 2027.",
+    "body": [
+      "## No board member voted for a move in either direction",
+      "The Reserve Bank of Australia held the cash rate at 4.85% on Tuesday morning, LiquidityFinder reported. The cash rate is the overnight rate the bank targets to influence borrowing costs across the Australian economy. The decision was unanimous, meaning no member voted to raise or cut.",
+      "## The bank put inflation above 3% for most of 2027",
+      "Inflation was likely to stay above 3% for most of 2027, the bank said. A cash rate of 4.85% with inflation above 3% leaves a gap of less than 1.85 percentage points between the policy rate and inflation on the bank's numbers, LiquidityFinder noted.",
+      "## The US 10-year yield held near 5.01% and the dollar index near 104.65",
+      "The hold came as risk sentiment tried to recover ahead of Wednesday's Federal Open Market Committee decision in the United States, LiquidityFinder reported. US Treasury yields were steady, with the 10-year near 5.01% and the dollar index around 104.65."
+    ],
+    "tags": [
+      "RBA",
+      "Australia",
+      "Rates"
+    ],
+    "sources": [
+      [
+        "LiquidityFinder — Market Quick Take, 8 December 2026",
+        "https://liquidityfinder.com/post/market-quick-take-risk-sentiment-trying-to-recover-from-tuesday-dip-8-december-2026-MFuill"
+      ],
+      [
+        "The Fed hike is priced, so the 2027 dots will set the tone",
+        "https://www.linkedin.com/pulse/fed-hike-priced-so-2027-dots-set-tone-christopher-tahir-mtj2c"
+      ]
+    ],
+    "zh": {
+      "title": "澳洲央行維持現金利率 4.85%，為 2026 年最後一次決策",
+      "sum": "澳洲儲備銀行一致決議維持現金利率於 4.85%，並表示通膨可能在 2027 年大部分時間維持在 3% 以上。",
+      "lede": "澳洲儲備銀行週二一致決定維持現金利率於 4.85%，為 2026 年最後一次決策。該行表示通膨可能在 2027 年大部分時間維持在 3% 以上。",
+      "body": [
+        "## 沒有委員投票支持升息或減息",
+        "澳洲儲備銀行週二上午維持現金利率於 4.85%，據 LiquidityFinder 報道。現金利率是該行用來影響澳洲整體借貸成本的隔夜利率目標。決策一致通過，即沒有委員投票升息或減息。",
+        "## 該行預計通膨在 2027 年大部分時間高於 3%",
+        "該行表示通膨可能在 2027 年大部分時間維持在 3% 以上。依該行數字，現金利率 4.85% 而通膨高於 3%，政策利率與通膨之間的差距少於 1.85 個百分點，LiquidityFinder 指。",
+        "## 美國 10 年期債息維持在 5.01% 附近，美元指數約 104.65",
+        "這次維持利率發生在美國聯邦公開市場委員會週三決策前，市場風險情緒嘗試回穩之際，據 LiquidityFinder 報道。美國國債債息穩定，10 年期債息接近 5.01%，美元指數約 104.65。"
+      ]
+    }
+  },
+  {
+    "id": "jpm-three-hikes",
+    "cat": "Forecasts",
+    "date": "Dec 8, 2026",
+    "time": "18:15",
+    "read": "2 min read",
+    "img": "assets/jpm-three-hikes.svg",
+    "alt": "The New York Stock Exchange building",
+    "cover": "JPMorgan sees three straight hikes",
+    "sub": "December, January and March, on sticky inflation",
+    "title": "JPMorgan Predicts Fed Will Hike Three Consecutive Times, to 4.50%–4.75%",
+    "sum": "JPMorgan went further than consensus, predicting hikes in December, January and March driven by sticky inflation rather than labor market conditions.",
+    "lede": "JPMorgan predicts the Federal Reserve will hike in December, January and March, taking the federal funds rate to 4.50%–4.75%. Prediction markets put the probability of the December hike alone at 97% to 98%.",
+    "body": [
+      "## JPMorgan's path reaches 4.50%–4.75% by March",
+      "| Meeting | JPMorgan forecast range |",
+      "| December | 4.00%–4.25% |",
+      "| January | 4.25%–4.50% |",
+      "| March | 4.50%–4.75% |",
+      "JPMorgan attributed its three-hike forecast to sticky inflation rather than labor market conditions, Market Flux reported. Each step in the forecast is a 25 basis point hike, a rise of 0.25 percentage points.",
+      "## Bank of America expected the median dot to show two more 2027 hikes",
+      "Bank of America expected a 25 basis point move this week, Tech Bulletin reported. Bank of America also expected the median dot in the new Summary of Economic Projections to show two additional hikes in 2027. The median dot is the middle participant projection for the rate path.",
+      "## A median dot of 4.9% or higher was cited as a market catalyst",
+      "A median dot projection of 4.9% or higher would signal continued tightening into next year, Market Flux reported. That level was seen as a key catalyst for the dollar, gold and equities. Prediction markets priced the December hike at 97% to 98%, Tech Bulletin reported."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "JPMorgan",
+      "Forecast"
+    ],
+    "sources": [
+      [
+        "Market Flux — Fed Rate Hike of 25 Basis Points Seen as Near-Certain for Wednesday",
+        "https://news.marketflux.io/news/us-dollar-holds-above-104-50-as-markets-brace-for-fed-rate-decision-0557924b9a1f1b62398a7e59def204cf.html"
+      ],
+      [
+        "Tech Bulletin — What Happens to Tech Stocks When the Fed Cuts Rates?",
+        "https://www.techbulletin.io/insights/fed-rate-cuts-and-tech-stocks"
+      ]
+    ],
+    "zh": {
+      "title": "摩根大通預測聯準會連續升息三次，至 4.50%–4.75%",
+      "sum": "摩根大通的看法比市場共識更鷹派，預測聯準會將在 12 月、1 月與 3 月升息，原因是通膨黏著，而非勞動市場狀況。",
+      "lede": "摩根大通預測聯準會將在 12 月、1 月與 3 月升息，聯邦基金利率升至 4.50%–4.75%。預測市場定價單是 12 月升息的機率為 97% 至 98%。",
+      "body": [
+        "## 摩根大通的路徑在 3 月升至 4.50%–4.75%",
+        "| 會議 | 摩根大通預測區間 |",
+        "| 12 月 | 4.00%–4.25% |",
+        "| 1 月 | 4.25%–4.50% |",
+        "| 3 月 | 4.50%–4.75% |",
+        "摩根大通把三次升息預測歸因於通膨黏性，而非勞動市場狀況，據 Market Flux 報道。預測中每一步都是升息 25 個基點，即上升 0.25 個百分點。",
+        "## 美國銀行預期點陣圖中位數顯示 2027 年再升息兩次",
+        "美國銀行預期本週升息 25 個基點，Tech Bulletin 指。美國銀行也預期新經濟預測摘要的點陣圖中位數顯示 2027 年再升息兩次。點陣圖中位數是成員利率路徑預測的中間值。",
+        "## 點陣圖中位數達 4.9% 或以上被指為市場催化因素",
+        "點陣圖中位數預測達 4.9% 或以上，將顯示明年持續緊縮，據 Market Flux 報道。該水準被視為美元、黃金與股票的關鍵催化因素。預測市場定價 12 月升息機率為 97% 至 98%，Tech Bulletin 指。"
+      ]
+    }
+  },
+  {
+    "id": "btc-forecast-cut",
+    "cat": "Forecasts",
+    "date": "Dec 8, 2026",
+    "time": "10:05",
+    "read": "2 min read",
+    "img": "assets/btc-forecast-cut.svg",
+    "alt": "A trader watching market screens",
+    "cover": "Standard Chartered cuts Bitcoin target",
+    "sub": "2026 forecast lowered after the quantum selloff",
+    "title": "Standard Chartered Cuts 2026 Bitcoin Price Forecast to $60,000 From $100,000",
+    "sum": "The bank cut its 2026 Bitcoin forecast on Friday as quantum fears drove spot Bitcoin ETFs to their second-largest weekly outflow on record.",
+    "lede": "Standard Chartered cut its 2026 Bitcoin price forecast on Friday to $60,000 from $100,000, a reduction of 40%. Spot Bitcoin ETFs recorded $1.8 billion of outflows in the week ended December 4, the second-largest weekly outflow on record.",
+    "body": [
+      "## Geoff Kendrick pointed to about 2 million BTC with collectable public keys",
+      "Geoff Kendrick, Standard Chartered's global head of digital assets research, pointed to roughly 2 million BTC in self-custodied wallets whose public keys could be collected today and exploited later, BigGo Finance reported. A self-custodied wallet is controlled by its owner rather than an exchange or custodian. US agencies had urged a faster move to post-quantum cryptography over that exposure.",
+      "## BlackRock's IBIT accounted for $1.54 billion of the ETF outflow",
+      "Spot Bitcoin ETF outflows were $1.8 billion for the week ended December 4, in SoSoValue data cited by CoinMarketCap. $1.54 billion of that outflow came from BlackRock's IBIT fund.",
+      "## Bitcoin rebounded 19% from Saturday's low and stalled near $48,000",
+      "Bitcoin rose as much as 19% from Saturday's low of $40,864, BigGo Finance reported. Bitcoin gained 7.9% on Sunday, its best day since February 6, and the rally stalled near $48,000. The reduced $60,000 forecast sits about $12,000 above that $48,000 level."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Forecast",
+      "ETF",
+      "BlackRock"
+    ],
+    "sources": [
+      [
+        "BigGo Finance — Bitcoin Slides 21% in a Week as Quantum Fears Hit Wallets",
+        "https://finance.biggo.com/news/9a1da8f3-6faa-495e-bcdd-136f2c873a8a"
+      ],
+      [
+        "CoinMarketCap — Tom Lee Says Markets Overreacted to Bitcoin Quantum Scare",
+        "https://coinmarketcap.com/academy/article/eth-btc-ratio-2-month-high-quantum-fears-bitmine"
+      ]
+    ],
+    "zh": {
+      "title": "渣打銀行把比特幣目標價由 100,000 美元下調至 60,000 美元",
+      "sum": "量子恐慌導致現貨比特幣 ETF 出現有紀錄以來第二大單週流出後，該行於週五下調其 2026 年比特幣預測。",
+      "lede": "渣打銀行週五把 2026 年比特幣價格預測由 100,000 美元下調至 60,000 美元，削減 40%。現貨比特幣 ETF 截至 12 月 4 日一週流出 18 億美元，為有紀錄以來第二大單週流出。",
+      "body": [
+        "## Geoff Kendrick 指出約 200 萬枚 BTC 公鑰可被收集",
+        "渣打銀行全球數位資產研究主管 Geoff Kendrick 指出，約 200 萬枚 BTC 放在自託管錢包中，公鑰可能今天被收集、日後被利用，據 BigGo Finance 報道。自託管錢包由持有人控制，而非交易所或託管機構。美國機構曾就這項暴露呼籲加快轉向後量子密碼學。",
+        "## BlackRock 的 IBIT 占 ETF 流出中的 15.4 億美元",
+        "現貨比特幣 ETF 截至 12 月 4 日一週流出 18 億美元，數據來自 CoinMarketCap 引用的 SoSoValue。其中 15.4 億美元來自 BlackRock 的 IBIT 基金。",
+        "## 比特幣自週六低點反彈 19%，在 48,000 美元附近停滯",
+        "比特幣自週六低點 40,864 美元反彈最多 19%，BigGo Finance 指。比特幣週日上漲 7.9%，為 2 月 6 日以來最佳單日表現，漲勢在 48,000 美元附近停滯。下調後的 60,000 美元預測，較該 48,000 美元水準高約 12,000 美元。"
+      ]
+    }
+  }
+]
