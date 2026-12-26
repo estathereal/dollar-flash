@@ -329,5 +329,780 @@
         "比特幣自週六低點 40,864 美元反彈最多 19%，BigGo Finance 指。比特幣週日上漲 7.9%，為 2 月 6 日以來最佳單日表現，漲勢在 48,000 美元附近停滯。下調後的 60,000 美元預測，較該 48,000 美元水準高約 12,000 美元。"
       ]
     }
+  },
+  {
+    "id": "fed-back-to-back",
+    "cat": "Forecasts",
+    "date": "Dec 9, 2026",
+    "time": "09:20",
+    "read": "2 min read",
+    "img": "assets/fed-back-to-back.svg",
+    "alt": "A Wall Street sign and American flags on a bank building",
+    "cover": "Back-to-back hikes expected",
+    "sub": "Economists see December, then January",
+    "title": "Economists Expect Back-to-Back Fed Hikes in December and January",
+    "sum": "A poll of economists expects the Fed to raise rates at its December meeting and again in January, with Bank of America forecasting three hikes ahead and a rules-based rate near 5.2%.",
+    "lede": "Economists in a poll expect the Federal Reserve to raise rates in December and again in January. Bank of America forecasts three hikes ahead, while Vanguard's base case is one hike in the 2027 median projection.",
+    "body": [
+      "## Futures priced a 94.6% chance of a December hike",
+      "The CME FedWatch tool showed a 94.6% chance of a December hike, with the remainder pointing to a 50 basis point increase, JQJO reported. A quarter-point hike would lift the benchmark range to 4.00%–4.25%. Traders priced above 70% odds of one more hike before the end of 2027, WallStreetBets reported.",
+      "## Bank of America cited a rules-based rate near 5.2%",
+      "Bank of America kept its forecast of three hikes ahead, citing a tight labor market despite weak job growth, WallStreetBets reported. Mark Cabana, the bank's head of US rates strategy, said a rules-based approach pointed to a federal funds rate near 5.2%, against a current level of about 3.89%.",
+      "## Vanguard's base case is one 2027 hike in the median dot",
+      "Vanguard's Josh Hirt expected a 25 basis point hike this week, JQJO reported. Vanguard's base case was one hike in 2027 in the median projection, up from zero in the current projection, with the upper end showing as many as three and 2027 inflation around 2.6% to 2.7% at the median. Another preview put the updated dot plot median for 2027 at 4.5%; the dot plot records each participant's projected rate path.",
+      "## November payrolls fell 6,000 and earlier months were revised down by 78,000",
+      "Inflation was 3.8% on the PCE gauge and third-quarter GDP growth was 4.3% annualised, WallStreetBets reported. November payrolls fell 6,000, September and October were revised down by a combined 78,000, and the three-month average job gain was 47,000. Unemployment edged down to 4.0% as the labor force shrank by 178,000 workers."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Forecast",
+      "Rates",
+      "Bank of America"
+    ],
+    "sources": [
+      [
+        "WallStreetBets — Economists expect back-to-back Fed rate hikes as inflation stays high",
+        "https://wallstreetbets.com/news/economists-expect-back-to-back-fed-rate-hikes-as-inflation-stays-high"
+      ],
+      [
+        "JQJO — Fed Set to Raise Rates Dec",
+        "https://jqjo.com/2026-12-08/us/business/en/Fed-Set-to-Raise-Rates-Dec/1347696"
+      ]
+    ],
+    "zh": {
+      "title": "經濟學家預期聯準會 12 月與 1 月連續升息",
+      "sum": "一項經濟學家調查預期聯準會將在 12 月會議升息、1 月再升一次；美國銀行預測未來共升息三次，規則推導的利率接近 5.2%。",
+      "lede": "一項調查中的經濟學家預期聯準會 12 月升息、1 月再升一次。美國銀行預測未來共升息三次，Vanguard 的基本情境則是 2027 年點陣圖中位數顯示升息一次。",
+      "body": [
+        "## 期貨定價 12 月升息機率為 94.6%",
+        "芝加哥商品交易所 FedWatch 工具顯示 12 月升息機率為 94.6%，其餘機率指向升息 50 個基點，據 JQJO 報道。升息一碼將把基準區間升至 4.00%–4.25%。交易員定價 2027 年底前再升息一次的機率超過 70%，WallStreetBets 指。",
+        "## 美國銀行引用規則推導利率接近 5.2%",
+        "美國銀行維持未來升息三次的預測，理由是儘管就業成長疲弱，勞動市場仍然緊俏，據 WallStreetBets 報道。該行美國利率策略主管 Mark Cabana 表示，依規則推導的聯邦基金利率接近 5.2%，目前水準約 3.89%。",
+        "## Vanguard 基本情境為 2027 年點陣圖中位數升息一次",
+        "Vanguard 的 Josh Hirt 預期本週升息 25 個基點，JQJO 指。Vanguard 的基本情境是 2027 年點陣圖中位數升息一次，高於目前預測的零次，上端顯示最多三次，2027 年通膨中位數約 2.6% 至 2.7%。另一份前瞻指出更新後點陣圖對 2027 年的中位數預測為 4.5%；點陣圖記錄每位成員預測的利率路徑。",
+        "## 11 月就業人數減少 6,000，前兩個月下修 78,000",
+        "PCE 通膨為 3.8%，第三季 GDP 年化成長 4.3%，據 WallStreetBets 報道。11 月就業人數減少 6,000，9 月與 10 月合計下修 78,000，三個月平均就業增幅為 47,000。勞動力縮減 178,000 人，失業率降至 4.0%。"
+      ]
+    }
+  },
+  {
+    "id": "btc-quantum",
+    "cat": "Crypto",
+    "date": "Dec 9, 2026",
+    "time": "00:51",
+    "read": "2 min read",
+    "img": "assets/btc-quantum.svg",
+    "alt": "A physical Bitcoin coin on a dark background",
+    "cover": "Quantum fears hit Bitcoin",
+    "sub": "Ether held up better as wallets came under scrutiny",
+    "title": "Bitcoin Slides as Quantum Fears Hit Wallets, While Ethereum Outperforms",
+    "sum": "Bitcoin lost roughly a fifth of its value in a week after U.S. agencies urged a faster move to post-quantum cryptography. Ether fell less, pushing the ETH/BTC ratio to its highest level since late September.",
+    "lede": "Bitcoin fell about 19.8% in seven days to near $47,234 after three US security agencies urged a faster move to post-quantum cryptography. Ether fell about 11.5% over the same stretch to around $1,450, lifting the ETH/BTC ratio to its highest level since late September.",
+    "body": [
+      "## Three US agencies urged faster post-quantum migration on December 2",
+      "Three US security agencies urged organisations on December 2 to accelerate migration to post-quantum cryptography, which is designed to resist attacks by large quantum computers, BigGo Finance reported. Bitcoin fell sharply on Friday in about 35 minutes to a low near $41,666. Spot Bitcoin ETFs recorded $1.8 billion of weekly outflows, the second-largest on record.",
+      "## The ETH/BTC ratio reached about 0.0325 on December 5",
+      "Ether changed hands around $1,450, down about 11.5% in seven days, while Bitcoin traded near $47,234 on Monday, down about 19.8%, in CoinMarketCap data cited by GN Crypto. The ETH/BTC ratio rose close to 0.0325 on December 5, its highest level since late September. The ratio compares Ether's price with Bitcoin's price and is used as a measure of relative strength between the two.",
+      "## About 2 million BTC sit in wallets with collectable public keys",
+      "Concern centred on roughly 2 million BTC in wallets whose public keys could be collected today and exploited later, BigGo Finance reported. A public key is the visible part of a wallet's signing credentials; a sufficiently powerful quantum computer could in principle work backwards from it to the private key. Ethereum developers began studying quantum-resistant cryptography earlier and the Ethereum Foundation funds that research, GN Crypto reported. Coins in wallets with exposed public keys remain exposed until their owners move them."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Quantum",
+      "ETF"
+    ],
+    "sources": [
+      [
+        "BigGo Finance — Bitcoin Slides 21% in a Week as Quantum Fears Hit Wallets",
+        "https://finance.biggo.com/news/9a1da8f3-6faa-495e-bcdd-136f2c873a8a"
+      ],
+      [
+        "GN Crypto — Why Bitcoin Fell More Than Ethereum on Quantum Fears",
+        "https://www.gncrypto.news/news/why-bitcoin-fell-more-than-ethereum-on-quantum-fears/"
+      ]
+    ],
+    "zh": {
+      "title": "量子恐慌衝擊錢包，比特幣下跌，以太幣表現較佳",
+      "sum": "美國機構呼籲加快轉向後量子密碼學後，比特幣一週內跌去約五分之一。以太幣跌幅較小，ETH/BTC 比率升至 9 月下旬以來最高。",
+      "lede": "三個美國安全機構呼籲加快轉向後量子密碼學後，比特幣七天跌約 19.8%，至 47,234 美元附近。以太幣同期跌約 11.5%，至 1,450 美元附近，ETH/BTC 比率升至 9 月下旬以來最高。",
+      "body": [
+        "## 三個美國機構於 12 月 2 日呼籲加快後量子遷移",
+        "三個美國安全機構於 12 月 2 日呼籲各組織加快遷移至後量子密碼學，這類密碼學旨在抵禦大型量子電腦的攻擊，據 BigGo Finance 報道。比特幣週五在約 35 分鐘內急跌，低點接近 41,666 美元。現貨比特幣 ETF 單週流出 18 億美元，為有紀錄以來第二大。",
+        "## ETH/BTC 比率於 12 月 5 日升至約 0.0325",
+        "以太幣報 1,450 美元附近，七天跌約 11.5%；比特幣週一報 47,234 美元附近，跌約 19.8%，數據來自 GN Crypto 引用的 CoinMarketCap。ETH/BTC 比率於 12 月 5 日升至接近 0.0325，為 9 月下旬以來最高。這個比率比較以太幣與比特幣的價格，用作兩者相對強弱的指標。",
+        "## 約 200 萬枚 BTC 放在公鑰可被收集的錢包中",
+        "憂慮集中在約 200 萬枚 BTC，其錢包公鑰可能今天被收集、日後被利用，BigGo Finance 指。公鑰是錢包簽名憑證中可見的部分；夠強大的量子電腦原則上能由公鑰反推私鑰。以太坊開發者較早開始研究抗量子密碼學，以太坊基金會也資助相關研究，據 GN Crypto 報道。公鑰已暴露錢包中的幣，在持有人移動之前仍處於暴露狀態。"
+      ]
+    }
+  },
+  {
+    "id": "bitmine-eth",
+    "cat": "Crypto",
+    "date": "Dec 8, 2026",
+    "time": "19:15",
+    "read": "2 min read",
+    "img": "assets/bitmine-eth.svg",
+    "alt": "A physical Ethereum coin",
+    "cover": "BitMine holds 4.99% of all Ether",
+    "sub": "Tom Lee says markets overreacted to the quantum scare",
+    "title": "Tom Lee Says Markets Overreacted to Bitcoin Quantum Scare as BitMine Reaches 4.99% of Ether Supply",
+    "sum": "BitMine added another 8,623 ETH in the past week, lifting its holdings to 6.1 million ETH. Its chairman framed Ether's gain against Bitcoin as early evidence the scare is fading.",
+    "lede": "BitMine added 8,623 ETH in the past week, lifting its holdings to 6.1 million ETH, equal to 4.99% of Ethereum's total supply. Chairman Tom Lee framed Ether's gain against Bitcoin during the quantum selloff as evidence the scare was fading.",
+    "body": [
+      "## BitMine reported $9.5 billion of crypto and cash as of December 6",
+      "BitMine put its crypto and cash holdings at $9.5 billion as of December 6, including 6.1 million ETH, CoinMarketCap reported. The company added another 8,623 ETH in the past week. BitMine began its treasury strategy in June 2025 and has bought Ether every week since; a treasury strategy holds crypto on the balance sheet as a core asset.",
+      "## Bitcoin fell about 28% from December 1 to December 5 and Ether fell about 20%",
+      "Bitcoin dropped from roughly $59,600 to $43,000 between December 1 and December 5, while Ether fell about 20% over the same stretch, BigGo Finance reported. Ether later traded near $1,473 and Bitcoin near $47,600, CoinMarketCap reported. Lee said Ethereum's shift toward post-quantum security, including projects BitMine funded, positioned the network ahead of a future quantum threat.",
+      "## BitMine has staked 5.2 million of its 6.1 million ETH",
+      "5.2 million ETH is staked through BitMine's MAVAN platform and partner validators, CoinMarketCap reported. Staking locks Ether up to help secure the Ethereum network. The staked amount is roughly 85% of BitMine's 6.1 million ETH position."
+    ],
+    "tags": [
+      "Ethereum",
+      "BitMine",
+      "Tom Lee"
+    ],
+    "sources": [
+      [
+        "CoinMarketCap — Tom Lee Says Markets Overreacted to Bitcoin Quantum Scare",
+        "https://coinmarketcap.com/academy/article/eth-btc-ratio-2-month-high-quantum-fears-bitmine"
+      ],
+      [
+        "BigGo Finance — Bitcoin Slides 21% in a Week as Quantum Fears Hit Wallets",
+        "https://finance.biggo.com/news/9a1da8f3-6faa-495e-bcdd-136f2c873a8a"
+      ]
+    ],
+    "zh": {
+      "title": "Tom Lee 稱市場對比特幣量子恐慌反應過度，BitMine 持有量達以太幣供應量 4.99%",
+      "sum": "BitMine 過去一週再買入 8,623 枚 ETH，持有量升至 610 萬枚。其董事長認為，以太幣相對比特幣走強，是恐慌正在消退的早期證據。",
+      "lede": "BitMine 過去一週增持 8,623 枚 ETH，持有量升至 610 萬枚 ETH，相當於以太坊總供應量的 4.99%。主席 Tom Lee 把量子賣壓期間以太幣相對比特幣的漲勢，形容為恐慌正在消退的證據。",
+      "body": [
+        "## BitMine 截至 12 月 6 日持有 95 億美元加密資產與現金",
+        "BitMine 表示截至 12 月 6 日，其加密資產與現金持有量為 95 億美元，包括 610 萬枚 ETH，據 CoinMarketCap 報道。公司過去一週增持 8,623 枚 ETH。BitMine 於 2025 年 6 月開始其庫藏策略，此後每週買入以太幣；庫藏策略是把加密資產作為核心資產放在資產負債表上。",
+        "## 比特幣 12 月 1 日至 5 日跌約 28%，以太幣跌約 20%",
+        "比特幣在 12 月 1 日至 5 日由約 59,600 美元跌至 43,000 美元，以太幣同期跌約 20%，據 BigGo Finance 報道。以太幣其後報 1,473 美元附近，比特幣報 47,600 美元附近，CoinMarketCap 指。Lee 表示以太坊轉向後量子安全，包括 BitMine 資助的項目，使該網絡在未來量子威脅之前處於領先位置。",
+        "## BitMine 已質押 610 萬枚 ETH 中的 520 萬枚",
+        "520 萬枚 ETH 透過 BitMine 的 MAVAN 平台與合作驗證者質押，據 CoinMarketCap 報道。質押是鎖定以太幣以協助維護以太坊網絡安全。質押量約占 BitMine 610 萬枚 ETH 持倉的 85%。"
+      ]
+    }
+  },
+  {
+    "id": "project-athena",
+    "cat": "Crypto",
+    "date": "Dec 8, 2026",
+    "time": "16:40",
+    "read": "2 min read",
+    "img": "assets/project-athena.svg",
+    "alt": "The City of London skyline at dusk",
+    "cover": "UK unveils Project Athena",
+    "sub": "Paper share certificates end in December 2027",
+    "title": "UK Unveils Project Athena: Paper Shares to Become Digital Records From Late 2027",
+    "sum": "HM Treasury will extend the Digital Securities Sandbox to 2032 and replace paper share certificates with digital records from December 6, 2027, under an 18-point tokenisation roadmap.",
+    "lede": "The FCA and Bank of England published an 18-initiative tokenisation roadmap on December 7 under HM Treasury's Project Athena. The Digital Securities Sandbox will be extended to 2032 and paper share certificates will become digital records from December 6, 2027.",
+    "body": [
+      "## The roadmap covers issuing, using and settling tokenised assets",
+      "The roadmap sets out 18 initiatives for UK wholesale markets, where banks, funds and other institutions trade with each other, PwC reported. Tokenisation represents rights in an asset such as a share or bond as a digital token on new market infrastructure. The Digital Securities Sandbox, a supervised testbed for that infrastructure, is extended to 2032 subject to legislation, Gate reported.",
+      "## Regulated stablecoins become eligible settlement assets from 2027",
+      "| Date | Event |",
+      "| End of Q1 2027 | HM Treasury expects to issue DIGIT, the first digitally native UK government bond |",
+      "| First half of 2027 | Live end-to-end repo trial in the sandbox |",
+      "| From 2027 | Regulated stablecoins eligible as settlement assets in the sandbox |",
+      "| December 6, 2027 | Paper share certificates replaced with digital records |",
+      "| Mid-2028 | Near-final permanent framework expected |",
+      "| 2029 | Implementation of the permanent framework |",
+      "| 2032 | Digital Securities Sandbox extended to this year |",
+      "A settlement asset is what a trade is paid for with, so eligible stablecoins would let tokenised trades settle in regulated digital money, PwC noted. A repo is short-term borrowing against collateral.",
+      "## Paper certificates are still held outside wholesale markets",
+      "Paper share certificates are replaced with digital records from December 6, 2027, Gate reported. The rest of the roadmap is aimed at wholesale markets rather than retail investing, covering digital securities, market infrastructure and fund tokenisation, according to PwC."
+    ],
+    "tags": [
+      "Tokenisation",
+      "UK",
+      "Regulation",
+      "Stablecoins"
+    ],
+    "sources": [
+      [
+        "PwC — UK authorities push tokenisation into live markets",
+        "https://www.pwc.co.uk/industries/financial-services/understanding-regulatory-developments/uk-authorities-push-tokenisation-into-live-markets.html"
+      ],
+      [
+        "Gate — UK Extends Digital Securities Sandbox to 2032, Launches Project Athena",
+        "https://www.gate.com/news/detail/SOLANA_99GWAXAAXUGNWTU6QMSJYGQOB/uk-extends-digital-securities-sandbox-to-2032-launches-project-athena-26132959"
+      ]
+    ],
+    "zh": {
+      "title": "英國推出 Project Athena：紙本股票將於 2027 年底改為數位紀錄",
+      "sum": "英國財政部將把數位證券沙盒延長至 2032 年，並依 18 點代幣化路線圖，自 2027 年 12 月 6 日起以數位紀錄取代紙本股票憑證。",
+      "lede": "英國金融行為監管局與英格蘭銀行於 12 月 7 日在財政部 Project Athena 下發布 18 項代幣化路線圖。數位證券沙盒將延長至 2032 年，紙本股票憑證自 2027 年 12 月 6 日起改為數位紀錄。",
+      "body": [
+        "## 路線圖涵蓋代幣化資產的發行、使用與結算",
+        "路線圖為英國批發市場列出 18 項措施，批發市場是銀行、基金與其他機構互相交易的市場，據 PwC 報道。代幣化是把股票或債券等資產的權利，以數位代幣形式記錄在新的市場基礎設施上。數位證券沙盒是受監管測試該基礎設施的環境，將延長至 2032 年，待立法通過，Gate 指。",
+        "## 受監管穩定幣自 2027 年起可作結算資產",
+        "| 日期 | 事件 |",
+        "| 2027 年第一季末 | 財政部預計發行 DIGIT，英國首檔數位原生政府債券 |",
+        "| 2027 年上半年 | 沙盒內進行即時端到端附買回試驗 |",
+        "| 2027 年起 | 受監管穩定幣可作沙盒結算資產 |",
+        "| 2027 年 12 月 6 日 | 紙本股票憑證改為數位紀錄 |",
+        "| 2028 年中 | 永久框架近乎定案 |",
+        "| 2029 年 | 實施永久框架 |",
+        "| 2032 年 | 數位證券沙盒延長至此年 |",
+        "結算資產是交易付款所用的資產，因此合資格穩定幣可讓代幣化交易以受監管數位貨幣結算，PwC 指。附買回是以抵押品進行的短期借貸。",
+        "## 批發市場以外仍有人持有紙本憑證",
+        "紙本股票憑證自 2027 年 12 月 6 日起改為數位紀錄，據 Gate 報道。路線圖其餘部分針對批發市場而非零售投資，涵蓋數位證券、市場基礎設施與基金代幣化，PwC 指。"
+      ]
+    }
+  },
+  {
+    "id": "btc-postquantum-plan",
+    "cat": "Crypto",
+    "date": "Dec 8, 2026",
+    "time": "11:20",
+    "read": "2 min read",
+    "img": "assets/btc-postquantum-plan.svg",
+    "alt": "Inside a quantum computing laboratory",
+    "cover": "Bitcoin gets a post-quantum plan",
+    "sub": "Developers publish a quantum-safe signature design",
+    "title": "Bitcoin Developers Publish Post-Quantum Signature Plan as Institutions Fund the Upgrade",
+    "sum": "A developer-led effort backed by big finance aims to draft quantum-resistant signature proposals for Bitcoin by January 2027, while wallet operators move coins to address formats that hide public keys.",
+    "lede": "BlackRock and Fidelity are funding a developer-led effort to add quantum-resistant signatures to Bitcoin, with proposals aimed at January 2027. Binance separately moved about 340,525 BTC into SegWit addresses that do not expose public keys until a spend.",
+    "body": [
+      "## A published design uses SHRINCS plus P-521 and drops secp256k1",
+      "Bitcoin developers published a post-quantum design built on SHRINCS plus P-521, dropping secp256k1, the elliptic curve Bitcoin uses today, Blokfeed reported. Elliptic-curve cryptography is the family of mathematics a large quantum computer would threaten. The funded proposals are aimed at January 2027 and would let transactions avoid relying only on current elliptic-curve cryptography.",
+      "## Bram Cohen proposed signatures 41% smaller, at 3,429 bytes",
+      "Bram Cohen proposed signatures of 3,429 bytes against 5,777 bytes, a reduction of 41%, Blokfeed reported. Post-quantum signatures are typically much larger than current ones, and every extra byte competes for limited space in Bitcoin blocks.",
+      "## Binance moved about 340,525 BTC into new SegWit addresses",
+      "Binance moved about 340,525 BTC from old cold stores into new SegWit addresses, Blokfeed reported. SegWit addresses in this move do not expose public keys until coins are spent, so less public-key material is visible for that pool of coins. The January 2027 target is for proposals, which still require review, implementation in wallet and node software, and adoption by holders and exchanges, The Bitcoin Street Journal noted."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Quantum",
+      "BlackRock",
+      "Binance"
+    ],
+    "sources": [
+      [
+        "Blokfeed — Post-Quantum Push, Privacy Moves, Tokenization (Dec 8, 2026)",
+        "https://blokfeed.com/daily-briefs/2026-12-08-postquantum-push-privacy-moves-tokenization"
+      ],
+      [
+        "The Bitcoin Street Journal — Fed Set to Hike Rates Tomorrow",
+        "https://rss.com/podcasts/thebitcoinstreetjournal/3394730/"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣開發者發布後量子簽名計劃，機構出資推動升級",
+      "sum": "一項由開發者主導、大型金融機構支持的工作，目標在 2027 年 1 月前提出比特幣抗量子簽名提案；同時錢包營運商正把幣移至隱藏公鑰的地址格式。",
+      "lede": "BlackRock 與 Fidelity 出資支持一項由開發者主導的工作，為比特幣加入抗量子簽名，提案目標為 2027 年 1 月。幣安另外把約 340,525 枚 BTC 移至花費前不暴露公鑰的 SegWit 地址。",
+      "body": [
+        "## 已發布設計採用 SHRINCS 加 P-521，捨棄 secp256k1",
+        "比特幣開發者發布後量子設計，採用 SHRINCS 加 P-521，捨棄比特幣現時使用的橢圓曲線 secp256k1，據 Blokfeed 報道。橢圓曲線密碼學是大型量子電腦會威脅的那一類數學。獲資助的提案目標為 2027 年 1 月，讓交易不必只依賴現行橢圓曲線密碼學。",
+        "## Bram Cohen 提出小 41% 的簽名，大小為 3,429 位元組",
+        "Bram Cohen 提出的簽名為 3,429 位元組，對照 5,777 位元組，縮小 41%，Blokfeed 指。後量子簽名通常比現行簽名大得多，多出的每個位元組都要爭奪比特幣區塊的有限空間。",
+        "## 幣安把約 340,525 枚 BTC 移至新的 SegWit 地址",
+        "幣安把約 340,525 枚 BTC 由舊冷錢包移至新的 SegWit 地址，據 Blokfeed 報道。這次移動所用的 SegWit 地址在幣被花費前不暴露公鑰，因此該批幣可見的公鑰資料較少。2027 年 1 月的目標是提出提案，提案仍須審查、在錢包與節點軟件中實施，並由持有人與交易所採用，The Bitcoin Street Journal 指。"
+      ]
+    }
+  },
+  {
+    "id": "ai-crypto-weakness",
+    "cat": "AI Tech",
+    "date": "Dec 8, 2026",
+    "time": "15:05",
+    "read": "2 min read",
+    "img": "assets/ai-crypto-weakness.svg",
+    "alt": "Rows of servers in a data centre",
+    "cover": "AI finds flaws in internet crypto",
+    "sub": "OpenAI and Anthropic issue a joint statement",
+    "title": "OpenAI and Anthropic Say Their Models Found Major Weaknesses in Cryptography in Use Today",
+    "sum": "In a joint statement on December 5, both labs said researchers separately found weaknesses in some internet cryptography while testing unreleased models. The NSA is now weighing restrictions on such research.",
+    "lede": "OpenAI and Anthropic said in a joint statement on December 5 that researchers at each lab separately found weaknesses in some cryptography protecting the internet. The NSA has asked major AI companies to pause cryptography-breaking research and is weighing restrictions on the work.",
+    "body": [
+      "## Both labs found the weaknesses while testing unreleased models",
+      "The joint statement said researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography protecting the internet, AI Breakfast reported. The findings came from testing unreleased models at each lab. Cryptographic standards protect connections, logins and software updates across systems that take years to migrate.",
+      "## OpenSSH has landed post-quantum composite signatures",
+      "OpenSSH, a widely used tool for secure remote access to servers, has landed post-quantum composite signatures, AI Daily Digest reported. A composite signature combines a classical scheme with a post-quantum scheme, so a connection stays protected if either one holds. OpenAI and Anthropic pulled their own migration timeline forward to the first half of 2027.",
+      "## The NSA is weighing clearances and priority review of breakthroughs",
+      "The NSA asked major AI companies to pause cryptography-breaking research, AI Daily Digest reported. Restrictions under consideration reportedly include mandatory security clearances for researchers and priority NSA review of breakthroughs. Post-quantum replacements already exist and are being rolled out across internet systems, AI Breakfast reported."
+    ],
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "AI Safety",
+      "Cryptography"
+    ],
+    "sources": [
+      [
+        "AI Breakfast — OpenAI and Anthropic say their models found major weaknesses in cryptography",
+        "https://aibreakfast.beehiiv.com/p/openai-and-anthropic-say-their-models-found-major-weaknesses-in-cryptography-in-use-today"
+      ],
+      [
+        "AI Daily Digest — December 8, 2026",
+        "https://github.com/diclogic/ai-daily-digest/issues/237"
+      ]
+    ],
+    "zh": {
+      "title": "OpenAI 與 Anthropic 稱，其模型發現現行密碼學的重大弱點",
+      "sum": "兩家實驗室在 12 月 5 日的聯合聲明中表示，研究人員在測試未發布模型時，分別發現部分網路密碼學的弱點。美國國家安全局現正考慮限制相關研究。",
+      "lede": "OpenAI 與 Anthropic 於 12 月 5 日發表聯合聲明，表示兩家實驗室的研究人員分別發現保護網際網路的部分密碼學弱點。美國國家安全局已要求主要 AI 公司暫停破解密碼學的研究，並正考慮限制相關工作。",
+      "body": [
+        "## 兩家實驗室都在測試未發布模型時發現弱點",
+        "聯合聲明表示 OpenAI 與 Anthropic 的研究人員分別發現保護網際網路的部分密碼學弱點，據 AI Breakfast 報道。發現來自兩家實驗室測試未發布模型。密碼學標準保護連線、登入與軟件更新，相關系統遷移需時多年。",
+        "## OpenSSH 已加入後量子複合簽名",
+        "廣泛用於安全遠端存取伺服器的 OpenSSH 已加入後量子複合簽名，AI Daily Digest 指。複合簽名結合傳統方案與後量子方案，只要其中一個成立，連線仍受保護。OpenAI 與 Anthropic 把自家遷移時間表提前至 2027 年上半年。",
+        "## 國安局正考慮安全審查與突破優先審閱",
+        "國安局要求主要 AI 公司暫停破解密碼學的研究，據 AI Daily Digest 報道。考慮中的限制據報包括研究人員強制安全審查，以及國安局優先審閱突破成果。後量子替代方案已經存在，並正在網際網路系統中推出，AI Breakfast 指。"
+      ]
+    }
+  },
+  {
+    "id": "interoperable-context",
+    "cat": "AI Tech",
+    "date": "Dec 8, 2026",
+    "time": "09:30",
+    "read": "2 min read",
+    "img": "assets/interoperable-context.svg",
+    "alt": "Software developers working at multiple monitors",
+    "cover": "Your agent context, portable",
+    "sub": "OpenAI, NVIDIA, Microsoft and Notion sign on",
+    "title": "OpenAI, NVIDIA, Microsoft and Notion Launch Interoperable Context for AI Agents",
+    "sum": "Four of the biggest names in AI signed an open letter launching a working group so the context built inside one agent — knowledge base, plugins, skills, instructions — works in another.",
+    "lede": "OpenAI, NVIDIA, Microsoft and Notion launched Interoperable Context on December 7 with an open letter and a working group. The aim is for context built inside one AI agent, including its knowledge base, plugins, skills and instructions, to work in another agent.",
+    "body": [
+      "## The four companies committed to extend four existing standards",
+      "The companies committed to adopting and extending the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins where those standards exist, AI Daily Briefing reported. The working group will develop new specifications where existing standards fall short. Context is the accumulated setup inside an agent, including knowledge it can draw on and instructions that shape how it works.",
+      "## The membership spans models, chips, cloud software and workspaces",
+      "OpenAI is the model builder in the group and NVIDIA is the chip supplier, Daily Post of AI reported. Microsoft brings a cloud and software platform, and Notion brings a workspace product where much of the knowledge an agent draws on is stored.",
+      "## The announcement is an open letter and a working group",
+      "The December 7 launch consisted of a signed open letter and the formation of a working group, AI Daily Briefing reported. The companies' stated promise is that users should not have to rebuild their workflows when moving context between agents, Daily Post of AI reported."
+    ],
+    "tags": [
+      "OpenAI",
+      "NVIDIA",
+      "Agents",
+      "MCP"
+    ],
+    "sources": [
+      [
+        "Daily Post of AI — OpenAI and Anthropic Built a Speedometer for the Frontier",
+        "https://medium.com/daily-post-of-ai/openai-and-anthropic-built-a-speedometer-for-the-frontier-and-cant-agree-when-to-brake-daily-eeb89680fc11"
+      ],
+      [
+        "AI Daily Briefing 2026-12-08",
+        "https://kimkj.com/en/ai-board-en/?mod=document&uid=24138"
+      ]
+    ],
+    "zh": {
+      "title": "OpenAI、NVIDIA、Microsoft 與 Notion 推出 AI 智能體可互通上下文",
+      "sum": "AI 領域四家大公司簽署公開信，成立工作小組，讓在一個智能體中累積的上下文——知識庫、外掛、技能、指令——能在另一個智能體中使用。",
+      "lede": "OpenAI、NVIDIA、Microsoft 與 Notion 於 12 月 7 日以公開信與工作小組推出 Interoperable Context。目標是讓在一個 AI 智能體內建立的上下文，包括知識庫、插件、技能與指令，能在另一個智能體中使用。",
+      "body": [
+        "## 四家公司承諾擴展四項現有標準",
+        "四家公司承諾在現有標準存在之處，採用並擴展 Model Context Protocol、AGENTS.md、Agent Skills 與 Agent Plugins，據 AI Daily Briefing 報道。工作小組將在現有標準不足之處制定新規格。上下文是智能體內累積的設定，包括可取用的知識，以及塑造其工作方式的指令。",
+        "## 成員涵蓋模型、晶片、雲端軟件與工作區",
+        "OpenAI 是組內的模型開發商，NVIDIA 是晶片供應商，Daily Post of AI 指。Microsoft 帶來雲端與軟件平台，Notion 帶來工作區產品，智能體取用的許多知識就存放在那裡。",
+        "## 公告內容是一封公開信與一個工作小組",
+        "12 月 7 日的推出包括一封已簽署的公開信與工作小組的成立，據 AI Daily Briefing 報道。四家公司公開表示的承諾是，用戶在智能體之間移動上下文時，不應需要重建工作流程，Daily Post of AI 指。"
+      ]
+    }
+  },
+  {
+    "id": "fed-hike-bitcoin-rally",
+    "cat": "Crypto",
+    "date": "Dec 10, 2026",
+    "time": "09:00",
+    "author": "Maya Bennett",
+    "read": "2 min read",
+    "img": "assets/fed-hike-bitcoin-rally.svg",
+    "alt": "The Marriner S. Eccles Federal Reserve Board Building in Washington, D.C.",
+    "cover": "Bitcoin gives back its $50,000 rally",
+    "sub": "Fed hikes a quarter point and signals two more in 2027",
+    "title": "Fed Raises Rates to 4.25% and Signals Two More Hikes in 2027 as Bitcoin Gives Back Its $50,000 Rally",
+    "sum": "The Federal Reserve raised rates a quarter point to 4.00–4.25% in a unanimous vote and lifted its end-2027 rate projection to 4.6%. Bitcoin had rallied above $50,000 before the decision, then fell about 3% within the hour.",
+    "lede": "The Federal Reserve raised interest rates by a quarter point to 4.00–4.25% on Wednesday in a unanimous 12–0 vote, its second increase in three months, and its new projections pointed to two more hikes in 2027. Bitcoin had climbed back above $50,000 ahead of the decision, then gave the rally back within minutes, falling about 3% to $49,400 in the hour after the announcement.",
+    "body": [
+      "## The projections moved markets more than the hike",
+      "The quarter-point increase was almost fully priced in — futures put the odds at about 95% before the announcement, according to CME FedWatch data cited by The Block — so the market's reaction ran through the Summary of Economic Projections published alongside the decision. The median official now sees the federal funds rate at 4.6% by the end of 2027, up from 4.1% in September, implying two more quarter-point hikes next year, Decrypt reported. All but one FOMC member projected two to three additional hikes next year, according to Matt Mena, senior crypto research strategist at 21shares. The Fed also raised its longer-run rate projection to 3.4% from 3.2%, and now projects PCE inflation of 2.4% and unemployment of 4.2% in 2027. Stocks extended losses after the projections landed, with the S&P 500 down 0.6% and the Nasdaq 0.7%, and CME futures put the odds of another hike in January at 75.9%, up from 67% before the announcement. The Fed had held rates steady in October after its September hike, with two policymakers dissenting in favour of another increase.",
+      "## Shorts paid for the rally before the decision",
+      "Bitcoin ran from a 24-hour low of $46,850 to a peak of $50,990 before 2 p.m., a gain of nearly 9%, and $214 million of the $271 million in bitcoin liquidations were shorts, according to Coinglass data reported by AInvest. Across crypto, liquidations topped $471 million, with shorts accounting for $318 million. The rally stalled just under the market's average cost basis — Blockonomi put bitcoin's realized price at $51,570 on Dec. 8, AInvest noted — and the decision turned the stall into a reversal. In the hour through 2:36 p.m., $30.9 million of long positions were liquidated against $3.1 million of shorts: the squeeze had flipped.",
+      "## Trump's demand for cuts changed no votes",
+      "The hike came despite mounting pressure from President Donald Trump, whose aide Natalie Harp emailed Fed governors over the weekend to convey his calls for lower rates, according to the Associated Press. Trump wrote on Truth Social on Sunday: 'We don't need a little rate cut, we need a giant one.' On Tuesday he shared the message arguing the U.S. should have the 'lowest interest rates of any country in the world.' Chair Kevin Warsh, Trump's own pick, has now raised rates twice in three months, and none of the governors found the email particularly consequential, Warsh said. The Fed said inflation remains elevated and the move would help return it to the 2% goal in time. Its preferred inflation gauge, the PCE price index, rose 3.8% year over year in October, nearly twice the 2% target, Decrypt reported.",
+      "## Bitcoin sits just under $50,000 into Thursday",
+      "Bitcoin traded near $49,627 on Thursday morning in Taipei, up 4.6% over 24 hours, with open interest at 111,082 BTC and funding slightly negative, according to live Binance Futures data. Ether traded near $1,493. Bitfinex analysts said options markets imply a $44,000 to $50,500 range for bitcoin through Friday's expiry, narrower than the $38,000 to $50,000 range implied on Monday, which suggests traders see a retest of last week's lows as less likely, The Block reported. November CPI is due later on Thursday, and 21shares strategist Matt Mena called it bitcoin's next test after the Fed decision. The Fed's next meeting is January 26–27, 2027.",
+      "Share this article: https://is.gd/u7HoUa"
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Bitcoin",
+      "Interest Rates",
+      "Kevin Warsh"
+    ],
+    "sources": [
+      [
+        "Decrypt — Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+        "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+      ],
+      [
+        "The Block — Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+        "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+      ],
+      [
+        "AInvest — The Email Didn't Move the Fed. The Real Rate Explains Why.",
+        "https://www.ainvest.com/news/the-email-did-not-move-the-fed-the-real-rate-explains-why-2612/"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會升息至 4.25%，並暗示 2027 年再升兩次，比特幣吐回 5 萬美元漲幅",
+      "sum": "聯準會以 12 比 0 全票通過升息一碼至 4.00–4.25%，並把 2027 年底利率預測上調至 4.6%。比特幣在決策前漲回 5 萬美元上方，隨後一小時內回吐約 3%。",
+      "lede": "聯準會週三以 12 比 0 全票通過升息一碼，目標區間升至 4.00–4.25%，為三個月內第二次升息，新公布的預測指向 2027 年再升息兩次。比特幣在決策前漲回 5 萬美元上方，隨後幾分鐘內回吐漲幅，公布後一小時內下跌約 3% 至 49,400 美元。",
+      "body": [
+        "## 牽動市場的是預測，不是升息本身",
+        "這次升息一碼幾乎完全在市場預期之中——據 The Block 引用的 CME FedWatch 數據，公布前升息機率約 95%——因此市場的反應集中在隨決策一同公布的經濟預測摘要。據 Decrypt 報道，官員預測中位數顯示，2027 年底聯邦基金利率為 4.6%，高於 9 月的 4.1%，意味明年再升息兩次。除了一位委員外，所有聯邦公開市場委員會成員都預期明年再升息兩到三次，據 21shares 高級加密研究策略師 Matt Mena 表示。聯準會也把長期利率預測由 3.2% 上調至 3.4%，並預期 2027 年 PCE 通膨為 2.4%、失業率為 4.2%。預測公布後美股擴大跌幅，標普 500 跌 0.6%、那斯達克跌 0.7%，CME 期貨顯示 1 月再升息的機率由公布前的 67% 升至 75.9%。聯準會在 9 月升息後，10 月按兵不動，當時有兩位決策官員主張再升息，投下反對票。",
+        "## 決策前的漲幅由空頭回補買單",
+        "據 AInvest 引用的 Coinglass 數據，比特幣在下午 2 時前由 24 小時低點 46,850 美元漲至高點 50,990 美元，漲幅近 9%，而 2.71 億美元的比特幣清算中有 2.14 億美元是空頭。整體加密貨幣清算超過 4.71 億美元，其中空頭占 3.18 億美元。漲勢在市場平均成本附近停滯——AInvest 指出，Blockonomi 估計比特幣的已實現價格（鏈上平均成本）在 12 月 8 日為 51,570 美元——隨後決策讓停滯變成反轉。截至下午 2 時 36 分的一小時內，多頭清算 3,090 萬美元，空頭僅 310 萬美元：軋空行情已經翻轉。",
+        "## 川普要求降息，未改變任何一票",
+        "儘管川普總統施壓要求降息，聯準會仍決定升息；據美聯社報道，川普的助理 Natalie Harp 在週末發信給聯準會理事，傳達他要求降息的呼籲。川普週日在 Truth Social 寫道：「We don't need a little rate cut, we need a giant one」，意思是美國需要的不是小幅降息，而是大幅降息。週二他又分享訊息，主張美國應擁有「全球最低利率」。聯準會主席 Kevin Warsh 是川普親自挑選的人選，三個月內已兩度升息，Warsh 表示，沒有任何一位理事認為那封信特別重要。聯準會表示，通膨仍然偏高，這次行動有助於讓通膨及時回到 2% 的目標。據 Decrypt 報道，聯準會偏好的通膨指標 PCE 物價指數 10 月年增 3.8%，接近 2% 目標的兩倍。",
+        "## 比特幣週四早晨守在 5 萬美元下方",
+        "據幣安期貨即時數據，比特幣週四台北時間早晨報 49,627 美元附近，24 小時上漲 4.6%，未平倉合約為 111,082 枚 BTC，資金費率略為負值。以太幣報 1,493 美元附近。據 The Block 報道，Bitfinex 分析師表示，選擇權市場顯示比特幣至週五到期日的隱含區間為 44,000 至 50,500 美元，較週一顯示的 38,000 至 50,000 美元收窄，顯示交易員認為重測上週低點的可能性降低。11 月 CPI 將於週四稍晚公布，是下一個預定的數據；21shares 策略師 Matt Mena 稱，聯準會決策過後，CPI 是比特幣的下一個考驗。聯準會下次會議在 2027 年 1 月 26 至 27 日。",
+        "分享這篇文章：https://is.gd/u7HoUa"
+      ]
+    }
+  },
+  {
+    "id": "ethereum-hegota",
+    "cat": "Crypto",
+    "date": "Dec 9, 2026",
+    "time": "20:07",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/ethereum-hegota.svg",
+    "alt": "A silver Ethereum coin on a light background",
+    "cover": "Ethereum goes to war on quantum",
+    "sub": "Hegotá upgrade targeted for Q1 2027",
+    "title": "Ethereum Declares 'War Mode' on Quantum Threats, Targets Q1 2027 Upgrade",
+    "sum": "The Ethereum Foundation made post-quantum security its top priority for every employee and backed a Hegotá mainnet launch in the first quarter of 2027. Vitalik Buterin separately pushed for a small privacy upgrade by June.",
+    "lede": "The Ethereum Foundation has put its entire organisation on a war footing against quantum and AI threats to the network's cryptography, backing a mainnet launch of the Hegotá upgrade in the first quarter of 2027. The upgrade would give Ethereum users full post-quantum security on the execution layer, the part of the network that processes transactions and smart contracts, while work continues on the consensus layer.",
+    "body": [
+      "## The Foundation paused other roadmaps to focus on quantum security",
+      "Post-quantum and post-AI security, known as PQAI, is now the top priority of everyone at the Ethereum Foundation, regardless of role, even at the expense of progress on other roadmaps, the Foundation said in a blog post on Tuesday. \"Until Ethereum is post-quantum on Mainnet, the EF is in war mode, and all hands are, to the fullest extent possible, on PQAI-related work.\" Recent advances in cryptanalysis and frontier AI have raised the urgency, the post said, though the precise form of the threat has not emerged. No practical attack on the cryptography used by standard Ethereum accounts has been publicly demonstrated.",
+      "## Hegotá would secure the execution layer in the first quarter of 2027",
+      "The Foundation favors targeting a release of Hegotá on mainnet in the first quarter of 2027, which it said would effectively provide full in-protocol PQAI security on the execution layer. Routes to securing the consensus layer, where validators agree on blocks, in the same quarter are being explored, with a full proposal expected at an All Core Devs meeting, the post said. The Foundation does not set fork dates on its own; Ethereum's core developers decide them, Unchained noted. The parameters for two hash-based signature schemes, leanSPHINCS and leanXMSS, will be frozen in the coming days so wallets and apps can start building post-quantum support, the Foundation said. Test networks are already running: hegota-devnet-0 is implementing Hegotá's quantum features, and pq-devnet-1 prototyped replacing validators' BLS signatures with hash-based XMSS signatures.",
+      "## A privacy upgrade could follow by June 2027",
+      "Buterin wrote on X on Monday that Ethereum should sprint a small upgrade carrying just EIP-8288 and leanPCS, a proof-verification system, and get it on mainnet by June. The plan is his view and has not been agreed by the core developers. The urgency, he wrote, is privacy: a December 6 advisory from Foundation researchers Justin Drake and Antonio Sanso said the BN254 curve behind privacy tools should now be treated as insecure, even against attackers without quantum computers. The advisory said Ethereum's base layer is not affected and ordinary wallet holders do not need to move their assets. EIP-8288 would bundle many signatures and proofs into a single recursive proof for verification on chain, cutting the cost of checking hash-based signatures that run 2 to 3 kilobytes each.",
+      "## The work sits inside a longer deadline",
+      "Hegotá is one step in a longer plan: the Foundation's protocol team set a December 2029 deadline in September for making all three layers of Ethereum — execution, consensus and data — quantum-resistant. Ether traded near $1,430 on Wednesday, little changed on the day and down roughly 14% over the past week.",
+      "Share this article: https://tinyurl.com/2bx3n4rn"
+    ],
+    "tags": [
+      "Ethereum",
+      "Quantum",
+      "Hegotá",
+      "Vitalik Buterin"
+    ],
+    "sources": [
+      [
+        "Ethereum Foundation Blog — PQAI #2: Cryptographic War Mode",
+        "https://blog.ethereum.org/en/2026/12/08/pqai-2"
+      ],
+      [
+        "Unchained — Ethereum Foundation Puts All Hands on Quantum and AI Security, Eyes Q1 2027 Upgrade",
+        "https://unchainedcrypto.com/ethereum-foundation-puts-all-hands-on-quantum-and-ai-security-eyes-q1-2027-upgrade/"
+      ],
+      [
+        "Crypto.News — Vitalik Buterin pushes for Ethereum privacy upgrade by June 2027 amid BN254 security concerns",
+        "https://crypto.news/vitalik-buterin-ethereum-privacy-upgrade-june-2027/"
+      ]
+    ],
+    "zh": {
+      "title": "以太坊進入量子「戰時狀態」，目標 2027 年第一季升級",
+      "sum": "以太坊基金會把抗量子安全列為全體員工的首要任務，並支持 Hegotá 升級在 2027 年第一季上主網。Vitalik Buterin 另外推動一項小型隱私升級，目標 6 月上線。",
+      "lede": "以太坊基金會已將整個組織轉入對抗量子與 AI 威脅的戰時狀態，支持 Hegotá 升級在 2027 年第一季上主網。升級將為以太坊用戶在執行層提供完整的抗量子安全，執行層是處理交易與智能合約的部分，共識層的工作也在同步進行。",
+      "body": [
+        "## 基金會暫停其他路線圖，全力投入量子安全",
+        "抗量子與抗 AI 安全（簡稱 PQAI）如今是以太坊基金會每一位員工的首要任務，無論職位為何，即使犧牲其他路線圖的進度也在所不惜，基金會在週二的部落格文章中表示。「在以太坊主網實現抗量子之前，基金會處於戰時狀態，所有人都在盡可能投入 PQAI 相關工作。」近期密碼分析與前沿 AI 的進展提高了急迫性，文章指出，但威脅的具體形式尚未出現。目前也沒有公開證實的實際攻擊，針對標準以太坊帳戶所使用的密碼學。",
+        "## Hegotá 將在 2027 年第一季守住執行層",
+        "基金會支持 Hegotá 在 2027 年第一季上主網，稱這將有效為執行層提供完整的協議內 PQAI 安全。至於共識層（驗證者就區塊達成共識的部分），在同一季實現抗量子的路徑正在探索中，完整提案預計將提交至 All Core Devs 會議，文章指出。基金會並非自行決定分叉日期，核心開發者在 All Core Devs 會議上決定，Unchained 指出。兩種雜湊式簽名方案 leanSPHINCS 與 leanXMSS 的參數將在數日內凍結，讓錢包與應用程式可以開始建立抗量子支援，基金會表示。測試網路已經在運行：hegota-devnet-0 正在實作 Hegotá 的量子功能，pq-devnet-1 則試驗以雜湊式 XMSS 簽名取代驗證者的 BLS 簽名。",
+        "## 隱私升級可能在 2027 年 6 月跟進",
+        "Buterin 週一在 X 上寫道，以太坊應該衝刺一項小型升級，只包含 EIP-8288 與 leanPCS 證明驗證系統，並在 6 月上主網。這是他的個人看法，尚未獲得核心開發者同意。他寫道，急迫性在於隱私：基金會研究員 Justin Drake 與 Antonio Sanso 在 12 月 6 日的公告中表示，隱私工具背後的 BN254 曲線如今應被視為不安全，即使面對沒有量子電腦的攻擊者。公告指出，以太坊的基礎層不受影響，一般錢包持有者不需要移動資產。EIP-8288 將把多個簽名與證明整合成單一遞迴證明再上鏈驗證，降低檢查雜湊式簽名的成本，這類簽名每個約 2 至 3 KB。",
+        "## 這項工作屬於更長期的時程",
+        "Hegotá 只是長期計畫中的一步：基金會協議團隊在 9 月訂下 2029 年 12 月的期限，要讓以太坊的三個層級——執行層、共識層與資料層——全部具備抗量子能力。以太幣週三報價約 1,430 美元，當日大致持平，過去一週下跌約 14%。",
+        "分享這篇文章：https://tinyurl.com/2bx3n4rn"
+      ]
+    }
+  },
+  {
+    "id": "etf-inflows-632m",
+    "cat": "Crypto",
+    "date": "Dec 9, 2026",
+    "time": "17:35",
+    "read": "2 min read",
+    "img": "assets/etf-inflows-632m.svg",
+    "alt": "A gold physical Bitcoin coin on a black background",
+    "cover": "ETF inflows double",
+    "sub": "BlackRock flips from selling to buying",
+    "title": "Bitcoin ETFs Draw $632 Million in Two Days as BlackRock Flips to Buying",
+    "sum": "US spot Bitcoin ETFs took in $632 million over two days, ending six weeks of heavy withdrawals. Fidelity led the return, and BlackRock's fund swung from selling to buying as Bitcoin held near $48,300.",
+    "lede": "US spot Bitcoin ETFs took in $632 million over two days, ending six weeks of heavy withdrawals that had drained about $7.8 billion from the funds. Tuesday brought $418 million, nearly double Monday's $214 million, and pushed total inflows since the funds launched in January 2024 back above $50 billion. Bitcoin traded near $48,300, up about 18% from its weekend low near $41,000.",
+    "body": [
+      "## Fidelity carried the two-day inflow while BlackRock flipped from selling to buying",
+      "Fidelity's Wise Origin Bitcoin Fund took in roughly $639 million across the two days, Cointelegraph reported, more than the industry's net total — a sign the money was concentrated in a few funds. BlackRock's iShares Bitcoin Trust, the largest Bitcoin ETF by assets, drew about $136 million on Tuesday after recording $120 million in outflows on Monday, according to SoSoValue data cited by Cointelegraph. Fidelity took in $298 million on Tuesday alone, while Grayscale's GBTC saw the largest daily outflow at about $11 million, PANews reported.",
+      "## The inflows followed a weekend sell-off driven by cryptography fears",
+      "Bitcoin fell to about $41,000 over the weekend, its lowest since January 2024, after US government agencies warned that AI advances could threaten widely used cryptography. OpenAI and Anthropic said on Saturday that their findings posed no immediate threat to the public, Cointelegraph reported, and the agencies themselves said the discoveries did not present an immediate and widespread threat. Bitcoin has since recovered about 18% from the weekend low.",
+      "## Exchange deposits rose at the same time, a counterweight to the ETF story",
+      "Binance received 115,353 BTC in the first week of December, 58.3% of the 198,000 BTC deposited through all of November, CryptoQuant analyst Arab Chain reported, according to crypto.news. Rising exchange inflows could make more Bitcoin available for trading, the analyst noted, though the deposits do not prove investors sold. The two flows point in opposite directions: ETF buyers absorbed coins while exchange balances grew.",
+      "## Sentiment stayed bearish even as the money returned",
+      "Blockchain analytics firm Santiment counted just 59 bullish comments for every 100 bearish ones across the social media it tracks, crypto.news reported, the lowest optimism in three months. “I stand by the case that a relief rally of 15-40% in the first few weeks after such a capitulation remains likely,” analyst Michaël van de Poppe said. The Federal Reserve announces its policy decision at 2 p.m. Eastern on Wednesday, with traders pricing a 25-basis-point hike at 98%, according to Polymarket."
+    ],
+    "tags": [
+      "Bitcoin",
+      "ETF",
+      "Fidelity",
+      "BlackRock"
+    ],
+    "sources": [
+      [
+        "Cointelegraph — Bitcoin ETFs Draw $632M After $7.8B Outflow Streak",
+        "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling"
+      ],
+      [
+        "crypto.news — Bitcoin price eyes $50K as ETF inflows surge ahead of Fed decision",
+        "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision/"
+      ],
+      [
+        "PANews — Bitcoin Spot ETFs Saw $418M Total Net Inflow Yesterday",
+        "https://www.panews.io/articles/01a25936-38e0-7696-aa95-ef0a9234cf30"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣 ETF 兩天吸金 6.32 億美元，貝萊德由賣轉買",
+      "sum": "美國現貨比特幣 ETF 兩天吸金 6.32 億美元，結束連續六週約 78 億美元的大幅流出。富達領頭回流，貝萊德旗下基金由賣轉買，比特幣守在 4.83 萬美元附近。",
+      "lede": "美國現貨比特幣 ETF 兩天內吸金 6.32 億美元，結束連續六週、約 78 億美元的大幅流出。週二單日流入 4.18 億美元，接近週一 2.14 億美元的兩倍，累計淨流入自 2024 年 1 月上市以來重新突破 500 億美元。比特幣守在 4.83 萬美元附近，較週末約 4.1 萬美元的低點反彈約 18%。",
+      "body": [
+        "## 富達撐起兩天流入，貝萊德由賣轉買",
+        "富達的 Wise Origin Bitcoin Fund 兩天共吸金約 6.39 億美元，據 Cointelegraph 報道，高於全行業淨流入總額，顯示資金集中在少數基金。貝萊德的 iShares Bitcoin Trust 是資產規模最大的比特幣 ETF，週二吸金約 1.36 億美元，前一天週一則流出 1.2 億美元，數據來自 Cointelegraph 引用的 SoSoValue。富達週二單日吸金 2.98 億美元，灰度 GBTC 則出現當天最大流出，約 1,100 萬美元，據 PANews 報道。",
+        "## 流入發生在密碼學恐慌引發的週末拋售之後",
+        "比特幣週末跌至約 4.1 萬美元，為 2024 年 1 月以來最低，此前美國政府機構警告 AI 進展可能威脅廣泛使用的密碼學。OpenAI 與 Anthropic 週六表示，其發現對公眾不構成即時威脅，據 Cointelegraph 報道；相關機構也表示，這些發現不構成即時且廣泛的威脅。比特幣自週末低點以來已反彈約 18%。",
+        "## 同期交易所存款上升，與 ETF 資金流向相反",
+        "幣安 12 月第一週收到 115,353 枚 BTC，相當於 11 月全月存入 198,000 枚 BTC 的 58.3%，CryptoQuant 分析師 Arab Chain 指出，據 crypto.news 報道。交易所流入上升可能讓更多比特幣可供交易，該分析師指出，但存款本身不證明投資者已賣出。兩股資金流方向相反：ETF 買家吸收了幣，交易所餘額同時增加。",
+        "## 資金回流之際，市場情緒仍偏空",
+        "區塊鏈分析公司 Santiment 統計，其追蹤的社群媒體上每 100 則看空留言只有 59 則看多留言，據 crypto.news 報道，樂觀情緒為三個月最低。分析師 Michaël van de Poppe 表示：「我堅持認為，在這種投降式拋售後最初幾週，出現 15–40% 的反彈行情仍然可能。」聯準會將於週三東部時間下午 2 時公布政策決策，交易員定價升息 25 個基點的機率為 98%，據 Polymarket 數據。"
+      ]
+    }
+  },
+  {
+    "id": "crypto-401k",
+    "cat": "Crypto",
+    "date": "Dec 9, 2026",
+    "time": "11:05",
+    "read": "2 min read",
+    "img": "assets/crypto-401k.svg",
+    "alt": "A piggy bank beside wooden blocks spelling 401K on stacks of coins",
+    "cover": "Crypto enters 401(k) plans",
+    "sub": "US Labor Department finalizes the rule",
+    "title": "US Opens 401(k) Plans to Crypto as SEC Proposes Custody Rules for Brokers",
+    "sum": "The Labor Department finalized a rule making it easier for 401(k) plans to add crypto and other alternatives, opening a retirement market of roughly $15 trillion. Bitcoin held near $47,497 ahead of the Fed decision.",
+    "lede": "The US Labor Department has finalized a rule making it easier for 401(k) retirement plans to hold crypto and other alternative assets, opening a retirement market of roughly $15 trillion. The SEC separately proposed custody rules for brokers holding customer crypto, while Bitcoin held near $47,497 ahead of the Federal Reserve decision.",
+    "body": [
+      "## Employers gain legal protection if they follow specific steps",
+      "Employers and fund managers gain legal protection when they follow specific steps in choosing investments for 401(k) plans, under the finalized Labor Department rule described by Bacoor News. A 401(k) is the retirement account most US workers save through at their employer, and the assets inside it are chosen by the employer and the plan managers. The alternatives covered run from crypto and real estate to private equity, private credit and venture capital.",
+      "## The SEC proposal sets a 20% capital haircut for qualifying crypto",
+      "The SEC proposal covers how broker-dealers safeguard customer crypto, track and report activity, and count their own holdings toward regulatory capital. Qualifying crypto assets that are not securities would receive a 20% haircut, a discount applied to their value for capital purposes, while payment stablecoins meeting GENIUS Act requirements would receive a 2% haircut, Bacoor News reported. The public will have 60 days to comment on the proposal.",
+      "## Bitcoin held near $47,497 with sentiment at extreme fear",
+      "Bitcoin held near $47,497, down 0.3% over 24 hours, with Ether at $1,435 and the Crypto Fear & Greed Index at 7, Chosun Biz reported. Bitcoin ETFs took in a net 5,118 BTC on the day, about $242.8 million, though their seven-day net flow remained negative at minus 21,989 BTC, according to Bacoor News. Both regulatory moves landed on the day of a Federal Reserve decision that markets expected to be a rate hike."
+    ],
+    "tags": [
+      "Bitcoin",
+      "401(k)",
+      "SEC",
+      "Regulation"
+    ],
+    "sources": [
+      [
+        "Bacoor News — Market in 24h, Dec 9, 2026: Bitcoin holds $47,497 as Fed hike looms",
+        "https://news.bacoor.io/market/2026-12-08/"
+      ],
+      [
+        "Chosun Biz — Bitcoin trades near $47,000 as investors await Fed rate decision",
+        "https://biz.chosun.com/en/en-finance/2026/12/09/RNBEZVTYLRGSXBZIAEBO225H3U/"
+      ]
+    ],
+    "zh": {
+      "title": "美國開放 401(k) 退休計劃投資加密貨幣，SEC 同步提出券商託管規則",
+      "sum": "美國勞工部定案規則，讓 401(k) 計劃更容易加入加密貨幣與其他另類投資，開啟規模約 15 兆美元的退休市場。聯準會決策前，比特幣維持在 47,497 美元附近。",
+      "lede": "美國勞工部已定案規則，讓 401(k) 退休計劃更容易持有加密貨幣與其他另類資產，開啟規模約 15 兆美元的退休市場。SEC 同時提出券商保管客戶加密貨幣的規則，比特幣在聯準會決策前維持在 47,497 美元附近。",
+      "body": [
+        "## 雇主遵循特定步驟可獲得法律保護",
+        "雇主與基金經理為 401(k) 計劃選擇投資時，只要遵循特定步驟即可獲得法律保護，據 Bacoor News 報道。401(k) 是多數美國上班族透過雇主儲蓄的退休帳戶，帳戶內的資產由雇主與計劃經理選擇。涵蓋的另類投資包括加密貨幣、房地產、私募股權、私人信貸與創投。",
+        "## SEC 提案對符合資格的加密資產設 20% 資本折扣",
+        "SEC 的提案規範券商如何保管客戶的加密貨幣、追蹤與申報活動，以及如何把自有持倉計入監管資本。符合資格且不屬於證券的加密資產將適用 20% 折扣，即計算資本時對其價值打折；符合 GENIUS 法案要求的支付型穩定幣則適用 2% 折扣，Bacoor News 指。公眾將有 60 天就提案提出意見。",
+        "## 比特幣維持在 47,497 美元附近，情緒處於極度恐懼",
+        "比特幣維持在 47,497 美元附近，24 小時跌 0.3%，以太幣報 1,435 美元，加密恐懼與貪婪指數為 7，據 Chosun Biz 報道。比特幣 ETF 當天淨流入 5,118 枚 BTC，約 2.428 億美元，但七天淨流量仍為負的 21,989 枚 BTC，Bacoor News 指。兩項監管措施都落在市場預期聯準會升息的決策日。"
+      ]
+    }
+  },
+  {
+    "id": "anthropic-claude-ban",
+    "cat": "AI Tech",
+    "date": "Dec 9, 2026",
+    "time": "10:40",
+    "read": "2 min read",
+    "img": "assets/anthropic-claude-ban.svg",
+    "alt": "The Anthropic office reception with a Claude display",
+    "cover": "Anthropic bans Claude code-breaking",
+    "sub": "Safeguards now cover every customer",
+    "title": "Anthropic Bans Using Claude to Break Encryption, Even for Vetted Security Experts",
+    "sum": "Anthropic said customers can no longer use Claude to find new or better ways to break widely used encryption. The ban covers every customer, including its vetted security program.",
+    "lede": "Anthropic has barred customers from using Claude to find new or better ways to break widely used encryption, including vetted security professionals in its Cyber Verification Program. Safeguards are already switched on for three Claude models and are expected to affect less than 0.006% of Opus sessions.",
+    "body": [
+      "## The ban followed a joint disclosure and reported NSA proposals",
+      "| Date | Event |",
+      "| Saturday | Anthropic and OpenAI said researchers had separately found weaknesses in some internet cryptography |",
+      "| Sunday | Reuters reported the NSA was weighing limits on AI-powered cryptography research |",
+      "| Tuesday | Anthropic announced the ban on using Claude to break encryption |",
+      "Anthropic and OpenAI said in their joint statement that the weaknesses were found while testing unreleased models and were not an immediate threat to the public. The reported NSA proposals included limits on what AI companies' customers can research, Tapestry News reported.",
+      "## The ban also covers the mathematics encryption relies on",
+      "The ban covers solving the mathematics problems that widely used encryption relies on, as well as finding methods to break that encryption, Free Malaysia Today reported. Co-founder Sam McCandlish wrote, in remarks reported by Tapestry News, that AI capabilities in mathematics and cryptography are improving rapidly and safeguards need to keep pace. Customers can still add encryption to an app and find bugs in cryptography code.",
+      "## Microsoft called for limits set by law",
+      "Microsoft President Brad Smith wrote on Tuesday, without naming Anthropic's ban, that the most dangerous choices should not be left solely to frontier AI companies and called for limits set by law, Tapestry News reported.",
+      "## Anthropic expects the safeguards to affect less than 0.006% of Opus sessions",
+      "Anthropic expects the safeguards to affect less than 0.006% of sessions on its Opus model, Free Malaysia Today reported. The company acknowledged the safeguards may also block some allowed work, including mathematics research that overlaps with cryptography."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI Safety",
+      "Cryptography"
+    ],
+    "sources": [
+      [
+        "Tapestry News — Anthropic Bars Claude From Code-Breaking Research",
+        "https://tapestry.news/tech/anthropic-claude-cryptography-ban/"
+      ],
+      [
+        "Free Malaysia Today — Anthropic prohibits use of Claude to break encryption",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/09/anthropic-prohibits-use-of-claude-to-break-encryption"
+      ]
+    ],
+    "zh": {
+      "title": "Anthropic 禁止用 Claude 破解加密，連通過審核的資安專家也不例外",
+      "sum": "Anthropic 表示，客戶不得再使用 Claude 尋找破解廣泛使用之加密技術的新方法或改進方法。這項禁令涵蓋所有客戶，包括其通過審核的資安計劃成員。",
+      "lede": "Anthropic 已禁止客戶使用 Claude 尋找破解廣泛使用之加密技術的新方法或改進方法，禁令包括其 Cyber Verification Program 中通過審核的資安專業人士。防護已在三款 Claude 模型上啟用，預期影響低於 Opus 對話的 0.006%。",
+      "body": [
+        "## 禁令在聯合揭露與國安局提案報道之後公布",
+        "| 日期 | 事件 |",
+        "| 週六 | Anthropic 與 OpenAI 表示，研究人員分別發現部分網際網路密碼學的弱點 |",
+        "| 週日 | 據 Reuters 報道，美國國家安全局正考慮限制 AI 驅動的密碼學研究 |",
+        "| 週二 | Anthropic 宣布禁止用 Claude 破解加密 |",
+        "Anthropic 與 OpenAI 在聯合聲明中表示，弱點是在測試未發布模型時發現，對公眾不構成即時威脅。國安局據報考慮的提案包括限制 AI 公司客戶可以研究的範圍，據 Tapestry News 報道。",
+        "## 禁令也涵蓋加密所依賴的數學問題",
+        "禁令涵蓋解開廣泛使用之加密技術所依賴的數學問題，以及尋找破解該加密的方法，據 Free Malaysia Today 報道。共同創辦人 Sam McCandlish 寫道，AI 在數學與密碼學方面的能力進步迅速，防護必須跟上，Tapestry News 指。客戶仍可為應用程式加入加密，並找出密碼學程式碼的漏洞。",
+        "## Microsoft 呼籲以法律設下限制",
+        "Microsoft 總裁 Brad Smith 週二撰文，未點名 Anthropic 的禁令，表示最危險的抉擇不應只留給前沿 AI 公司，並呼籲以法律設下限制，據 Tapestry News 報道。",
+        "## Anthropic 預期防護影響低於 Opus 對話的 0.006%",
+        "Anthropic 預期防護影響的 Opus 模型對話比例低於 0.006%，Free Malaysia Today 指。Anthropic 承認防護也可能擋下部分允許的工作，包括與密碼學重疊的數學研究。"
+      ]
+    }
+  },
+  {
+    "id": "wall-street-close",
+    "cat": "US Stocks",
+    "date": "Dec 9, 2026",
+    "time": "10:15",
+    "read": "2 min read",
+    "img": "assets/wall-street-close.svg",
+    "alt": "The New York Stock Exchange trading floor and its screens",
+    "cover": "Wall Street closes higher",
+    "sub": "Nvidia and Tesla lag behind the indexes",
+    "title": "Wall Street Closes Higher Ahead of Fed Decision as Nvidia and Tesla Lag",
+    "sum": "The Dow, S&P 500 and Nasdaq all rose on Tuesday, led by tech and security stocks. Nvidia fell for a fifth straight session and Tesla slipped again after a downgrade.",
+    "lede": "The Dow, S&P 500 and Nasdaq all closed higher on Tuesday, led by information technology and security stocks ahead of the Federal Reserve decision. Nvidia fell for a fifth straight session and Tesla slipped again after a downgrade.",
+    "body": [
+      "## The Nasdaq gained 0.84% and information technology led all 11 sectors",
+      "The Dow Jones Industrial Average closed up 318.19 points, or 0.63%, at 50,738.80, JKN reported. The S&P 500 rose 34.54 points, or 0.48%, to 7,257.08, and the Nasdaq Composite gained 200.07 points, or 0.84%, to 24,026.11. Information technology led gains among the 11 major S&P 500 sectors, and security stocks were also strong.",
+      "## Nvidia fell 0.72% in its fifth consecutive losing session",
+      "Nvidia slipped 0.72% after moving between small gains and losses during the session, NewsPim reported. The stock had dropped more than 16% over the previous four trading days amid controversy over alleged contact with Chinese intelligence agencies and disputes over bypassing technology restrictions against China.",
+      "## Tesla fell 0.93% after BNP Paribas cut its rating to Underperform",
+      "Tesla fell 0.93% after BNP Paribas downgraded its investment rating from Neutral to Underperform, NewsPim reported. Tesla shares had fallen more than 10% on Monday after Tesla and SpaceX scrapped merger talks over valuation. Tuesday was the last full trading day before the Federal Reserve rate decision on Wednesday afternoon, JKN noted."
+    ],
+    "tags": [
+      "Wall Street",
+      "Nvidia",
+      "Tesla",
+      "Fed"
+    ],
+    "sources": [
+      [
+        "JKN — New York Stock Market Rises on Tech and Security Stocks Ahead of FOMC",
+        "https://news.jkn.co.kr/editions/english/post/1152994"
+      ],
+      [
+        "NewsPim — Global Market Report Dec. 9",
+        "https://global.newspim.com/news/view/20261209000355"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會決策前華爾街收高，Nvidia 與特斯拉落後大盤",
+      "sum": "道瓊、標普 500 與那斯達克週二全面上漲，由科技股與資安股領漲。Nvidia 連續第五個交易日下跌，特斯拉在被降評後再度走低。",
+      "lede": "道瓊、標普 500 與那斯達克週二全面收高，在聯準會決策前由資訊科技股與資安股領漲。Nvidia 連續第五個交易日下跌，特斯拉在被降評後再度走低。",
+      "body": [
+        "## 那斯達克上漲 0.84%，資訊科技領漲 11 大類股",
+        "道瓊工業平均指數收漲 318.19 點、漲幅 0.63%，報 50,738.80 點，據 JKN 報道。標普 500 指數上漲 34.54 點、漲幅 0.48%，報 7,257.08 點；那斯達克綜合指數上漲 200.07 點、漲幅 0.84%，報 24,026.11 點。資訊科技在標普 500 的 11 大類股中領漲，資安股同樣強勢。",
+        "## Nvidia 下跌 0.72%，連續第五個交易日收跌",
+        "Nvidia 盤中在小漲小跌之間震盪，收盤下跌 0.72%，據 NewsPim 報道。Nvidia 在此前四個交易日跌逾 16%，原因是與中國情報機構接觸的指控爭議，以及繞過對中國科技限制的糾紛。",
+        "## 法國巴黎銀行降評至表現落後大盤後，特斯拉下跌 0.93%",
+        "法國巴黎銀行把特斯拉投資評等由中立下調至表現落後大盤後，特斯拉下跌 0.93%，NewsPim 指。特斯拉與 SpaceX 週一因估值叫停合併談判後，股價曾大跌逾 10%。週二是聯準會週三下午利率決策前的最後一個完整交易日，據 JKN 報道。"
+      ]
+    }
+  },
+  {
+    "id": "trump-fed-rates",
+    "cat": "Macro",
+    "date": "Dec 9, 2026",
+    "time": "09:50",
+    "read": "2 min read",
+    "img": "assets/trump-fed-rates.svg",
+    "alt": "The White House in Washington, DC",
+    "cover": "Trump demands the lowest rates",
+    "sub": "Fed decision lands later today",
+    "title": "Trump Presses Fed for 'World's Lowest' Rates Hours Before Decision",
+    "sum": "President Trump said there is no inflation and demanded the world's lowest interest rates ahead of Wednesday's Fed decision, which markets expect to be another quarter-point hike.",
+    "lede": "President Trump pressed the Federal Reserve for the world's lowest interest rates hours before its Wednesday decision and set a GDP growth target of 20–25%. Markets expected a 25 basis point hike, a rise of 0.25 percentage points, taking the target range to 4.00%–4.25%.",
+    "body": [
+      "## Trump wrote that there is no inflation in the United States",
+      "Trump wrote: “There is no Inflation and, even if there is, we shouldn't stifle our Growth,” Firstpost reported. The United States should not sacrifice economic growth to contain price pressures, Trump said.",
+      "## PCE inflation was 3.8% in October and core PCE was 3.3%",
+      "The PCE price index, the Federal Reserve's preferred inflation gauge, rose 3.8% from a year earlier in October, Political.org reported. Core PCE rose 3.3%, up from 3.1% in September and the highest since November 2023. Consumer prices rose 0.4% in October after rising 0.6% in September, while real GDP grew at an annualised 4.3% in the July–September quarter, up from 2.2% in the previous quarter.",
+      "## November payrolls fell by 6,000 against expectations of a 90,000 rise",
+      "US employers shed 6,000 jobs in November, against market expectations of an increase of 90,000, and the unemployment rate was 4.0%, down from 4.1% in October, Political.org reported. CME Group's FedWatch Tool priced a 95% probability of a 25 basis point increase and a 5% chance of a 50 basis point increase. A Reuters poll of 93 economists found every respondent expected a 25 basis point rise at the Federal Reserve's final decision of 2026 on Wednesday, December 9."
+    ],
+    "tags": [
+      "Trump",
+      "Federal Reserve",
+      "Inflation",
+      "Rates"
+    ],
+    "sources": [
+      [
+        "Firstpost — Trump presses US Fed for 'world's lowest' interest rates ahead of policy decision",
+        "https://www.firstpost.com/business/trump-fed-lowest-interest-rates-us-inflation-gdp-growth-policy-decision-14065359.html"
+      ],
+      [
+        "Political.org — Federal Reserve Poised to Raise Interest Rates a Quarter Point Wednesday",
+        "https://political.org/2026/12/08/federal-reserve-poised-to-raise-interest-rates-a-quarter-point-wednesday-as-inflation-stays-well-above-target/"
+      ]
+    ],
+    "zh": {
+      "title": "決策前數小時，川普施壓聯準會要「全球最低」利率",
+      "sum": "川普總統表示美國沒有通膨，並在週三聯準會決策前要求全球最低的利率；市場預期聯準會將再升息一碼。",
+      "lede": "川普總統在聯準會週三決策前數小時施壓，要求全球最低的利率，並訂下 20–25% 的 GDP 成長目標。市場預期升息 25 個基點，即上升 0.25 個百分點，目標區間升至 4.00%–4.25%。",
+      "body": [
+        "## 川普寫道美國沒有通膨",
+        "川普寫道：「沒有通膨，即使有，我們也不該扼殺成長」，據 Firstpost 報道。川普表示，美國不應為了抑制物價壓力而犧牲經濟成長。",
+        "## 10 月 PCE 通膨為 3.8%，核心 PCE 為 3.3%",
+        "聯準會偏好的通膨指標 PCE 物價指數 10 月年增 3.8%，據 Political.org 報道。核心 PCE 年增 3.3%，高於 9 月的 3.1%，為 2023 年 11 月以來最高。消費者物價 10 月上漲 0.4%，9 月漲幅為 0.6%；實質 GDP 在 7 至 9 月一季年化成長 4.3%，高於前一季的 2.2%。",
+        "## 11 月就業人數減少 6,000，市場原預期增加 90,000",
+        "美國雇主 11 月裁減 6,000 個職位，市場原本預期增加 90,000 個；失業率為 4.0%，低於 10 月的 4.1%，Political.org 指。芝加哥商品交易所集團的 FedWatch 工具定價升息 25 個基點的機率為 95%，升息 50 個基點的機率為 5%。Reuters 對 93 位經濟學家的調查顯示，所有受訪者都預期聯準會在 12 月 9 日週三的 2026 年最後一次決策升息 25 個基點。"
+      ]
+    }
   }
 ]
