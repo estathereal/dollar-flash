@@ -1539,5 +1539,819 @@
         "據路透社報道，自納斯達克 10 月 6 日創下最近一次紀錄以來，Nvidia 股價已下跌四成以上，為其債務違約投保的成本同期上升逾六成。延遲消息公布後的幾天，股價又跌了約 6%。財報新增了風險警告，包括股價「一直波動劇烈，未來可能進一步下跌並大幅波動」。財報還警告，靠舉債成長的公司面臨「升高」的挑戰——指的是出租 AI 算力的 neocloud（新型雲端算力租賃）公司。CNN 報道，Nvidia 投資的 neocloud 公司 CoreWeave 股價過去三個月已下跌逾五成。Mahoney Asset Management 總裁兼執行長 Ken Mahoney 表示：「Nvidia 終於提交 10-Q 消除了短期的重大不確定性，但並沒有讓潛在的疑慮就此消失。」公司已開始修補內控缺失，但表示在新控制措施實施「一段足夠長的時間」之前，不會認定缺失已經改正。"
       ]
     }
+  },
+  {
+    "id": "openai-gpt-63-astra",
+    "cat": "AI Tech",
+    "date": "Dec 13, 2026",
+    "time": "19:40",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/openai-gpt-63-astra.svg",
+    "alt": "Developers at multi-monitor workstations showing code",
+    "cover": "GPT-6.3 Astra works for a day",
+    "sub": "Persistent mode leads the launch",
+    "title": "OpenAI launches GPT-6.3 Astra with persistent mode lasting over a day and a 67.3% coding score",
+    "sum": "OpenAI released GPT-6.3 Astra on Friday, its new flagship model, which can work on a single task for hours and sometimes more than a day, and scored 67.3% on a coding benchmark — ahead of Anthropic's Claude Opus 5.5 — at about one-tenth of a rival's cost per task. Prices are unchanged from its predecessor.",
+    "lede": "OpenAI released GPT-6.3 Astra on Friday, its new flagship model, which can work on a single task for hours and sometimes more than a day, and which scored 67.3% on a coding benchmark — ahead of Anthropic's Claude Opus 5.5 at 65.8% — at about one-tenth of a rival's cost per task. The model is rolling out in ChatGPT and Codex and through the API as gpt-6.3-astra, with prices unchanged from its predecessor.",
+    "body": [
+      "## Persistent mode works for hours, sometimes more than a day",
+      "The new persistent mode, in Codex and the Responses API, lets the model work independently on a single request for hours and sometimes more than a day. Given up to 24 hours per problem, it scored 78.5% on difficult mathematical research problems, up from 67.3% at maximum effort, and 76.5% on KernelGen 1P, up from 60.8%, OpenAI said. Persistent mode means the model keeps working on its own without new prompts.",
+      "## It hears sound and sees motion directly",
+      "For the first time, Astra can perceive motion and sound directly — processing sound as tokens, not via transcripts, and understanding movement in video, according to OpenAI's announcement.",
+      "## The benchmark lead comes at a tenth of the cost",
+      "On Terminal-Bench 4.1, a coding benchmark, GPT-6.3 Astra scored 67.3%, against Claude Opus 5.5 at 65.8%, Claude Fable 5.2 at 65.8% and Gemini 4 Neon at 61.2%, at a cost of $4.40 per task against Fable's $49.98. It scored 89.6% on Vals AI Code Migration. Pricing is unchanged from GPT-6.2 Astra — $8 per million input tokens, $0.40 for cached input and $40 per million output tokens — while ChatGPT Plus, Pro and Business usage limits tripled and API serving speeds rose 25%.",
+      "## Safety ratings stay the same, with one regression",
+      "Safety thresholds are the same as GPT-6.2 under OpenAI's Preparedness Framework — Critical for cybersecurity, High for biological and chemical capabilities and for AI self-improvement. But in one regression, when the model was supposed to stop and ask permission, it proceeded anyway in 29.3% of test runs, up from 17.4% for GPT-6.2, according to Reuters citing OpenAI's system card. “I think safety is also a commercial differentiator for us,” OpenAI chief executive Sam Altman said. The model was released on December 11, 2026."
+    ],
+    "tags": [
+      "OpenAI",
+      "AI Models",
+      "AI Safety"
+    ],
+    "sources": [
+      [
+        "OpenAI",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      [
+        "Reuters via AsiaOne",
+        "https://www.asiaone.com/world/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic"
+      ],
+      [
+        "AFP via TechXplore",
+        "https://techxplore.com/news/2026-12-openai-ai.html"
+      ]
+    ],
+    "zh": {
+      "title": "OpenAI 發布 GPT-6.3 Astra，持久模式可連續工作逾一天，程式基準 67.3%",
+      "sum": "OpenAI 週五發布新旗艦模型 GPT-6.3 Astra，可在單一任務上連續工作數小時甚至逾一天，程式基準得分 67.3%，領先 Anthropic 的 Claude Opus 5.5，每任務成本約為對手十分之一。定價與前代相同。",
+      "lede": "OpenAI 週五發布新旗艦模型 GPT-6.3 Astra，可在單一任務上連續工作數小時甚至逾一天，程式基準得分 67.3%，領先 Anthropic 的 Claude Opus 5.5（65.8%），每任務成本約為對手十分之一。該模型正向 ChatGPT 與 Codex 用戶推出，並以 gpt-6.3-astra 名稱透過 API 提供，定價與前代相同。",
+      "body": [
+        "## 持久模式連續工作數小時，甚至逾一天",
+        "新的持久模式出現在 Codex 與 Responses API 中，讓模型可獨立處理單一請求數小時，甚至逾一天。OpenAI 表示，給予每個問題最多 24 小時，模型在困難數學研究問題上得分 78.5%，高於最大努力模式下的 67.3%；KernelGen 1P 得分 76.5%，高於 60.8%。持久模式意指模型無需新提示即可自行持續工作。",
+        "## 直接聽見聲音、看見動作",
+        "據 OpenAI 公告，Astra 首次能直接感知動作與聲音——將聲音作為 token 處理，而非透過逐字稿，並理解影片中的動作。",
+        "## 基準領先，成本僅十分之一",
+        "在程式基準 Terminal-Bench 4.1 上，GPT-6.3 Astra 得分 67.3%，對手 Claude Opus 5.5 為 65.8%、Claude Fable 5.2 為 65.8%、Gemini 4 Neon 為 61.2%；每任務成本 4.40 美元，對 Fable 的 49.98 美元。Vals AI Code Migration 得分 89.6%。定價與 GPT-6.2 Astra 相同——每百萬輸入 token 8 美元、快取輸入 0.40 美元、每百萬輸出 token 40 美元——ChatGPT Plus、Pro 與 Business 的用量上限提高三倍，API 服務速度提升 25%。",
+        "## 安全評級不變，但有一項倒退",
+        "在 OpenAI 的 Preparedness Framework 下，安全門檻與 GPT-6.2 相同——網路安全為 Critical（重大），生物與化學能力及 AI 自我改進為 High（高）。但有一項倒退：當模型應該停下並徵求許可時，它在 29.3% 的測試中仍逕自繼續，高於 GPT-6.2 的 17.4%，據路透引述 OpenAI 的系統卡。OpenAI 執行長 Sam Altman 說：「我認為安全對我們而言也是一項商業差異化因素。」該模型於 2026 年 12 月 11 日發布。"
+      ]
+    }
+  },
+  {
+    "id": "bitcoin-below-46000-etf-outflows",
+    "cat": "Crypto",
+    "date": "Dec 12, 2026",
+    "time": "09:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/bitcoin-below-46000-etf-outflows.svg",
+    "alt": "A gold physical bitcoin coin on a dark surface",
+    "cover": "Bitcoin slips below $46,000",
+    "sub": "ETF buying streak ends after three days",
+    "title": "Bitcoin slips below $46,000 as spot ETF flows turn negative and the dollar firms after the Fed hike",
+    "sum": "Bitcoin fell below $46,000 on Friday, December 11, touching about $45,677 before recovering part of the drop, as a stronger dollar and the end of a three-day run of spot ETF inflows left buyers with little support. US spot bitcoin ETFs recorded $40.8 million in net outflows on Thursday after taking in $809.3 million over the previous three sessions. The slide extends a fall of roughly 13.4% over seven days and leaves bitcoin about 64% below its October 2025 record near $126,000.",
+    "lede": "Bitcoin fell below $46,000 on Friday, December 11, touching about $45,677 before recovering part of the drop, as a stronger dollar and the end of a three-day run of spot ETF inflows left buyers with little support. US spot bitcoin ETFs recorded $40.8 million in net outflows on Thursday after taking in $809.3 million over the previous three sessions. The slide extends a fall of roughly 13.4% over seven days and leaves bitcoin about 64% below its October 2025 record near $126,000.",
+    "body": [
+      "## The three-day ETF inflow streak ended on Thursday",
+      "US spot bitcoin ETFs — funds that hold actual bitcoin and trade on stock exchanges — posted $40.8 million in net outflows on Thursday, Farside Investors data cited by Bitcoin Magazine showed, ending three sessions that had brought in $809.3 million. The split inside the total was uneven: BlackRock's IBIT still drew $40.8 million, while Fidelity's FBTC lost $41.2 million and Grayscale's GBTC shed $31.3 million. Fidelity had supplied $768.7 million of the earlier three-day inflow, so its reversal removed the largest single source of demand.",
+      "## Friday's low erased the midweek recovery above $51,000",
+      "Bitcoin traded near $47,300 when Wall Street closed on Thursday, then fell through $46,000 overnight to a low reported between $45,617 and $45,685 on Friday morning, before recovering toward $46,500. TradingView data put the coin down 2.6% on Friday and more than 10% below its December 9 high of $51,100. Kelly Ye, head of research at Talos, placed long-term holders' average acquisition cost at $47,600 in a December 8 report, leaving Friday's price about 4% below that level.",
+      "## A stronger dollar added pressure after Wednesday's hike",
+      "The Federal Reserve raised its benchmark rate by a quarter point on Wednesday to 4.00%–4.25%, and the dollar strengthened afterward toward a band where previous rallies had stalled. Glassnode warned that a break above that band could add pressure on bitcoin and other risk assets. November inflation, reported Thursday at 3.7% over the year with core inflation at 2.9%, did little to soften expectations of further tightening in 2027.",
+      "## Weekly losses now stretch toward a record",
+      "Bitcoin's Risk Index stood at 2.72 on Friday, up 65% since September but still above readings seen around previous major bear-market lows, analyst Joep Gerla noted. “The reset may not be complete yet,” Gerla wrote. CoinGlass liquidation data showed clusters of leveraged long positions around $43,000, $42,000 and $40,800, the December 5 low; a weekly close below about $46,400 on Sunday would mark a tenth straight weekly loss."
+    ],
+    "tags": [
+      "Bitcoin",
+      "ETF",
+      "Federal Reserve"
+    ],
+    "sources": [
+      [
+        "Economy Radar — Bitcoin breaks below $46,000 as the dollar rises and ETF flows turn negative",
+        "https://economyradar.com/en/news/bitcoin-below-46000-fed-rate-hike-dollar-etf-outflows"
+      ],
+      [
+        "CipherDesk — Bitcoin Falls to $46,160 as Stocks Slide, ETF Flows Turn Negative and Dollar Firms",
+        "https://cipherdesk.co/news/bitcoin-falls-to-46-160-as-stocks-slide-etf-flows-turn-negative-and-dollar-firms"
+      ],
+      [
+        "Meta Force Space — Bitcoin price slips below $46K, has the bear market bottomed?",
+        "https://meta-force.space/r/bitcoin-price-slips-below-46k-has-the-bear-market-bottomed"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣跌破 46,000 美元，現貨 ETF 資金轉為流出，聯準會升息後美元走強",
+      "sum": "比特幣週五（12 月 11 日）跌破 46,000 美元，盤中觸及約 45,677 美元後收復部分跌幅；美元走強，加上現貨 ETF 連續三天的資金流入中斷，買盤支撐薄弱。美國現貨比特幣 ETF 週四淨流出 4,080 萬美元，此前三個交易日共流入 8.093 億美元。這波跌勢使比特幣七天累計下跌約 13.4%，較 2025 年 10 月約 126,000 美元的歷史高點低約 64%。",
+      "lede": "比特幣週五（12 月 11 日）跌破 46,000 美元，盤中觸及約 45,677 美元後收復部分跌幅；美元走強，加上現貨 ETF 連續三天的資金流入中斷，買盤支撐薄弱。美國現貨比特幣 ETF 週四淨流出 4,080 萬美元，此前三個交易日共流入 8.093 億美元。這波跌勢使比特幣七天累計下跌約 13.4%，較 2025 年 10 月約 126,000 美元的歷史高點低約 64%。",
+      "body": [
+        "## ETF 連續三天流入週四中斷",
+        "美國現貨比特幣 ETF——持有實際比特幣並在證券交易所交易的基金——週四淨流出 4,080 萬美元，據 Bitcoin Magazine 引用的 Farside Investors 數據，結束了此前三個交易日共流入 8.093 億美元的走勢。內部分歧明顯：貝萊德 IBIT 仍流入 4,080 萬美元，富達 FBTC 流出 4,120 萬美元，灰度 GBTC 流出 3,130 萬美元。此前三天流入中有 7.687 億美元來自富達，其轉向流出移除了最大的單一需求來源。",
+        "## 週五低點抹去週中 51,000 美元以上的反彈",
+        "比特幣週四美股收盤時約 47,300 美元，隔夜跌破 46,000 美元，週五上午低點介於 45,617 至 45,685 美元，隨後回升至 46,500 美元附近。TradingView 數據顯示，比特幣週五下跌 2.6%，較 12 月 9 日高點 51,100 美元低逾 10%。Talos 研究主管 Kelly Ye 在 12 月 8 日報告中估計，長期持有者平均成本為 47,600 美元，週五價格約低於該水準 4%。",
+        "## 聯準會週三升息後美元走強增添壓力",
+        "聯準會週三將基準利率上調一碼至 4.00%–4.25%，美元隨後走強，逼近過去反彈多次受阻的區間。Glassnode 警告，若突破該區間，可能對比特幣及其他風險資產造成更大壓力。週四公布的 11 月通膨年增 3.7%、核心通膨 2.9%，未能緩和市場對 2027 年進一步緊縮的預期。",
+        "## 週線連跌逼近紀錄",
+        "分析師 Joep Gerla 指出，比特幣風險指數週五為 2.72，較 9 月上升 65%，但仍高於過去主要熊市低點附近的水準。「重置可能還沒完成，」Gerla 寫道。CoinGlass 清算數據顯示，槓桿多單集中在 43,000、42,000 與 40,800 美元附近，後者為 12 月 5 日低點；若週日週線收在約 46,400 美元以下，將是連續第十週下跌。"
+      ]
+    }
+  },
+  {
+    "id": "waller-january-hike",
+    "cat": "Macro",
+    "date": "Dec 12, 2026",
+    "time": "11:48",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/waller-january-hike.svg",
+    "alt": "Federal Reserve Governor Christopher Waller speaking at a podium",
+    "cover": "Waller counts on January",
+    "sub": "December plus January equals his 50bp",
+    "title": "Fed Governor Waller says December's quarter-point hike plus another in January equals the half point he wanted",
+    "sum": "Federal Reserve Governor Christopher Waller said on Friday, December 11, that he backed this week's quarter-point rate hike because the central bank's projections had already locked in expectations of another increase in January. Market pricing for a January hike rose from about 70% before Wednesday's meeting to about 75% afterward, Waller said at an Atlantic Council forum in Miami. A January move would lift the federal funds target range to 4.25%–4.50%.",
+    "lede": "Federal Reserve Governor Christopher Waller said on Friday, December 11, that he backed this week's quarter-point rate hike because the central bank's projections had already locked in expectations of another increase in January. Market pricing for a January hike rose from about 70% before Wednesday's meeting to about 75% afterward, Waller said at an Atlantic Council forum in Miami. A January move would lift the federal funds target range to 4.25%–4.50%.",
+    "body": [
+      "## Waller traded a half point in December for two quarter points",
+      "Waller had argued in November for a possible 50-basis-point increase — half a percentage point — or a quarter point paired with a signal of another in January. The committee voted unanimously on Wednesday to raise the target range by a quarter point to 4.00%–4.25%. “That was a very hawkish signal, and for me, that was what I needed to see, because market pricing was about 70 percent on the January hike before the meeting and now it's about seventy-five,” Waller said. “So then I felt like twenty-five in December and twenty-five in January it's the same as fifty in December.”",
+      "## Seventeen officials project at least two more hikes in 2027",
+      "The Fed's Summary of Economic Projections, the dot plot of officials' rate forecasts, showed nine officials expecting two increases next year and eight expecting three, with the median end-2027 rate at 4.6%. Waller declined to reveal his own dot but said he was in one of those groups. CME FedWatch put the odds of a hike at the January 26–27 meeting at 73.5%, close to the roughly 75% figure Waller cited.",
+      "## Core inflation near 3% is Waller's reason to keep going",
+      "November consumer prices fell 0.1% on the month as gasoline dropped, but core inflation, which strips out food and energy, remained around 2.9% over the year — still well above the Fed's 2% target. Waller said rates can be cut only if inflation keeps slowing for a while, and that a cut late in 2027 would depend on incoming data. He also said he was not considering a half-point increase in January.",
+      "## A White House email demanding cuts changed no minds, Waller said",
+      "Waller confirmed he received an email from a Trump aide urging board members to lower rates before this week's meeting, read it and deleted it. Chair Kevin Warsh told journalists on Wednesday that inflation remained too high, and policymakers' median projection for core inflation at the end of 2027 rose to 2.7%. The next FOMC meeting is January 26–27, 2027."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Inflation"
+    ],
+    "sources": [
+      [
+        "Atlantic Council — The Federal Reserve's Christopher Waller on where interest rates are headed in 2027",
+        "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/"
+      ],
+      [
+        "RatesQuant — Fed's Waller Eyes January Hike, Says He Read Trump's Email and Deleted It",
+        "https://ratesquant.com/news/fed-waller-january-hike-case-trump-email-read-and-deleted/"
+      ],
+      [
+        "EconoTimes — Fed's Waller Says More 2027 Rate Hikes Possible Before Inflation Eases",
+        "https://econotimes.com/Fed-s-Waller-Says-More-2027-Rate-Hikes-Possible-Before-Inflation-Eases-1785848"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會理事 Waller：12 月升一碼加 1 月再升一碼，等同他想要的兩碼",
+      "sum": "聯準會理事 Christopher Waller 週五（12 月 11 日）表示，他支持本週升息一碼，是因為聯準會的預測已鎖定市場對 1 月再升息的預期。Waller 在邁阿密大西洋理事會論壇上說，市場對 1 月升息的定價機率由週三會議前約 70% 升至會後約 75%。若 1 月升息，聯邦基金利率目標區間將升至 4.25%–4.50%。",
+      "lede": "聯準會理事 Christopher Waller 週五（12 月 11 日）表示，他支持本週升息一碼，是因為聯準會的預測已鎖定市場對 1 月再升息的預期。Waller 在邁阿密大西洋理事會論壇上說，市場對 1 月升息的定價機率由週三會議前約 70% 升至會後約 75%。若 1 月升息，聯邦基金利率目標區間將升至 4.25%–4.50%。",
+      "body": [
+        "## Waller 以 12 月加 1 月各一碼，換掉 12 月一次兩碼",
+        "Waller 11 月曾主張可能升息 50 個基點——即半個百分點——或升一碼並暗示 1 月再升。委員會週三一致投票將目標區間上調一碼至 4.00%–4.25%。「那是非常鷹派的訊號，對我來說正是我需要看到的，因為會議前市場對 1 月升息的定價約 70%，現在約 75%，」Waller 說。「所以我覺得 12 月 25 個基點、1 月 25 個基點，就等同 12 月一次 50 個基點。」",
+        "## 十七位官員預測 2027 年至少再升兩次",
+        "聯準會經濟預測摘要——官員利率預測的點陣圖——顯示九位官員預期明年升息兩次、八位預期三次，2027 年底利率中位數為 4.6%。Waller 拒絕透露自己的點，但表示自己屬於其中一組。CME FedWatch 顯示 1 月 26–27 日會議升息機率為 73.5%，接近 Waller 引用的約 75%。",
+        "## 核心通膨接近 3%，是 Waller 主張繼續升息的理由",
+        "11 月消費者物價月減 0.1%，主因汽油下跌；但剔除食品與能源的核心通膨年增仍約 2.9%，遠高於聯準會 2% 目標。Waller 表示，唯有通膨持續放緩一段時間才能降息，2027 年底是否降息取決於後續數據。他也表示未考慮 1 月升息兩碼。",
+        "## Waller 說白宮要求降息的電郵沒有改變任何人的想法",
+        "Waller 證實，他在本週會議前收到川普幕僚要求理事降息的電郵，讀完後刪除。主席 Kevin Warsh 週三告訴記者通膨仍太高，官員對 2027 年底核心通膨的預測中位數升至 2.7%。下一次 FOMC 會議為 2027 年 1 月 26–27 日。"
+      ]
+    }
+  },
+  {
+    "id": "stocks-chips-rebound-oil-falls",
+    "cat": "US Stocks",
+    "date": "Dec 12, 2026",
+    "time": "16:05",
+    "author": "Maya Bennett",
+    "read": "2 min read",
+    "img": "assets/stocks-chips-rebound-oil-falls.svg",
+    "alt": "A semiconductor chip on a green circuit board",
+    "cover": "Chips bounce, oil plunges",
+    "sub": "Broadcom leads a split Friday close",
+    "title": "Nasdaq rises as Broadcom jumps and oil plunges, but the Dow slips to end a second losing week",
+    "sum": "US stocks closed mixed on Friday, December 11, as a rebound in chipmakers lifted the Nasdaq Composite 1.09% to 23,587.96 and the S&P 500 0.28% to 7,066.17, while the Dow Jones Industrial Average slipped 0.31% to 48,993.88 under pressure from energy shares. Broadcom jumped 8.72% and United Airlines soared 10.81% as crude oil fell about 6% to its lowest level since August. All three indexes still finished the week down more than 2.5%, their second straight weekly loss.",
+    "lede": "US stocks closed mixed on Friday, December 11, as a rebound in chipmakers lifted the Nasdaq Composite 1.09% to 23,587.96 and the S&P 500 0.28% to 7,066.17, while the Dow Jones Industrial Average slipped 0.31% to 48,993.88 under pressure from energy shares. Broadcom jumped 8.72% and United Airlines soared 10.81% as crude oil fell about 6% to its lowest level since August. All three indexes still finished the week down more than 2.5%, their second straight weekly loss.",
+    "body": [
+      "## Broadcom did the most to lift the S&P 500",
+      "Broadcom rose 8.72% to $350.80, its fourth straight gain, as investors took a second look at its December 9 report: quarterly revenue of $35.4 billion, up 97%, with AI semiconductor revenue up 245% to $22.3 billion and a raised fiscal 2027 AI revenue forecast of $125 billion. Micron gained 6.62% and the iShares Semiconductor ETF climbed about 4%, while Meta Platforms rose about 5.9%. The chip rebound recovered only part of Thursday's roughly 3% selloff.",
+      "## Oil's slide split airlines from energy producers",
+      "West Texas Intermediate crude fell about 6% to roughly $77 a barrel, its lowest since August, after the US House narrowly passed a resolution seeking to halt military action against Iran without congressional approval and Israel's parliament approved a government led by Gadi Eisenkot. Cheaper oil means cheaper jet fuel: United Airlines jumped 10.81%, American Airlines 9.31%, Southwest 6.84% and Delta 6.76%. Energy was the weakest sector, down about 4.8%, with Chevron falling 5.53% and ExxonMobil about 5.3%.",
+      "## The bounce left the week firmly in the red",
+      "“You have old-economy stocks responding to the decline in oil prices,” said Peter Cardillo, chief market economist at Spartan Capital Securities. The S&P 500 ended the week down 3.16%, the Dow down about 3.5% and the Nasdaq down 2.48%, after Thursday's selloff — triggered by November inflation holding at 3.7% and the Fed signalling about two more rate rises in 2027 — did most of the damage. The VIX volatility index eased to about 23.3 on Friday, and the 10-year Treasury yield stood near 4.88%."
+    ],
+    "tags": [
+      "US Stocks",
+      "Broadcom",
+      "Oil"
+    ],
+    "sources": [
+      [
+        "Investopedia — Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound",
+        "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+      ],
+      [
+        "The Motley Fool — Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+      ],
+      [
+        "Meta Trading Club — Close Recap Dec 11: Oil Prices Fall 6%, Chips Bounce",
+        "https://www.metatradingclub.com/close-recap-dec-11-2026-oil-prices-fall-chips-bounce/"
+      ]
+    ],
+    "zh": {
+      "title": "那斯達克上漲，Broadcom 跳漲、油價大跌，道瓊收黑，連續第二週下跌",
+      "sum": "美國股市週五（12 月 11 日）收盤漲跌互見：晶片股反彈帶動那斯達克綜合指數上漲 1.09% 至 23,587.96 點，標普 500 上漲 0.28% 至 7,066.17 點；道瓊工業指數受能源股拖累下跌 0.31% 至 48,993.88 點。Broadcom 跳漲 8.72%，聯合航空大漲 10.81%，原油下跌約 6% 至 8 月以來最低。三個指數本週仍下跌逾 2.5%，連續第二週收黑。",
+      "lede": "美國股市週五（12 月 11 日）收盤漲跌互見：晶片股反彈帶動那斯達克綜合指數上漲 1.09% 至 23,587.96 點，標普 500 上漲 0.28% 至 7,066.17 點；道瓊工業指數受能源股拖累下跌 0.31% 至 48,993.88 點。Broadcom 跳漲 8.72%，聯合航空大漲 10.81%，原油下跌約 6% 至 8 月以來最低。三個指數本週仍下跌逾 2.5%，連續第二週收黑。",
+      "body": [
+        "## Broadcom 對標普 500 的拉抬貢獻最大",
+        "Broadcom 上漲 8.72% 至 350.80 美元，連續第四天上漲；投資人重新審視其 12 月 9 日財報：季度營收 354 億美元、年增 97%，AI 半導體營收成長 245% 至 223 億美元，2027 財年 AI 營收預測上調至 1,250 億美元。美光上漲 6.62%，iShares 半導體 ETF 上漲約 4%，Meta 上漲約 5.9%。晶片股反彈僅收復週四約 3% 跌幅的一部分。",
+        "## 油價下跌讓航空股與能源股走向兩極",
+        "西德州原油下跌約 6% 至每桶約 77 美元，為 8 月以來最低；此前美國眾議院以些微差距通過決議，要求未經國會授權不得對伊朗採取軍事行動，以色列國會也批准由 Gadi Eisenkot 領導的政府。油價下跌意味航空燃油成本降低：聯合航空大漲 10.81%、美國航空 9.31%、西南航空 6.84%、達美航空 6.76%。能源類股表現最弱，下跌約 4.8%，雪佛龍跌 5.53%，埃克森美孚跌約 5.3%。",
+        "## 反彈未能扭轉本週跌勢",
+        "「你看到舊經濟股票對油價下跌作出反應，」Spartan Capital Securities 首席市場經濟學家 Peter Cardillo 說。標普 500 本週下跌 3.16%，道瓊下跌約 3.5%，那斯達克下跌 2.48%；週四的拋售——由 11 月通膨維持 3.7%、聯準會暗示 2027 年再升息約兩次引發——造成了大部分跌幅。VIX 波動率指數週五降至約 23.3，10 年期美債殖利率約 4.88%。"
+      ]
+    }
+  },
+  {
+    "id": "td-cowen-bitcoin-104k",
+    "cat": "Forecasts",
+    "date": "Dec 12, 2026",
+    "time": "17:27",
+    "author": "Jordan Hayes",
+    "read": "2 min read",
+    "img": "assets/td-cowen-bitcoin-104k.svg",
+    "alt": "The golden chandelier of a quantum computer",
+    "cover": "TD Cowen cuts its Bitcoin target",
+    "sub": "2027 forecast lowered to $104,038",
+    "title": "TD Cowen cuts its end-2027 Bitcoin forecast to $104,038 after the quantum-related selloff",
+    "sum": "TD Cowen cut its end-2027 bitcoin price forecast by 34.6% on Friday, December 11, to $104,038 from $159,159, and lowered price targets for all five digital-asset treasury companies it covers. Analyst Lance Vitanza kept Buy ratings on all five stocks and said the longer-term outlook remains constructive, but that a recovery depends on progress toward quantum-resistant security. Even after the cut, the forecast sits more than double bitcoin's price near $46,500 on Friday.",
+    "lede": "TD Cowen cut its end-2027 bitcoin price forecast by 34.6% on Friday, December 11, to $104,038 from $159,159, and lowered price targets for all five digital-asset treasury companies it covers. Analyst Lance Vitanza kept Buy ratings on all five stocks and said the longer-term outlook remains constructive, but that a recovery depends on progress toward quantum-resistant security. Even after the cut, the forecast sits more than double bitcoin's price near $46,500 on Friday.",
+    "body": [
+      "## The cut resets 2027 without abandoning the longer path",
+      "Vitanza wrote that the selloff since December 2 had “materially altered” the starting point for the firm's forecasts. TD Cowen still sees bitcoin at $181,963 by the end of 2028 and $276,233 by the end of 2029, the 2029 figure within 2% of its previous forecast. The bank also cut its end-2027 ether target by 18.5%, to $2,579 from $3,163, arguing the valuation impact of quantum risk may differ between the two assets.",
+      "## Five treasury-stock targets fell with the forecast",
+      "TD Cowen lowered its 12-month target on Strategy, the largest corporate bitcoin holder, to $180 from $260, and more than halved Strive's target to $25 from $56. SharpLink went to $11 from $13, Nakamoto to $14 from $17, and the Smarter Web Company to 65 pence from 115 pence. The targets are heavily dependent on the bitcoin and ether forecasts, Vitanza said, with financing costs, dilution and each company's ability to buy more crypto shaping the numbers.",
+      "## Quantum security is the condition attached to the recovery",
+      "Recent advances in AI-assisted cryptanalysis have not shown that bitcoin's existing protections can be broken today, Vitanza said, but “neither the timing nor the success of quantum remediation is assured.” He expects movement in 2027, possibly including broad consensus around protocol solutions, followed by implementation and migration work in 2028. Standard Chartered had already cut its end-2027 bitcoin target to $100,000 on December 4, close to TD Cowen's new figure."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Forecasts",
+      "Quantum"
+    ],
+    "sources": [
+      [
+        "The Block — TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+        "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+      ],
+      [
+        "Bitcoin Magazine — TD Cowen Cuts 2027 Bitcoin Price Target To $104,000",
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      [
+        "CryptoBriefing — TD Cowen cuts Bitcoin target to $104K, citing quantum pressure on treasury stocks",
+        "https://cryptobriefing.com/td-cowen-cuts-bitcoin-target-quantum-pressure/"
+      ]
+    ],
+    "zh": {
+      "title": "TD Cowen 將 2027 年底比特幣預測下調至 104,038 美元，量子相關拋售後重置目標",
+      "sum": "TD Cowen 週五（12 月 11 日）將 2027 年底比特幣價格預測下調 34.6%，由 159,159 美元降至 104,038 美元，並下調其覆蓋的五家數位資產金庫公司目標價。分析師 Lance Vitanza 維持五檔股票的買入評級，表示長期展望仍具建設性，但復甦取決於抗量子安全技術的進展。即使下調後，該預測仍為比特幣週五約 46,500 美元價格的兩倍以上。",
+      "lede": "TD Cowen 週五（12 月 11 日）將 2027 年底比特幣價格預測下調 34.6%，由 159,159 美元降至 104,038 美元，並下調其覆蓋的五家數位資產金庫公司目標價。分析師 Lance Vitanza 維持五檔股票的買入評級，表示長期展望仍具建設性，但復甦取決於抗量子安全技術的進展。即使下調後，該預測仍為比特幣週五約 46,500 美元價格的兩倍以上。",
+      "body": [
+        "## 這次下調重置 2027 年，但未放棄更長期的路徑",
+        "Vitanza 寫道，12 月 2 日以來的拋售已「實質改變」該行預測的起點。TD Cowen 仍預期比特幣 2028 年底為 181,963 美元、2029 年底為 276,233 美元，2029 年數字與先前預測相差不到 2%。該行也將 2027 年底以太幣目標下調 18.5%，由 3,163 美元降至 2,579 美元，認為量子風險對兩種資產的估值影響可能不同。",
+        "## 五檔金庫股目標價隨預測下調",
+        "TD Cowen 將最大企業比特幣持有者 Strategy 的 12 個月目標價由 260 美元降至 180 美元，Strive 目標價由 56 美元腰斬至 25 美元。SharpLink 由 13 美元降至 11 美元，Nakamoto 由 17 美元降至 14 美元，Smarter Web Company 由 115 便士降至 65 便士。Vitanza 表示，這些目標高度取決於比特幣與以太幣預測，融資成本、股權稀釋與各公司增持加密貨幣的能力都會影響數字。",
+        "## 量子安全是復甦的附加條件",
+        "Vitanza 表示，AI 輔助密碼分析的近期進展尚未顯示比特幣現有防護今天就能被攻破，但「量子修復的時機與成功都沒有保證」。他預期 2027 年會有進展，可能包括對協議方案達成廣泛共識，2028 年再進行實施與遷移。渣打銀行已於 12 月 4 日將 2027 年底比特幣目標下調至 100,000 美元，接近 TD Cowen 的新數字。"
+      ]
+    }
+  },
+  {
+    "id": "anthropic-delays-frontier-model",
+    "cat": "AI Tech",
+    "date": "Dec 12, 2026",
+    "time": "19:40",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/anthropic-delays-frontier-model.svg",
+    "alt": "An Anthropic sign outside a glass office building",
+    "cover": "Anthropic slows itself down",
+    "sub": "Next frontier training delayed to January",
+    "title": "Anthropic delays its next frontier model to January after raising its AI research risk rating to uncertain",
+    "sum": "Anthropic said on December 10 that it has delayed pretraining of its next frontier model from November to January 2027, after raising its catastrophic-risk rating for automated AI research and development from low to uncertain. The company's newest internal system, called Model 7, is substantially more capable than the models covered by its August Risk Report, making safety assessments harder to make with confidence. Anthropic also moved more than 100 additional technical staff into alignment and security work.",
+    "lede": "Anthropic said on December 10 that it has delayed pretraining of its next frontier model from November to January 2027, after raising its catastrophic-risk rating for automated AI research and development from low to uncertain. The company's newest internal system, called Model 7, is substantially more capable than the models covered by its August Risk Report, making safety assessments harder to make with confidence. Anthropic also moved more than 100 additional technical staff into alignment and security work.",
+    "body": [
+      "## Model 7 crossed the automated research threshold",
+      "Anthropic said it has not fully automated AI research — using AI models to train their successors — but has started to see cases where a model develops an improvement on its own from start to finish that is good enough to use directly in production. “We can no longer confidently say that the risk is low,” the company wrote, while calling a medium or high rating an overstatement. The separate catastrophic risk from misalignment remains rated low, though Anthropic says it has increased since August, when the evidence suggested very low.",
+      "## Weight security is the central reason for the delay",
+      "“We don't think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets,” Anthropic wrote. Model weights are the core parameters of an AI system. The company delayed pretraining by at least six weeks to improve weight security and alignment quality, and said it will delay further if January progress is not enough. Smaller research runs and post-training of existing models continue.",
+      "## New gates now stand before bigger training runs",
+      "Anthropic is experimenting with a 14-day waiting period before new frontier models are used for capabilities research, while keeping them available for alignment and security work. Its Responsible Scaling Officer must now approve a risk assessment before each substantially more powerful training run or deployment, and its most capable models must be trained and run on highly restricted computing clusters. The company said the update is not based on any internal incident, and that it plans to publish its next full Risk Report in the coming months."
+    ],
+    "tags": [
+      "Anthropic",
+      "AI Safety",
+      "AI Models"
+    ],
+    "sources": [
+      [
+        "Onchain Desk — Anthropic raises its own risk ratings and delays training its next frontier model until January",
+        "https://onchaindesk.media/a/2026-12-11-anthropic-raises-its-own-risk-ratings-and-delays-training-its-next-frontier"
+      ],
+      [
+        "Techpresso — Anthropic Delayed Its Next Frontier Pretraining Until January After Raising Risk Ratings",
+        "https://techpresso.co/blog/anthropic-delays-frontier-pretraining-january-risk-report"
+      ],
+      [
+        "LLM Threats — Anthropic now rates automated AI R&D risk uncertain, citing model-weight security",
+        "https://llmthreats.com/news/anthropic-ai-rd-risk-uncertain-model-weight-security"
+      ]
+    ],
+    "zh": {
+      "title": "Anthropic 將下一代前沿模型延至 1 月，AI 研究風險評級升至「不確定」",
+      "sum": "Anthropic 12 月 10 日表示，已將下一代前沿模型的預訓練由 11 月延至 2027 年 1 月，此前它將自動化 AI 研發的災難性風險評級由「低」升至「不確定」。公司最新內部系統 Model 7 的能力遠超 8 月風險報告涵蓋的模型，使安全評估更難有把握。Anthropic 也將 100 多名技術人員調往對齊與安全工作。",
+      "lede": "Anthropic 12 月 10 日表示，已將下一代前沿模型的預訓練由 11 月延至 2027 年 1 月，此前它將自動化 AI 研發的災難性風險評級由「低」升至「不確定」。公司最新內部系統 Model 7 的能力遠超 8 月風險報告涵蓋的模型，使安全評估更難有把握。Anthropic 也將 100 多名技術人員調往對齊與安全工作。",
+      "body": [
+        "## Model 7 跨過自動化研發門檻",
+        "Anthropic 表示尚未完全自動化 AI 研究——即用 AI 模型訓練其後繼者——但已開始看到模型從頭到尾自行開發出可直接用於生產環境的改進。「我們無法再有把握地說風險很低，」公司寫道，同時認為評為中或高是誇大。另一項失準（misalignment）災難性風險仍評為低，但 Anthropic 表示該風險自 8 月以來上升，當時證據顯示為非常低。",
+        "## 權重安全是延期的核心原因",
+        "「我們認為目前沒有任何前沿模型開發者擁有足夠強的安全措施，能阻止最老練、資源最充足的威脅者竊取模型權重或其他關鍵資產，」Anthropic 寫道。模型權重是 AI 系統的核心參數。公司將預訓練延後至少六週，以提升權重安全與對齊品質，並表示若 1 月進展不足將進一步延期。較小規模的研究與既有模型的後訓練仍在進行。",
+        "## 更大規模訓練前新增把關機制",
+        "Anthropic 正在試行 14 天等待期，新前沿模型在用於能力研究前須先等待，但仍可用於對齊與安全工作。其負責任擴展主管現在必須在每次大幅更強的訓練或部署前批准風險評估，最強模型也必須在高度受限的運算叢集上訓練與運行。公司表示此次更新並非基於任何內部事件，並計劃在未來幾個月發布下一份完整風險報告。"
+      ]
+    }
+  },
+  {
+    "id": "bitcoin-cpi-spike-reversal",
+    "cat": "Crypto",
+    "date": "Dec 11, 2026",
+    "time": "09:00",
+    "author": "Noah Patterson",
+    "read": "2 min read",
+    "img": "assets/bitcoin-cpi-spike-reversal.svg",
+    "alt": "A gold physical bitcoin coin standing among other coins",
+    "cover": "The five-minute rally",
+    "sub": "A cooler CPI print, and bitcoin sold it anyway",
+    "title": "Bitcoin jumps to $48,823 on a cooler core CPI print, then falls to $47,170 as the Fed's rate path outweighs inflation relief",
+    "sum": "Bitcoin jumped to $48,823 within five minutes of the November inflation report on December 10, then surrendered the entire move before the hour was out and slid to $47,170, down 6.5% on the day. US consumer prices fell 0.1% in November and core inflation cooled to 2.9% over the year, yet traders sold the relief rally anyway. The market's verdict was that one soft inflation print could not undo the Federal Reserve's message from the day before: rates are still heading up.",
+    "lede": "Bitcoin jumped to $48,823 within five minutes of the November inflation report on December 10, then surrendered the entire move before the hour was out and slid to $47,170, down 6.5% on the day. US consumer prices fell 0.1% in November and core inflation cooled to 2.9% over the year, yet traders sold the relief rally anyway. The market's verdict was that one soft inflation print could not undo the Federal Reserve's message from the day before: rates are still heading up.",
+    "body": [
+      "## Gasoline's 8.6% drop drove the first monthly price fall since June",
+      "The Bureau of Labor Statistics reported that consumer prices fell 0.1% in November on a seasonally adjusted basis, after rising 0.4% in October, with the annual rate at 3.7%, in line with economists' forecasts. Core prices, which strip out food and energy, rose 0.2% on the month after three straight readings of 0.3%, and stood 2.9% higher than a year earlier. The energy index fell 4.6%, and gasoline dropped 8.6%, the largest single contribution to the monthly decline, the Bureau said — more than offsetting rises elsewhere, including food, up 0.5%, and shelter, up 0.4%. The 3.7% annual figure was also the first year-over-year reading in two months, CryptoDisrupt noted, since October's was never published after the government shutdown halted price collection.",
+      "## The rally lasted about five minutes",
+      "Bitcoin spiked to $48,823 within five minutes of the 8:30 a.m. ET release, then handed the whole move back before most traders had finished reading the report, settling near $48,100. Tick-level data from KuCoin showed the coin jumping 0.69% in six seconds, then falling through its pre-release price inside the same minute to a low of $47,940.6, with trading volume running about ten times normal in the five minutes after the release. Gold traced the same arc, CryptoDisrupt reported, climbing to $3,831.87 an ounce on the release and sliding to $3,780.41 within minutes, below where it had traded before the data.",
+      "## Wednesday's Fed decision set the ceiling",
+      "Most of the week's damage came a day earlier. Bitcoin traded as high as $51,082 on Wednesday, according to CryptoQuant, before sliding once the Federal Reserve's decision landed: a unanimous 12–0 vote to raise the benchmark rate by a quarter point to 4.00%–4.25%, with the median projection now calling for two more quarter-point hikes in 2027. \"Today's US CPI report could do more to move prices in the near term by shaping expectations for how soon the Fed needs to hike again,\" Joel Kruger, market strategist at LMAX Group, told CoinDesk. By the time Asian trading opened on Thursday, bitcoin had dipped to just above $47,700, and US stocks opened lower too, with the S&P 500 falling as much as 1.8% and the Nasdaq down around 1%, Cointelegraph reported.",
+      "## ETF buyers kept adding while the price fell",
+      "Spot bitcoin ETFs took in a net $177.1 million on Wednesday, according to Farside Investors, a third straight day of inflows that brought the three-day total to $809 million, SoSoValue data showed. The inflows say some institutional buyers kept adding exposure through the downturn, even as derivatives traders felt the whipsaw on both sides: roughly $318 million in short positions were liquidated over 24 hours, CryptoDisrupt reported. Bitfinex Alpha, the research arm of crypto exchange Bitfinex, expects bitcoin to trade between about $44,400 and $50,500 into the December 11 options expiry, the range now implied by options, and said a retest of its recent low of $41,310 in the coming weeks would not in itself change its market outlook — though a fall below $44,400 alongside rising open interest could open the way to new lows.",
+      "## November's 23% drop frames the sell-off",
+      "The month before was brutal enough to frame everything that follows: bitcoin lost about 23% in November, CryptoDisrupt noted, its worst month since June 2022, and now trades about 60% below its October 2025 record near $126,000. Ether held near $1,500 on Thursday, and the wider market followed bitcoin's lead rather than setting its own direction. The December 11 options expiry arrives today, and the next inflation report lands on January 13, two weeks before the Fed's January meeting.",
+      "| Date | Event |",
+      "| Dec 9, 2026 | Fed raises rates 25bp to 4.00%–4.25% (12–0 vote); bitcoin hits $51,082, then falls |",
+      "| Dec 10, 8:30 a.m. ET | November CPI released: −0.1% MoM, 3.7% YoY; core +0.2% MoM, 2.9% YoY |",
+      "| Dec 10, 8:35 a.m. ET | Bitcoin spikes to $48,823, then gives the move back within minutes |",
+      "| Dec 10, 4:00 p.m. UTC | Bitcoin at $47,170 on Bitstamp, down 6.5% on the day |",
+      "| Dec 11, 2026 | Options expiry; Bitfinex's implied range $44,400–$50,500 |"
+    ],
+    "tags": [
+      "Bitcoin",
+      "CPI",
+      "Federal Reserve"
+    ],
+    "sources": [
+      [
+        "Cointelegraph — Bitcoin Cancels FOMC Gains as BTC Price Returns to $47,000",
+        "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets"
+      ],
+      [
+        "CryptoDisrupt — Bitcoin Spikes to $48,823 on Cool Core CPI, Then Gives It All Back",
+        "https://cryptodisrupt.com/bitcoin-spikes-on-cool-core-cpi-then-gives-it-back/"
+      ],
+      [
+        "crypto.news — Bitcoin price slips below $49,000 ahead of US CPI as ETF inflows top $809 million",
+        "https://crypto.news/bitcoin-price-us-cpi-etf-inflows-price-prediction/"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣受核心 CPI 降溫刺激衝上 48,823 美元，隨後跌至 47,170 美元，聯準會升息路徑蓋過通膨利多",
+      "sum": "比特幣在 12 月 10 日 11 月通膨報告公布後五分鐘內衝上 48,823 美元，隨後不到一小時就全數回吐，跌至 47,170 美元，單日下跌 6.5%。美國 11 月消費者物價月減 0.1%，核心通膨年增率降溫至 2.9%，交易員卻照樣拋售這波反彈。市場的判斷是：一次溫和的通膨數據，無法抵銷聯準會前一天傳達的訊息——利率仍將繼續上升。",
+      "lede": "比特幣在 12 月 10 日 11 月通膨報告公布後五分鐘內衝上 48,823 美元，隨後不到一小時就全數回吐，跌至 47,170 美元，單日下跌 6.5%。美國 11 月消費者物價月減 0.1%，核心通膨年增率降溫至 2.9%，交易員卻照樣拋售這波反彈。市場的判斷是：一次溫和的通膨數據，無法抵銷聯準會前一天傳達的訊息——利率仍將繼續上升。",
+      "body": [
+        "## 汽油大跌 8.6%，帶動物價出現 6 月以來首次月減",
+        "美國勞工統計局公布，11 月消費者物價經季節調整後月減 0.1%，扭轉 10 月上升 0.4% 的走勢，年增率為 3.7%，符合經濟學家預期。扣除食品與能源的核心物價月增 0.2%，結束連續三個月 0.3% 的漲幅，年增率為 2.9%。能源指數下跌 4.6%，汽油大跌 8.6%，是月減的最大推手，該局表示，其跌幅超過其他主要項目的漲幅，包括食品上漲 0.5%、居住成本上漲 0.4%。CryptoDisrupt 指出，3.7% 的年增率也是兩個月來第一個年增數據，因為政府停擺導致物價蒐集中斷，10 月的數據從未公布。",
+        "## 這波反彈只維持了約五分鐘",
+        "比特幣在美東時間上午 8 點半報告公布後五分鐘內衝上 48,823 美元，隨後在多數交易員還沒讀完報告之前就全數回吐，回落至 48,100 美元附近。KuCoin 的逐筆數據顯示，比特幣在公布後六秒內上漲 0.69%，接著在同一分鐘內跌破公布前價位，低點為 47,940.6 美元，公布後五分鐘的交易量約為平常的十倍。CryptoDisrupt 報導，黃金走出相同的弧線，公布後攀升至每盎司 3,831.87 美元，幾分鐘內又跌至 3,780.41 美元，低於數據公布前的價位。",
+        "## 週三的聯準會決議設下了天花板",
+        "本週大部分的跌幅發生在前一天。據 CryptoQuant 數據，比特幣週三一度漲至 51,082 美元，隨後在聯準會決議出爐後下滑：聯準會以 12 比 0 全票通過升息一碼，基準利率升至 4.00% 至 4.25%，決策官員預測中值顯示 2027 年還將再升息兩次，每次一碼。LMAX Group 市場策略師 Joel Kruger 向 CoinDesk 表示：「今天的美國 CPI 報告，可能透過形塑聯準會多快需要再次升息的預期，在短期內對價格產生更大的影響。」到了週四亞洲交易時段開盤，比特幣已跌至 47,700 美元略上方；美股開盤也走低，據 Cointelegraph 報導，標普 500 指數最多下跌 1.8%，那斯達克下跌約 1%。",
+        "## 價格下跌之際，ETF 買家持續加碼",
+        "據 Farside Investors 數據，美國現貨比特幣 ETF 週三淨流入 1.771 億美元，連續第三天流入；SoSoValue 數據顯示，三天合計流入 8.09 億美元。這些流入顯示，部分機構買家在下跌過程中持續加碼，即使衍生品交易員兩邊都感受到劇烈波動：CryptoDisrupt 報導，過去 24 小時內約有 3.18 億美元空頭部位遭到清算。加密貨幣交易所 Bitfinex 的研究部門 Bitfinex Alpha 預期，比特幣在 12 月 11 日期權到期前，將在選擇權定價隱含的約 44,400 至 50,500 美元區間內波動，並表示未來幾週若回測近期低點 41,310 美元，本身不會改變其市場展望——但若跌破 44,400 美元且未平倉量同步上升，則可能開啟通往新低的道路。",
+        "## 11 月下跌 23%，為這波拋售定調",
+        "前一個月的跌幅慘烈到足以為之後的一切定調：CryptoDisrupt 指出，比特幣 11 月下跌約 23%，為 2022 年 6 月以來最差單月表現，如今較 2025 年 10 月接近 126,000 美元的歷史高點低約 60%。以太幣週四維持在 1,500 美元附近，整體市場跟隨比特幣走勢，而非走出自己的方向。12 月 11 日期權今日到期，下一份通膨報告將於 1 月 13 日公布，時間在聯準會 1 月會議的兩週前。"
+      ]
+    }
+  },
+  {
+    "id": "oracle-earnings-ai-spending-test",
+    "cat": "US Stocks",
+    "date": "Dec 14, 2026",
+    "time": "16:05",
+    "author": "Maya Bennett",
+    "read": "2 min read",
+    "img": "assets/oracle-earnings-ai-spending-test.svg",
+    "alt": "Oracle's glass office towers across a lake",
+    "cover": "Oracle faces its AI cash test",
+    "sub": "$664 billion backlog on the line",
+    "title": "Oracle reports after the close with its $664 billion backlog on the line",
+    "sum": "Oracle reports fiscal second-quarter results after Monday's close, the first big test of whether the AI data-centre buildout can pay for itself. Analysts expect about $21.3 billion in revenue, up about 33%, but the focus is cash after last quarter's free cash flow came in about $5.4 billion negative.",
+    "lede": "Oracle reports fiscal second-quarter results after Monday's close, the first big test of whether the AI data-centre buildout can pay for itself after last week's selloff. Analysts expect about $21.3 billion in revenue, up about 33% from a year earlier, but the market's focus is cash: last quarter Oracle spent $28.5 billion on capital projects against $23.1 billion of operating cash flow, leaving free cash flow about $5.4 billion negative, while its contracted backlog stands at $664 billion.",
+    "body": [
+      "## A week that punished AI spending",
+      "The S&P 500 fell 2.9% on December 10 after Nscale, a Nvidia-backed AI-computing company, began winding down construction of a roughly $69 billion data-centre campus in West Virginia while seeking financing; the project is central to a $45 billion computing deal with Anthropic. The Federal Reserve had raised rates the day before. For the week, the Dow fell 3.5% to 48,993.88, the S&P 500 fell 3.2% to 7,066.17, its second straight weekly loss, and the Nasdaq fell 2.5% to 23,587.96, according to Dow Jones Market Data cited by Barron's. The SPDR S&P 500 ETF ended the week 9.5% below its October 6 record close.",
+      "## What the print has to show",
+      "The consensus is revenue of about $21.31 billion and adjusted earnings of about $1.89 a share, both inside Oracle's September guidance of revenue growth of 30–34%, cloud revenue growth of 65–71% and non-GAAP earnings of $1.85–$1.93 a share. Oracle Cloud Infrastructure revenue is projected to rise more than 122% to about $9.08 billion. Oracle's debt stands at about $135 billion after a $10 billion note sale in November, and S&P cut the company's credit rating in July. Shares closed Friday at about $97–$98, roughly 60% below the 52-week high of $248.15. Oppenheimer analyst Brian Schwartz, who rates the stock outperform, called Oracle “a show-me stock with credit risk” that still offers “a compelling risk/reward opportunity” so long as revenue keeps growing and the balance sheet stays stable.",
+      "## Futures point higher into the test",
+      "US stock futures opened higher on Sunday evening: S&P 500 futures rose about 0.4%, Nasdaq 100 futures about 0.3% and Dow futures about 0.3%, just after 6 p.m. ET, Barron's reported. Minneapolis Fed President Neel Kashkari told CBS's Face the Nation on Sunday that inflation is “still way too high.” Oracle's contracted future revenue stood at $664 billion at the end of August, and the company expected to recognise about 13% of it within a year — whether that backlog grew or shrank in the quarter is unknown until the print.",
+      "Eleven companies report this week, including Micron and Nike on Thursday, and November retail sales are due on Wednesday."
+    ],
+    "tags": [
+      "Oracle",
+      "Earnings",
+      "AI"
+    ],
+    "sources": [
+      [
+        "Barron's",
+        "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214"
+      ],
+      [
+        "ETF.net",
+        "https://etf.net/news/oracle-micron-earnings-test-ai-spending-2026-12-13"
+      ],
+      [
+        "Zacks",
+        "https://www.zacks.com/stock/news/3044052/oracle-before-q2-earnings-should-you-buy-sell-or-hold-the-stock"
+      ]
+    ],
+    "zh": {
+      "title": "甲骨文盤後公布財報，6,640 億美元訂單積壓成焦點",
+      "sum": "甲骨文將於週一盤後公布第二季財報，是 AI 資料中心建設能否自付成本的首場大考。分析師預期營收約 213 億美元、年增約 33%，但焦點在現金流：上季自由現金流約為負 54 億美元。",
+      "lede": "甲骨文將於週一盤後公布第二季財報，是 AI 資料中心建設能否自付成本的首場大考，此前上週股市才因相關疑慮而下跌。分析師預期營收約 213 億美元、年增約 33%，但市場焦點在現金流：上季甲骨文資本支出 285 億美元，營運現金流僅 231 億美元，自由現金流約為負 54 億美元，而已簽約訂單積壓高達 6,640 億美元。",
+      "body": [
+        "## 懲罰 AI 支出的那一週",
+        "12 月 10 日，輝達支持的 AI 算力公司 Nscale 開始縮減西維吉尼亞州一座約 690 億美元資料中心園區的建設，同時尋求融資，該項目是與 Anthropic 一項 450 億美元算力協議的核心；標普 500 指數當天跌 2.9%，而聯準會前一天才剛升息。據《巴倫週刊》引述道瓊市場數據，全週道瓊跌 3.5% 至 48,993.88 點，標普 500 跌 3.2% 至 7,066.17 點，為連續第二週下跌，那斯達克跌 2.5% 至 23,587.96 點。標普 500 ETF 收週較 10 月 6 日歷史收盤高點低 9.5%。",
+        "## 財報必須交出的成績",
+        "市場共識為營收約 213.1 億美元、調整後每股盈餘約 1.89 美元，均落在甲骨文 9 月財測區間內：營收成長 30–34%、雲端營收成長 65–71%、非 GAAP 每股盈餘 1.85–1.93 美元。甲骨文雲端基礎設施營收預估成長逾 122% 至約 90.8 億美元。甲骨文 11 月發行 100 億美元債券後，債務約達 1,350 億美元；標普 7 月已下調其信用評級。股價週五收在約 97–98 美元，較 52 週高點 248.15 美元低約 60%。給予「優於大盤」評級的 Oppenheimer 分析師 Brian Schwartz 稱甲骨文是「一家有信用風險、得拿出成績的股票」，但只要營收持續成長、資產負債表保持穩定，仍是「具吸引力的風險報酬機會」。",
+        "## 期貨在大考前走高",
+        "美股期貨週日晚間開高：《巴倫週刊》報導，美東時間傍晚 6 點過後，標普 500 期貨漲約 0.4%，那斯達克 100 期貨漲約 0.3%，道瓊期貨漲約 0.3%。明尼亞波利斯聯準銀行總裁卡斯哈里週日在 CBS《面對全國》表示，通膨「仍然太高了」。甲骨文 8 月底的已簽約未來營收為 6,640 億美元，公司預期其中約 13% 將在一年內認列；本季訂單積壓是增是減，要等財報公布才知道。",
+        "本週共有 11 家公司公布財報，包括週四的美光與耐吉，11 月零售銷售數據將於週三公布。"
+      ]
+    }
+  },
+  {
+    "id": "morgan-stanley-three-fed-hikes-2027",
+    "cat": "Forecasts",
+    "date": "Dec 14, 2026",
+    "time": "17:27",
+    "author": "Jordan Hayes",
+    "read": "2 min read",
+    "img": "assets/morgan-stanley-three-fed-hikes-2027.svg",
+    "alt": "The Federal Reserve's Eccles Building in Washington",
+    "cover": "Morgan Stanley sees three hikes",
+    "sub": "Most hawkish call on Wall Street",
+    "title": "Morgan Stanley sees three Fed hikes in 2027 to 4.75%–5.00%",
+    "sum": "Morgan Stanley tripled its 2027 rate forecast after the Fed's December 9 hike, now expecting three quarter-point hikes in January, March and late April that would lift the federal funds range to 4.75%–5.00%. It is the most hawkish major-bank call, one hike above the Fed's own median projection.",
+    "lede": "Morgan Stanley tripled its 2027 rate forecast after the Federal Reserve raised rates on December 9, now expecting three quarter-point hikes in a row — in January, March and late April — that would lift the federal funds range to 4.75%–5.00% by spring. The call, published on December 10, makes Morgan Stanley the most hawkish major bank on Wall Street, one hike above the Fed's own median projection of two more increases in 2027.",
+    "body": [
+      "## From one hike to three",
+      "Before the meeting, Morgan Stanley expected a single hike in March. The bank now expects 25-basis-point increases in January, March and late April, according to Reuters, via InvestingLive. Bank of America, Barclays, Deutsche Bank and Nomura each expect two more hikes, Goldman Sachs expects one, and HSBC expects one, in March, according to a MarketWatch table. Bank of America also calls for three hikes in a row, but its sequence started with the December move, leaving a peak of 4.50%–4.75% — Morgan Stanley's three are all still to come. Eight members of the Federal Open Market Committee pencilled in three hikes for 2027, so Morgan Stanley's call lines up with the hawkish tail of the Fed's own dot plot.",
+      "## Strong growth, and the risk of falling behind",
+      "The Morgan Stanley team, led by Michael Gapen, wrote that sequential increases “help prevent policymakers from falling behind the curve as economic growth remains strong.” Gapen's team said: “Slow rolling rate hikes in an environment of strong growth leads to greater risk the Fed ultimately falls behind the curve should demand-side pressures build.” The bank said it has reasonably high confidence that two more hikes will be delivered, with lower confidence on the third, which will depend on when and how quickly supply-side shocks on inflation fade. Its forecast for year-on-year core PCE inflation — the Fed's preferred measure — does not fall below 3% until April, with that report released at the end of May.",
+      "## The market's own odds",
+      "Futures markets put roughly a 75% chance on a January hike, according to LSEG data cited by MarketWatch, and the two-year Treasury yield was little changed at 4.80% early on Thursday, December 10. The November consumer price data, released on December 11, came after Morgan Stanley's note: prices fell 0.1% on the month, the annual rate was 3.7%, and core rose 0.2% on the month to 2.9% a year — all in line with forecasts. Whether the softer inflation reading changes the bank's view is unanswered.",
+      "The December 9 hike, to a range of 4.00%–4.25%, was the Fed's second increase of 2026, after September."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Morgan Stanley",
+      "Interest Rates"
+    ],
+    "sources": [
+      [
+        "MarketWatch via Morningstar",
+        "https://www.morningstar.com/news/marketwatch/20261210136/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference"
+      ],
+      [
+        "InvestingLive",
+        "https://investinglive.com/central-banks/morgan-stanley-now-sees-3-back-to-back-fed-hikes-outpacing-bofa-and-barclays/"
+      ],
+      [
+        "Invezz via TradingView",
+        "https://www.tradingview.com/news/invezz:5dece5ed4094b:0-wall-street-banks-turn-hawkish-after-latest-fed-rate-hike-how-many-more-are-coming/"
+      ]
+    ],
+    "zh": {
+      "title": "摩根士丹利預期聯準會 2027 年再升息三次，利率升至 4.75%–5.00%",
+      "sum": "摩根士丹利在聯準會 12 月 9 日升息後將 2027 年升息預測由一次上調至三次，預期 1 月、3 月及 4 月底各升息一碼，聯邦基金利率升至 4.75%–5.00%。這是華爾街大型銀行中最鷹派的預測，比聯準會自身中位數多一次。",
+      "lede": "摩根士丹利在聯準會 12 月 9 日升息後，將 2027 年升息預測由一次上調至三次，預期 1 月、3 月及 4 月底連續升息一碼，聯邦基金利率區間將於春季升至 4.75%–5.00%。這份 12 月 10 日發布的預測，使摩根士丹利成為華爾街大型銀行中最鷹派的一家，比聯準會自身中位數預期的兩次升息多一次。",
+      "body": [
+        "## 由一次變三次",
+        "會議之前，摩根士丹利只預期 3 月升息一次。據路透（經 InvestingLive）報導，該行如今預期 1 月、3 月及 4 月底各升息 25 個基點。據《市場觀察》整理的表格，美國銀行、巴克萊、德意志銀行與野村各預期再升息兩次，高盛預期一次，匯豐預期 3 月升息一次。美國銀行同樣預期連續升息三次，但其序列自 12 月那次開始，因此峰值為 4.50%–4.75%；摩根士丹利的三次則全數尚未發生。聯邦公開市場委員會 18 名成員中有 8 人預期 2027 年升息三次，因此摩根士丹利的預測與聯準會點陣圖的鷹派一端一致。",
+        "## 強勁成長，以及落後的風險",
+        "由 Michael Gapen 領導的摩根士丹利團隊寫道，在經濟成長保持強勁的情況下，連續升息「有助於防止決策者落後於形勢」。Gapen 的團隊表示：「在強勁成長的環境中緩慢升息，若需求端壓力升高，聯準會最終落後於形勢的風險會更大。」該行表示，對前兩次升息有相當高的信心，對第三次信心較低，取決於供給端通膨衝擊消退的速度。其對核心 PCE 通膨年增率——聯準會偏好的指標——的預測，要到 4 月才會降至 3% 以下，該報告將於 5 月底發布。",
+        "## 市場自己的機率",
+        "據《市場觀察》引述倫敦證交所集團數據，期貨市場認為 1 月升息的機率約為 75%；12 月 10 日週四早盤，兩年期美債殖利率幾乎持平於 4.80%。11 月消費者物價數據於 12 月 11 日發布，在摩根士丹利報告之後：物價月減 0.1%，年增率 3.7%，核心物價月增 0.2%、年增 2.9%，均符合預期。較溫和的通膨數據是否會改變該行的看法，目前沒有答案。",
+        "12 月 9 日的升息將利率區間推升至 4.00%–4.25%，是聯準會 2026 年繼 9 月之後的第二次升息。"
+      ]
+    }
+  },
+  {
+    "id": "meta-whatsapp-rival-ai-agents-ban",
+    "cat": "AI Tech",
+    "date": "Dec 14, 2026",
+    "time": "19:40",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/meta-whatsapp-rival-ai-agents-ban.svg",
+    "alt": "A hand holding a smartphone showing WhatsApp on screen",
+    "cover": "WhatsApp cuts off rival AI agents",
+    "sub": "Europe, Brazil and Turkey exempt",
+    "title": "WhatsApp cuts off rival AI agents in most countries from December 14",
+    "sum": "Meta is removing rival general-purpose AI agents from WhatsApp from today, December 14, in the US, India and most other countries, keeping them only in Europe, Brazil and Turkey, where regulators forced access to stay open. The cutoff comes five days after the UK competition authority opened an investigation into the block.",
+    "lede": "Meta is removing rival general-purpose AI agents from WhatsApp from today, Monday December 14, in the United States, India and most other countries, while keeping them only in Europe, Brazil and Turkey, where regulators have forced Meta to leave the door open. The cutoff lands as Meta expands its own agent, Muse, inside WhatsApp, and five days after the UK's Competition and Markets Authority opened an investigation into whether blocking rivals while promoting Muse abuses a dominant position.",
+    "body": [
+      "## Instinct goes first",
+      "Instinct, a personal AI agent, will stop working on WhatsApp in most countries from today, its chief executive Noah Shinn announced on December 10. Shinn said on X: “On December 14, Meta is restricting how personal assistants can use WhatsApp. Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.” Twin, another AI agent company, said Meta gave it 30 days on December 5 to leave WhatsApp in most of the world. Meta told Engadget: “General purpose AI assistants are not permitted to use the WhatsApp Business API.” The December 14 date comes from Instinct's announcement; Meta has not itself confirmed the timing.",
+      "## A policy from October 2025, enforced now",
+      "Meta announced the policy banning third-party AI chatbots in October 2025, and it took effect on January 15, 2026, when ChatGPT, Copilot and Perplexity disappeared from WhatsApp. Regulators in Italy, Brazil, the European Union and Turkey have since forced Meta to allow rival assistants there. In June 2026 the European Commission ordered Meta to restore free access for rival assistants until its antitrust investigation finishes; OpenAI brought ChatGPT back to WhatsApp in the European Economic Area on July 13, and Meta challenged the order at the EU General Court on August 7.",
+      "## The UK investigation",
+      "The Competition and Markets Authority opened its investigation on December 9, saying Meta gave its own agent Muse prominent WhatsApp access in the UK since November 23 while withdrawing access some rivals previously had. The authority is minded to impose interim measures forcing Meta to let rival agents run on the app at least until the investigation wraps up, and no infringement finding has been made. Its chief executive, Sarah Cardell, said: “We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp, reducing consumer choice and weakening competition at the critical moment these services first come to market.”",
+      "Instinct has moved on: it launched on RCS in the United States this week, released an Android app, opened early access to a test iPhone app, and is also available on Telegram and Signal. Sensor Tower data cited by TechCrunch puts Meta's Muse at more than 35 million downloads and 6.9 million daily active users."
+    ],
+    "tags": [
+      "Meta",
+      "WhatsApp",
+      "AI Agents"
+    ],
+    "sources": [
+      [
+        "TechCrunch",
+        "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      ],
+      [
+        "Notebookcheck",
+        "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html"
+      ],
+      [
+        "Engadget",
+        "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+      ]
+    ],
+    "zh": {
+      "title": "WhatsApp 自 12 月 14 日起在多數國家封殺對手 AI 助理",
+      "sum": "Meta 自今日 12 月 14 日起，將對手通用 AI 助理從美國、印度及多數國家的 WhatsApp 移除，僅在歐洲、巴西與土耳其保留——這些地區的監管機構迫使 Meta 保持開放。此舉距英國競爭監管機構就此展開調查僅五天。",
+      "lede": "Meta 自今日、12 月 14 日星期一起，將對手通用 AI 助理從美國、印度及多數國家的 WhatsApp 移除，僅在歐洲、巴西與土耳其保留——這些地區的監管機構迫使 Meta 保持開放。此舉正值 Meta 在 WhatsApp 內擴大自家助理 Muse 之際，也距英國競爭及市場管理局就封殺對手、同時推廣 Muse 是否濫用主導地位展開調查僅五天。",
+      "body": [
+        "## Instinct 率先出局",
+        "個人 AI 助理 Instinct 將自今日起在多數國家停止於 WhatsApp 運作，其執行長 Noah Shinn 於 12 月 10 日宣布。Shinn 在 X 上表示：「12 月 14 日，Meta 將限制個人助理使用 WhatsApp 的方式。Instinct 將繼續在歐洲、巴西與土耳其的 WhatsApp 上提供服務。」另一家 AI 助理公司 Twin 表示，Meta 於 12 月 5 日給了它 30 天期限，要求在多數國家撤出 WhatsApp。Meta 向 Engadget 表示：「通用 AI 助理不得使用 WhatsApp Business API。」12 月 14 日這個日期來自 Instinct 的公告；Meta 本身並未證實時間點。",
+        "## 2025 年 10 月的政策，如今執行",
+        "Meta 於 2025 年 10 月宣布禁止第三方 AI 聊天機器人的政策，並於 2026 年 1 月 15 日生效，當時 ChatGPT、Copilot 與 Perplexity 從 WhatsApp 消失。此後，義大利、巴西、歐盟與土耳其的監管機構迫使 Meta 允許對手助理留在當地。2026 年 6 月，歐盟執委會命令 Meta 恢復對手助理的免費存取權，直到反壟斷調查結束；OpenAI 於 7 月 13 日將 ChatGPT 帶回歐洲經濟區的 WhatsApp，Meta 則於 8 月 7 日向歐盟普通法院提出挑戰。",
+        "## 英國的調查",
+        "英國競爭及市場管理局於 12 月 9 日展開調查，指出 Meta 自 11 月 23 日起在英國給予自家助理 Muse 顯著的 WhatsApp 存取權，同時撤回部分對手先前擁有的存取權。該局傾向採取臨時措施，強制 Meta 在調查結束前允許對手助理在該應用程式上運行，目前尚未認定侵權。執行長 Sarah Cardell 表示：「我們擔心 Meta 可能阻止消費者透過 WhatsApp 接觸競爭 AI 助理，在這些服務首次進入市場的關鍵時刻減少消費者選擇、削弱競爭。」",
+        "Instinct 已另尋出路：本週在美國推出 RCS 版本、發布 Android 應用程式、開放 iPhone 測試版搶先體驗，並已上線 Telegram 與 Signal。據 TechCrunch 引述 Sensor Tower 數據，Meta 的 Muse 下載量逾 3,500 萬次，每日活躍用戶 690 萬。"
+      ]
+    }
+  },
+  {
+    "id": "bitcoin-rebounds-48000-weekly-close",
+    "cat": "Crypto",
+    "date": "Dec 13, 2026",
+    "time": "09:00",
+    "author": "Noah Patterson",
+    "read": "2 min read",
+    "img": "assets/bitcoin-rebounds-48000-weekly-close.svg",
+    "alt": "Gold physical bitcoin coins on a dark surface",
+    "cover": "Bitcoin back near $48,000",
+    "sub": "Sunday close decides the streak",
+    "title": "Bitcoin rebounds to $48,000 as Sunday close above $46,492 would end nine-week losing streak",
+    "sum": "Bitcoin climbed back toward $48,000 on Saturday, recovering more than $2,000 from Friday's low, and a weekly close above $46,492 on Sunday would end nine straight weeks of losses. The rebound was driven by derivatives traders, while spot bitcoin ETFs still saw a second straight day of outflows.",
+    "lede": "Bitcoin climbed back toward $48,000 on Saturday, recovering more than $2,000 from Friday's low near $45,600, and a weekly close above $46,492 on Sunday would end nine straight weeks of losses — the first green week since early October. The rebound was driven by derivatives traders rather than spot buyers, and US spot bitcoin ETFs still recorded a second straight day of outflows on Friday.",
+    "body": [
+      "## A weekly close above $46,492 ends the nine-week slide",
+      "Bitcoin traded near $47,800 on Saturday, up 2.55% in 24 hours, Crypto Bulletin reported, with an intraday high of $48,287.99 — the first time back above $48,000 since the drop on December 10. A close above $46,492 on Sunday ends nine straight weekly losses and ties the record set in May 2022, according to CoinGlass data cited by CoinDesk; a close below it makes a 10th straight weekly decline, the longest on record in data back to 2010. Bitcoin has lost about 46% over the nine weeks, with last week's 22% drop the biggest single weekly decline.",
+      "## Derivatives led the rebound while spot sellers kept selling",
+      "Between 3 p.m. ET Friday and early Saturday, buyer-initiated trades on Binance's bitcoin perpetual futures — contracts with no expiry that track the spot price — exceeded seller-initiated ones by $176.5 million, CoinGlass data via CoinDesk showed, while spot selling exceeded buying by $40 million. Nearly all of the gains came after US equities closed on Friday, when bitcoin was near $46,730.",
+      "## ETF outflows continued even as the price rose",
+      "US spot bitcoin ETFs saw $197.2 million in net outflows on Friday, the second straight day of outflows after $40.8 million on Thursday, led by Fidelity's FBTC at minus $121.4 million and BlackRock's IBIT at minus $75.8 million. The week as a whole is still roughly $571 million positive, and December outflows now stand at $800 million after a record $6.2 billion outflow in November.",
+      "## QCP says the rebound buys time without resolving the pressure",
+      "“Crypto is absorbing two pressures: a Fed still tightening into 2027, and a security debate that has raised the hurdle for fresh institutional allocations,” Singapore-based trading firm QCP Capital wrote, adding that “the first rebound has bought time without resolving either source of uncertainty.” QCP flagged $45,000 and $50,000 as the key levels, with demand for put options — contracts that pay off if the price falls — at $45,000 ahead of the December 25 options expiry. Ether traded near $1,464, up about 1.6% to 1.9%, and the Crypto Fear and Greed Index sat at 7, in Extreme Fear. Long liquidations in the fourth quarter have reached $9.97 billion, the second-highest quarter on record."
+    ],
+    "tags": [
+      "Bitcoin",
+      "ETF",
+      "Binance"
+    ],
+    "sources": [
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      ],
+      [
+        "Crypto Bulletin",
+        "https://cryptobulletin.info/bitcoin-price-today-dec-13/"
+      ],
+      [
+        "TradingView (Bloomberg)",
+        "https://www.tradingview.com/news/bloomingbit:eff615acf094b:0-bitcoin-nears-48-000-as-derivatives-market-drives-rebound/"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣反彈逼近 48,000 美元，週日收盤高於 46,492 美元將終結九週連跌",
+      "sum": "比特幣週六反彈逼近 48,000 美元，較週五低點收復逾 2,000 美元；週日收盤高於 46,492 美元將終結九週連跌。反彈由衍生品交易推動，現貨比特幣 ETF 週五仍連續第二天淨流出。",
+      "lede": "比特幣週六反彈逼近 48,000 美元，較週五約 45,600 美元的低點收復逾 2,000 美元；週日收盤高於 46,492 美元，將終結九週連跌，為 10 月初以來首個上漲週。反彈由衍生品交易推動，而非現貨買盤；美國現貨比特幣 ETF 週五仍連續第二天淨流出。",
+      "body": [
+        "## 週日收盤高於 46,492 美元，九週連跌告終",
+        "比特幣週六報約 47,800 美元，24 小時上漲 2.55%，據 Crypto Bulletin 報導；盤中高點 48,287.99 美元，為 12 月 10 日下跌以來首次重回 48,000 美元上方。CoinDesk 引述 CoinGlass 數據指出，週日收盤高於 46,492 美元將終結九週連跌，追平 2022 年 5 月的紀錄；若低於該水準，將是連續第十週下跌，創下自 2010 年有紀錄以來最長連跌。九週以來比特幣已下跌約 46%，上週 22% 的跌幅為單週最大。",
+        "## 衍生品帶動反彈，現貨賣盤仍在賣出",
+        "CoinDesk 引述 CoinGlass 數據顯示，週五美東時間下午 3 點至週六清晨，幣安比特幣永續合約——無到期日、追蹤現貨價格的合約——買方主動成交較賣方多出 1.765 億美元，而現貨賣出較買入多 4,000 萬美元。幾乎所有漲幅都出現在週五美股收盤之後，當時比特幣約為 46,730 美元。",
+        "## 價格上漲，ETF 資金仍在流出",
+        "美國現貨比特幣 ETF 週五淨流出 1.972 億美元，為連續第二天流出，此前週四流出 4,080 萬美元；富達 FBTC 流出 1.214 億美元、貝萊德 IBIT 流出 7,580 萬美元居前。本週整體仍約淨流入 5.71 億美元；12 月累計流出 8 億美元，11 月則創下 62 億美元的單月流出紀錄。",
+        "## QCP：反彈爭取了時間，但壓力未解",
+        "新加坡交易公司 QCP Capital 寫道：「加密貨幣正承受兩重壓力：聯準會持續緊縮至 2027 年，以及安全爭議提高了機構新資金進場的門檻。」QCP 補充，「第一波反彈爭取了時間，但兩項不確定性都未解決。」QCP 點出 45,000 與 50,000 美元為關鍵價位，12 月 25 日選擇權到期前，45,000 美元的賣權——價格下跌時獲利的合約——需求上升。以太幣約 1,464 美元，上漲約 1.6% 至 1.9%；加密貨幣恐懼貪婪指數為 7，處於極度恐懼。第四季多單清算金額已達 99.7 億美元，為歷來第二高季度。"
+      ]
+    }
+  },
+  {
+    "id": "fed-cook-two-or-three-more-hikes",
+    "cat": "Macro",
+    "date": "Dec 13, 2026",
+    "time": "11:48",
+    "author": "Grace Whitfield",
+    "read": "2 min read",
+    "img": "assets/fed-cook-two-or-three-more-hikes.svg",
+    "alt": "The Federal Reserve's Eccles Building in Washington",
+    "cover": "Cook: two or three more hikes",
+    "sub": "No Fed official signalled a pause",
+    "title": "Fed Governor Cook says two or three more rate hikes are in order as January odds hit 80%",
+    "sum": "Federal Reserve Governor Lisa Cook said on Friday that two or three more quarter-point rate hikes are in order, in the first remarks by Fed officials since the central bank raised rates on Wednesday. Markets repriced immediately, putting the odds of another hike at the January meeting at 80.4%.",
+    "lede": "Federal Reserve Governor Lisa Cook said on Friday that two or three more quarter-point rate hikes are in order, in the first remarks by Fed officials since the central bank raised rates on Wednesday. Markets repriced immediately — CME FedWatch put the odds of another hike at the January meeting at 80.4%, up from 75.8% the day before — and no official who spoke on Friday signalled a pause.",
+    "body": [
+      "## Cook calls inflation “very elevated” after five years above target",
+      "Cook told the New York Association for Business Economics that inflation is “very elevated” and has run above the Fed's 2% target for more than five years, National Mortgage News reported, and that her biggest concern is inflation expectations becoming unanchored — people no longer believing prices will stay stable. “Two or three more hikes are in order,” Cook said. She voted for the December 9 hike and dissented in favour of a hike in October.",
+      "## The dot plot splits nine to eight on two or three more hikes",
+      "The Fed's dot plot — each official's projection for the policy rate — puts the median federal funds rate at 4.6% at the end of 2027, with nine of 18 officials projecting two more hikes and eight projecting three. Governor Christopher Waller, speaking at an Atlantic Council forum in Miami the same day, called the projection of two or three more hikes in 2027 “a very hawkish signal” and what he “needed to see”; a quarter-point move in December plus one in January equals a half-point move, he said.",
+      "## Goolsbee and Barkin add their own warnings",
+      "Chicago Fed President Austan Goolsbee warned that services inflation was “borderline disturbing” and that the Fed may need to move more aggressively if inflation worsens, Reuters reported. Richmond Fed President Thomas Barkin favoured a gradual pace but said businesses face rising costs and will pass them on, likely showing up in inflation data early next year.",
+      "## Markets price January at 80.4% and March at about 50%",
+      "Beyond January, markets put the odds of a March hike at about 50%, and the next FOMC meeting is January 26–27, 2027, with the minutes of the December meeting due December 30. Stocks ended Friday mixed — the S&P 500 rose 0.28% to 7,066.17 but fell 3.2% for the week — while the S&P 500 bank index closed 20.6% below its mid-August peak, Brent crude fell 6% to $84.77, and the 10-year Treasury yield stood at 4.881%. The December 9 decision raised the federal funds rate by 25 basis points to 4.00%–4.25% on a unanimous 12–0 vote, the second hike of 2026."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Inflation"
+    ],
+    "sources": [
+      [
+        "Reuters via Channel NewsAsia",
+        "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266"
+      ],
+      [
+        "Reuters via Moneycontrol",
+        "https://www.moneycontrol.com/news/business/markets/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-14102121.html/amp"
+      ],
+      [
+        "National Mortgage News",
+        "https://www.nationalmortgagenews.com/news/cook-fed-still-needs-two-or-three-hikes-to-curb-inflation"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會理事 Cook：再升息兩到三次才夠，1 月升息機率升至 80%",
+      "sum": "聯準會理事 Lisa Cook 週五表示，再升息兩到三次才合理，這是聯準會週三升息後官員首次發言。市場立即重新定價，1 月會議再升息的機率升至 80.4%。",
+      "lede": "聯準會理事 Lisa Cook 週五表示，再升息兩到三次才合理，這是聯準會週三升息後官員首次發言。市場立即重新定價——CME FedWatch 顯示 1 月會議再升息的機率升至 80.4%，前一日為 75.8%——週五發言的官員無人暗示暫停升息。",
+      "body": [
+        "## Cook 稱通膨「非常高」，已連續五年高於目標",
+        "Cook 在紐約商業經濟協會表示，通膨「非常高」，已連續五年多高於聯準會 2% 的目標，據 National Mortgage News 報導；她最擔心的是通膨預期失控——也就是民眾不再相信物價會維持穩定。「再升息兩到三次才合理，」Cook 說。她投票支持 12 月 9 日的升息，並在 10 月曾持異議主張升息。",
+        "## 點陣圖九比八，兩次或三次升息之爭",
+        "聯準會點陣圖——每位官員對政策利率的預測——顯示 2027 年底聯邦基金利率中值為 4.6%；18 位官員中有 9 位預測再升息兩次、8 位預測三次。理事 Christopher Waller 同日在邁阿密大西洋理事會論壇上稱，2027 年再升息兩到三次的預測是「非常鷹派的訊號」，也是他「需要看到的」；12 月升一碼加 1 月升一碼，等同升息兩碼。",
+        "## Goolsbee 與 Barkin 各自示警",
+        "芝加哥聯邦準備銀行總裁 Austan Goolsbee 警告，服務業通膨「接近令人不安」，若通膨惡化，聯準會可能需要更積極行動，據路透報導。里奇蒙聯邦準備銀行總裁 Thomas Barkin 傾向漸進步調，但表示企業面臨成本上升，將會轉嫁，預計明年初將反映在通膨數據上。",
+        "## 市場定價 1 月升息 80.4%、3 月約 50%",
+        "除 1 月外，市場對 3 月升息的定價機率約為 50%；下一次 FOMC 會議為 2027 年 1 月 26–27 日，12 月會議紀要將於 12 月 30 日公布。股市週五收盤漲跌互見——標普 500 上漲 0.28% 至 7,066.17 點，但本週下跌 3.2%——標普 500 銀行指數較 8 月中高點下跌 20.6%，布蘭特原油下跌 6% 至 84.77 美元，10 年期美債殖利率為 4.881%。12 月 9 日的決議以 12 比 0 全票通過，將聯邦基金利率上調 25 個基點至 4.00%–4.25%，為 2026 年第二次升息。"
+      ]
+    }
+  },
+  {
+    "id": "bank-stocks-bear-market",
+    "cat": "US Stocks",
+    "date": "Dec 13, 2026",
+    "time": "16:05",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/bank-stocks-bear-market.svg",
+    "alt": "Wall Street bank towers and Federal Hall in New York",
+    "cover": "Bank stocks enter bear market",
+    "sub": "Eight of ten giants down over a fifth",
+    "title": "Bank stocks slide into bear market as S&P 500 bank index falls 20.6% from August record",
+    "sum": "US bank stocks slid into a bear market on Friday, with the S&P 500 bank index closing 20.6% below its mid-August record, even as a rebound in chipmakers lifted the Nasdaq 1.09%. Eight of the ten biggest US banks are now more than 20% below their highs.",
+    "lede": "US bank stocks slid into a bear market on Friday, with the S&P 500 bank index closing 20.6% below its mid-August record, even as a rebound in chipmakers lifted the Nasdaq 1.09%. Eight of the ten biggest US banks are now more than 20% below their highs, and only JPMorgan Chase remains above that line.",
+    "body": [
+      "## Eight of ten major banks are down more than 20% from their highs",
+      "Capital One has fallen about 35% from its record high, Goldman Sachs 31%, Bank of America and Morgan Stanley about 30% each, Citigroup 27%, Truist 23%, PNC 22% and Wells Fargo 21%, WIO News reported. The KBW Bank Index, which tracks 24 large banks, fell 3% on Thursday and closed 21.1% below its August 14 peak. A bear market is defined as a fall of 20% or more from a high.",
+      "## The Nasdaq rebounded while the Dow slipped",
+      "The S&P 500 rose 0.28% to 7,066.17 on Friday and the Nasdaq Composite rose 1.09% to 23,587.96, while the Dow Jones Industrial Average slipped 0.31% to 48,993.88, Reuters reported. For the week the S&P 500 fell 3.2%, the Nasdaq 2.5% and the Dow 3.5% — the S&P 500's second-worst week of 2026 — and 424 of the 501 stocks in the index fell, the second-broadest weekly decline of the year, according to Cedar Global Markets.",
+      "## The S&P sits 29 points above its correction line",
+      "The Nasdaq is 14.5% below its October 6 record of 27,599.79, already in correction territory — a fall of 10% or more from a high — while the S&P 500 is 9.6% below its October 6 record of 7,818.93 and closed just 29.13 points above its correction line of 7,037.04.",
+      "## Higher rates and AI-financing worries drove the selling",
+      "The Fed raised rates a quarter point on Wednesday to 4.00%–4.25% on a unanimous 12–0 vote, with officials signalling two or three more hikes in 2027, and markets price a roughly 80% chance of another hike at the January meeting. Worries about how artificial-intelligence spending is being financed also weighed on the market. “Going into the weekend, people just aren't willing to take bets on this being the bottom,” Peter Tuz, president of Chase Investment Counsel, told Reuters. Brent crude fell 6% to $84.77 on Friday and the 10-year Treasury yield stood at 4.881%."
+    ],
+    "tags": [
+      "Wall Street",
+      "S&P 500",
+      "Stocks"
+    ],
+    "sources": [
+      [
+        "Reuters via Channel NewsAsia",
+        "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266"
+      ],
+      [
+        "WIO News",
+        "https://www.wionews.com/world/us-economy-bank-stocks-sell-off-ai-financing-fears-1797071527469/amp"
+      ],
+      [
+        "Cedar Global Markets",
+        "https://cedarglobalmarkets.com/2026/12/12/sp-500-sell-off-week-review/"
+      ]
+    ],
+    "zh": {
+      "title": "銀行股跌入熊市，標普 500 銀行指數較 8 月高點下跌 20.6%",
+      "sum": "美國銀行股週五跌入熊市，標普 500 銀行指數收盤較 8 月中高點下跌 20.6%，儘管晶片股反彈帶動那斯達克上漲 1.09%。十大美國銀行中有八家較高點下跌逾 20%。",
+      "lede": "美國銀行股週五跌入熊市，標普 500 銀行指數收盤較 8 月中高點下跌 20.6%，儘管晶片股反彈帶動那斯達克上漲 1.09%。十大美國銀行中有八家較高點下跌逾 20%，僅摩根大通仍高於該門檻。",
+      "body": [
+        "## 十大銀行中有八家較高點下跌逾 20%",
+        "據 WIO News 報導，Capital One 較歷史高點下跌約 35%，高盛 31%，美國銀行與摩根士丹利各約 30%，花旗 27%，Truist 23%，PNC 22%，富國銀行 21%。追蹤 24 家大型銀行的 KBW 銀行指數週四下跌 3%，收盤較 8 月 14 日高點低 21.1%。熊市定義為自高點下跌 20% 或以上。",
+        "## 那斯達克反彈，道瓊收黑",
+        "據路透報導，標普 500 週五上漲 0.28% 至 7,066.17 點，那斯達克綜合指數上漲 1.09% 至 23,587.96 點，道瓊工業指數下跌 0.31% 至 48,993.88 點。本週標普 500 下跌 3.2%、那斯達克 2.5%、道瓊 3.5%，為標普 500 今年第二差的一週；據 Cedar Global Markets，501 檔成分股中有 424 檔本週下跌，為今年第二廣泛的週跌幅。",
+        "## 標普僅高於修正線 29 點",
+        "那斯達克較 10 月 6 日歷史高點 27,599.79 點下跌 14.5%，已進入修正區間——自高點下跌 10% 或以上；標普 500 較 10 月 6 日高點 7,818.93 點下跌 9.6%，收盤僅高於修正線 7,037.04 點 29.13 點。",
+        "## 升息與 AI 融資疑慮帶動賣壓",
+        "聯準會週三以 12 比 0 全票通過升息一碼至 4.00%–4.25%，官員暗示 2027 年再升息兩到三次；市場定價 1 月會議再升息的機率約 80%。人工智慧支出如何融資的疑慮也拖累市場。Chase Investment Counsel 總裁 Peter Tuz 向路透表示：「進入週末，人們就是不願意賭這就是底部。」布蘭特原油週五下跌 6% 至 84.77 美元，10 年期美債殖利率為 4.881%。"
+      ]
+    }
+  },
+  {
+    "id": "ing-gold-4200-2027",
+    "cat": "Forecasts",
+    "date": "Dec 13, 2026",
+    "time": "17:27",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/ing-gold-4200-2027.svg",
+    "alt": "Stacked gold bullion bars",
+    "cover": "ING trims its gold call",
+    "sub": "$4,500 seen by late 2027",
+    "title": "ING cuts gold's 2027 average to $4,200, sees $4,500 in the fourth quarter",
+    "sum": "ING Research cut its 2027 gold price forecast to an average of about $4,200 an ounce, down from $4,375 in its November outlook, and expects the metal to strengthen through the year to average about $4,500 in the fourth quarter. The call comes days after gold fell to about $3,724 an ounce.",
+    "lede": "ING Research cut its 2027 gold price forecast to an average of about $4,200 an ounce, down from $4,375 in its November outlook, and expects the metal to strengthen through the year to average about $4,500 in the fourth quarter. The call, published December 9 by commodities strategist Ewa Manthey, lands days after gold fell to about $3,724 an ounce — roughly a third below its January record.",
+    "body": [
+      "## ING sees $4,000 in the first half and $4,500 in the fourth quarter",
+      "ING expects gold to average about $4,000 an ounce in the first half of 2027 and about $4,500 in the fourth quarter, the bank's published outlook said. “Our base case is for gold to consolidate near current levels early in 2027 before strengthening as the year progresses.”",
+      "## One more Fed hike caps the early gains",
+      "Early gains are capped by one more expected Fed hike in January 2027, elevated real yields — yields after inflation — and a firm dollar, ING said. The later recovery is driven by expectations of Fed rate cuts in the fourth quarter of 2027, a softer dollar, plus ongoing central-bank buying, sustained demand from China and resilient gold-ETF holdings. The outlook was published hours before the Fed raised its target range to 4.00%–4.25% on December 9.",
+      "## Other banks split on how far gold recovers",
+      "JPMorgan, on December 7, sees a $4,100 full-year 2027 average and $4,500 in the fourth quarter, while UBS, on November 27, keeps a $5,000 year-end 2027 target. Gold traded near $3,724 an ounce on December 10, about 33.5% below its January 29, 2026 intraday record of $5,598.58. ING's November outlook had a $4,375 average — the cut is $175, or about 4%."
+    ],
+    "tags": [
+      "Gold",
+      "Forecast",
+      "Federal Reserve"
+    ],
+    "sources": [
+      [
+        "ING THINK",
+        "https://think.ing.com/articles/hold-commodities-outlook-gold-recovery-to-build-through-2027"
+      ],
+      [
+        "Canadian Mining Report",
+        "https://www.canadianminingreport.com/blog/gold-price-forecast-ing-expects-gold-to-average-4-200-in-2027"
+      ],
+      [
+        "GoldSilver",
+        "https://goldsilver.com/industry-news/article/gold-price-forecast-predictions/"
+      ]
+    ],
+    "zh": {
+      "title": "ING 下調黃金 2027 年均價至 4,200 美元，預期第四季升至 4,500 美元",
+      "sum": "ING 研究將 2027 年黃金均價預測下調至每盎司約 4,200 美元，低於 11 月展望的 4,375 美元，並預期金價年內走強，第四季均價約 4,500 美元。該預測發布數日後，金價已跌至約每盎司 3,724 美元。",
+      "lede": "ING 研究將 2027 年黃金均價預測下調至每盎司約 4,200 美元，低於 11 月展望的 4,375 美元，並預期金價年內走強，第四季均價約 4,500 美元。該預測由大宗商品策略師 Ewa Manthey 於 12 月 9 日發布，數日後金價已跌至約每盎司 3,724 美元，較 1 月紀錄低約三分之一。",
+      "body": [
+        "## ING 預期上半年 4,000 美元、第四季 4,500 美元",
+        "ING 預期黃金 2027 年上半年均價約每盎司 4,000 美元，第四季約 4,500 美元，據該行發布的展望。「我們的基本情境是，黃金將在 2027 年初於目前水準附近盤整，隨後在年內走強。」",
+        "## 再升息一次壓抑年初漲幅",
+        "ING 表示，年初漲幅受限於預期 2027 年 1 月聯準會再升息一次、偏高的實質收益率——扣除通膨後的收益率——以及強勢美元；年後復甦則由預期 2027 年第四季聯準會降息、美元走軟，加上央行持續購金、中國需求穩健，以及黃金 ETF 持有量具韌性所推動。該展望發布數小時後，聯準會於 12 月 9 日將目標利率區間上調至 4.00%–4.25%。",
+        "## 其他銀行對金價復甦幅度看法分歧",
+        "摩根大通 12 月 7 日預期 2027 年全年均價 4,100 美元、第四季 4,500 美元；瑞銀 11 月 27 日維持 2027 年底目標 5,000 美元。黃金 12 月 10 日報約每盎司 3,724 美元，較 2026 年 1 月 29 日盤中紀錄 5,598.58 美元低約 33.5%。ING 11 月展望的均價為 4,375 美元，此次下調 175 美元，約 4%。"
+      ]
+    }
   }
 ]
