@@ -2353,5 +2353,404 @@
         "摩根大通 12 月 7 日預期 2027 年全年均價 4,100 美元、第四季 4,500 美元；瑞銀 11 月 27 日維持 2027 年底目標 5,000 美元。黃金 12 月 10 日報約每盎司 3,724 美元，較 2026 年 1 月 29 日盤中紀錄 5,598.58 美元低約 33.5%。ING 11 月展望的均價為 4,375 美元，此次下調 175 美元，約 4%。"
       ]
     }
+  },
+  {
+    "id": "bitcoin-below-46000-worst-december-since-2013",
+    "cat": "Crypto",
+    "date": "Dec 15, 2026",
+    "time": "09:00",
+    "author": "Noah Patterson",
+    "read": "2 min read",
+    "img": "assets/bitcoin-below-46000-worst-december-since-2013.svg",
+    "alt": "Bitcoin coins on a dark surface",
+    "cover": "Bitcoin slides below $46,000",
+    "sub": "Worst December since 2013 as $463M liquidates",
+    "title": "Bitcoin slides below $46,000 in its worst December since 2013",
+    "sum": "Bitcoin fell below $46,000 overnight as leveraged futures selling overwhelmed spot buyers, leaving it about 21% lower in December and on track for its worst December since 2013. About $463 million in leveraged positions was liquidated in 24 hours, most of it longs.",
+    "lede": "Bitcoin slid below $46,000 in early trading on Tuesday, December 15, falling to $45,580 before steadying near $45,821, down 4.2% in 24 hours. The drop leaves bitcoin about 21% lower in December, on track for its worst December since 2013, with about $463 million in leveraged positions liquidated in a day — nearly 85% of them bets that prices would rise.",
+    "body": [
+      "## Futures traders drove the fall while spot buyers stepped in",
+      "Perpetual futures — contracts with no expiry that track the spot price through funding payments — did the selling: Binance BTCUSDT perpetuals recorded about 6,436 BTC of net aggressive selling in the window, while spot showed only a small net buy. Open interest, the total value of open futures contracts, and the retail long/short ratio rose together, meaning traders added longs into the decline. CoinGlass data at 06:36 on December 15 showed about $463 million liquidated across roughly 115,000 traders, with longs accounting for $393 million.",
+      "## The month's damage came mostly in the first week",
+      "Bitcoin traded near $59,000 on December 2, then fell to $40,787.96 on Coinbase on December 5, its lowest in nearly two years, as fears spread that AI and quantum computers could break the encryption behind crypto. It bounced above $51,000 on December 9 before the Federal Reserve raised rates, then slipped again. Last week ended with bitcoin's first weekly gain since early October, ending a nine-week losing streak, but Monday's dip showed how fragile that recovery was. US spot bitcoin ETFs took in about $571 million last week, their first weekly inflow after six straight weeks of outflows, The Block reported — though all of the buying came Monday to Wednesday, and the funds lost $41.1 million on Thursday and $197.2 million on Friday after the Fed's hike.",
+      "## Three central banks and a stablecoin rule land this week",
+      "Interest rates are the big story this week. The European Central Bank and the Bank of England announce rate decisions on Thursday, December 17, and the Bank of Japan on Friday, December 18; all three are expected to raise rates, Cointelegraph reported. US producer prices arrive Tuesday, with forecasts pointing to a 0.2% monthly decline. The yen has traded above 160 per dollar since December 1, and Japan's finance minister Satsuki Katayama said on Friday the government 'won't hesitate to take decisive action' to support it. On regulation, the US Office of the Comptroller of the Currency opened licence and waiver applications for payment stablecoin issuers, about a month before the GENIUS Act takes full effect on January 18.",
+      "Ether fell below $1,400 at dawn, and the Crypto Fear and Greed Index read 6 out of 100, still 'extreme fear.' Markets see about an 85% chance of another quarter-point Fed hike in January, according to CME Group's FedWatch tool."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Crypto",
+      "Fed"
+    ],
+    "sources": [
+      [
+        "PlainBTC",
+        "https://plainbtc.com/articles/bitcoin-slips-below-47000-worst-december-since-2013-ecb-boe-boj-rate-hikes-dec-2026"
+      ],
+      [
+        "Crypto Bulletin",
+        "https://cryptobulletin.info/bitcoin-price-today-dec-15/"
+      ],
+      [
+        "Huayu Exchange",
+        "http://huayu.exchange/en/daily/blockchain-daily-2026-12-15"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣跌破 4.6 萬美元，創 2013 年以來最慘 12 月",
+      "sum": "比特幣隔夜跌破 4.6 萬美元，槓桿期貨賣壓壓過現貨買盤，12 月至今跌幅約 21%，創 2013 年以來最慘 12 月。24 小時內約 4.63 億美元槓桿倉位遭清算，多數為多單。",
+      "lede": "比特幣週二 12 月 15 日凌晨跌破 4.6 萬美元，最低觸及 45,580 美元，隨後在 45,821 美元附近企穩，24 小時跌幅 4.2%。12 月至今跌幅約 21%，創 2013 年以來最慘 12 月；24 小時內約 4.63 億美元槓桿倉位遭清算，其中近 85% 是看漲的多單。",
+      "body": [
+        "## 期貨交易員主導跌勢，現貨買盤進場承接",
+        "永續合約——沒有到期日、透過資金費率錨定現貨價格的合約——是這波賣壓的來源：幣安 BTCUSDT 永續合約在該時段錄得約 6,436 枚比特幣的淨主動賣出，現貨僅小幅淨買入。未平倉合約（即未結算期貨合約的總價值）與散戶多空比同步上升，意味交易員在下跌中加碼做多。CoinGlass 12 月 15 日 06:36 的數據顯示，約 4.63 億美元倉位遭清算，波及約 11.5 萬名交易員，其中多單占 3.93 億美元。",
+        "## 本月跌幅大多集中在第一週",
+        "比特幣 12 月 2 日還在 5.9 萬美元附近，隨後在 12 月 5 日跌至 Coinbase 的 40,787.96 美元，創近兩年新低，原因是市場擔心 AI 與量子電腦可能破解加密貨幣背後的加密技術。12 月 9 日反彈突破 5.1 萬美元，隨後聯準會升息，價格再度下滑。上週比特幣錄得 10 月初以來首個週漲幅，結束九連跌，但週一的下跌顯示這波反彈有多脆弱。美國現貨比特幣 ETF 上週淨流入約 5.71 億美元，是連續六週流出後的首次週流入，The Block 報導——不過買盤全集中在週一至週三，聯準會升息後，週四流出 4,110 萬美元、週五流出 1.972 億美元。",
+        "## 本週迎來三家央行決議與穩定幣新規",
+        "利率是本週最大的題材。歐洲央行與英國央行將於 12 月 17 日週四公布利率決議，日本央行則在 12 月 18 日週五公布，三家預料都將升息，Cointelegraph 報導。美國生產者物價將於週二公布，預期月減 0.2%。日圓自 12 月 1 日以來一直維持在 160 兌一美元上方，日本財務大臣片山皋月週五表示，政府「不會猶豫採取果斷行動」支撐日圓。在監管方面，美國貨幣監理署已開放支付型穩定幣發行商的執照與豁免申請，距離《GENIUS 法案》於 1 月 18 日全面生效約一個月。",
+        "以太幣凌晨跌破 1,400 美元，加密貨幣恐懼貪婪指數為 6（滿分 100），仍處「極度恐懼」。根據 CME Group 的 FedWatch 工具，市場認為聯準會 1 月再升息一碼的機率約 85%。"
+      ]
+    }
+  },
+  {
+    "id": "musalem-a-few-more-fed-hikes-through-spring",
+    "cat": "Macro",
+    "date": "Dec 15, 2026",
+    "time": "11:48",
+    "author": "Grace Whitfield",
+    "read": "2 min read",
+    "img": "assets/musalem-a-few-more-fed-hikes-through-spring.svg",
+    "alt": "The Federal Reserve headquarters in Washington",
+    "cover": "Musalem sees more hikes",
+    "sub": "Core inflation near 3.5%, 1.5 points off target",
+    "title": "Fed's Musalem says 'a few more' rate hikes are needed through the spring",
+    "sum": "St. Louis Fed President Alberto Musalem said on Monday that the Federal Reserve needs 'a few more' rate increases through the spring, arguing that the economy is strong enough to absorb them and that financial conditions are not yet restraining growth. Core inflation is running near 3.5%, about 1.5 points above the Fed's 2% target.",
+    "lede": "The Federal Reserve needs 'a few more' rate increases through the spring to bring inflation back to its 2% target, St. Louis Fed President Alberto Musalem said in a CNBC interview on Monday, December 14. Core inflation is running near 3.5% and 'simply too high,' he said, while the economy is growing at or above its potential — strong enough, in his view, to withstand higher rates.",
+    "body": [
+      "## Financial conditions are not restrictive, Musalem says",
+      "'Financial conditions are not restrictive when I look at the amount of financing going on in the economy,' Musalem told CNBC, describing monetary policy as still accommodative. He said inflation is about 1.5 percentage points away from target and unlikely to fall unless the Fed tightens borrowing conditions for households and businesses. 'I believe we need to do more work through the spring this year. So I see a few more rate increases.' Musalem is not a voting member of the rate-setting Federal Open Market Committee this year or in 2027, though he takes part in the meetings; he votes again in 2028.",
+      "## Inflation is being driven by supply shocks and AI demand",
+      "Musalem said inflation is being caused by both the supply shocks of recent years and strong demand, 'primarily from the build-out of infrastructure for artificial intelligence.' The economy is strong, the labour market is balanced, and growth is running at or above potential, he said. His aim is to bring inflation to 2% by the first half of 2028, and he warned that moving the goalpost would damage the Fed's credibility and erode trust.",
+      "## The December hike split the committee nearly in half",
+      "The Fed raised its benchmark rate by a quarter point on December 9 to 4.00%–4.25%, its second increase since September. New projections showed officials split almost evenly between those who see rates rising by another half a percentage point and those who see three quarter-point hikes. Fed Governor Lisa Cook said on December 11 that two or three more hikes are in order. November consumer prices rose 3.7% from a year earlier, with core prices up 2.9%; the Fed's preferred gauge, core PCE inflation, rose 3.3% in the year through October, the highest since November 2023.",
+      "Investors currently see the Fed raising rates by a quarter point at its January and March meetings, Reuters reported, and the dollar index stood at 105.77 after Musalem's remarks. November producer prices, due Tuesday, are expected to fall 0.2% on the month."
+    ],
+    "tags": [
+      "Fed",
+      "Rates",
+      "Inflation"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+      ],
+      [
+        "FXStreet",
+        "https://www.fxstreet.com/news/feds-musalem-economy-strong-enough-to-support-rate-hikes-202612141351"
+      ],
+      [
+        "CNBC",
+        "https://huelv.com/newsroom/103105-st-louis-fed-president-musalem-sees-a-few-more-rate-hikes-to-control-inflation"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會穆薩萊姆：春季前還需再升息「幾次」",
+      "sum": "聖路易聯邦準備銀行總裁穆薩萊姆週一表示，聯準會春季前還需再升息「幾次」，理由是經濟夠強勁、足以承受，且金融條件尚未對成長形成約束。核心通膨約 3.5%，比聯準會 2% 目標高出約 1.5 個百分點。",
+      "lede": "聖路易聯邦準備銀行總裁穆薩萊姆 12 月 14 日週一接受 CNBC 訪問時表示，聯準會春季前還需再升息「幾次」，才能讓通膨回到 2% 目標。他說核心通膨約 3.5%，「實在太高」，而經濟成長達到或超過潛在水準，夠強勁、足以承受更高的利率。",
+      "body": [
+        "## 穆薩萊姆：金融條件並不緊縮",
+        "「從經濟中的融資規模來看，金融條件並不緊縮，」穆薩萊姆告訴 CNBC，並稱貨幣政策仍具寬鬆性質。他說通膨距離目標約 1.5 個百分點，若聯準會不收緊家庭與企業的借貸條件，通膨不太可能回落。「我認為今年春季前我們還需要多做一些工作。所以我預期還會再升息幾次。」穆薩萊姆今年與 2027 年都不是利率決策機構聯邦公開市場委員會的投票成員，但他參與會議；他將於 2028 年再度擁有投票權。",
+        "## 通膨由供給衝擊與 AI 需求共同推動",
+        "穆薩萊姆表示，通膨由近年供給衝擊與強勁需求共同造成，「主要來自人工智慧基礎建設的擴建」。他說經濟強勁、勞動市場平衡，成長達到或超過潛在水準。他的目標是在 2028 年上半年前讓通膨回到 2%，並警告移動目標將損害聯準會的公信力、侵蝕信任。",
+        "## 12 月升息讓委員會幾乎一分為二",
+        "聯準會 12 月 9 日升息一碼至 4.00%–4.25%，為 9 月以來第二次升息。最新預測顯示，官員幾乎平均分為兩派：一派認為利率還需再升兩個一碼，另一派認為還需再升三個一碼。聯準會理事麗莎·庫克 12 月 11 日表示，再升息兩到三次是合理的。11 月消費者物價年增 3.7%，核心物價年增 2.9%；聯準會偏好的指標核心 PCE 通膨在截至 10 月的一年內上升 3.3%，創 2023 年 11 月以來新高。",
+        "路透報導，投資人目前預期聯準會將在 1 月與 3 月會議各升息一碼；穆薩萊姆發言後，美元指數報 105.77。11 月生產者物價將於週二公布，預期月減 0.2%。"
+      ]
+    }
+  },
+  {
+    "id": "oracle-q2-beat-22-billion-revenue-cash-burn",
+    "cat": "US Stocks",
+    "date": "Dec 15, 2026",
+    "time": "16:05",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/oracle-q2-beat-22-billion-revenue-cash-burn.svg",
+    "alt": "Rows of servers inside a data centre",
+    "cover": "Oracle beats but burns $24.4B",
+    "sub": "Cloud more than doubled as backlog slips to $638B",
+    "title": "Oracle beats on $22.1 billion revenue but burns $24.4 billion in cash",
+    "sum": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% and ahead of the roughly $21.3 billion analysts expected, with adjusted earnings of $2.04 a share. But its contracted backlog slipped to $638 billion from $664 billion in August, and free cash flow was negative $24.4 billion after heavy data-centre spending.",
+    "lede": "Oracle beat Wall Street's forecasts on Monday, December 14, reporting fiscal second-quarter revenue of $22.1 billion, up 38% from a year earlier, and adjusted earnings of $2.04 a share against about $1.89 expected. The shares rose about 3% in after-hours trading — but the print carried two uncomfortable numbers: the contracted backlog fell to $638 billion from $664 billion in August, and free cash flow was negative $24.4 billion.",
+    "body": [
+      "## Cloud infrastructure more than doubled",
+      "Cloud revenue rose 80% to $14.3 billion. Cloud infrastructure — the business that rents computing power to companies building artificial intelligence — grew 146% to $10.0 billion, while cloud applications rose 10% to $4.3 billion, Oracle said in its earnings release. New cloud infrastructure contracts totalling $42 billion were signed during the quarter with Google, Meta and other customers. The company also completed its gigawatt-scale AI data-centre campus in Abilene, Texas, ahead of schedule. Older businesses shrank as customers moved to the cloud: software revenue fell 4% to $5.6 billion and hardware fell 7%.",
+      "## The backlog fell despite $42 billion of new contracts",
+      "Remaining performance obligations, or RPO — the value of signed contracts not yet delivered — ended the quarter at $638 billion, up $115 billion from a year earlier but $26 billion below the $664 billion reported in August. The arithmetic is awkward: adding $42 billion of new contracts to $664 billion gives $706 billion, about $68 billion above the final figure, and the release does not explain the rest — it could reflect contracts adjusted, cancelled or reclassified, but Oracle did not spell it out. Oppenheimer analyst Brian Schwartz, who rates the stock outperform, had called Oracle 'a show-me stock with credit risk' that still offers 'a compelling risk/reward opportunity' so long as revenue keeps growing and the balance sheet stays stable.",
+      "## Cash burn is the price of building early",
+      "Oracle generated $6.4 billion of operating cash flow, up 210% from a year earlier, but free cash flow — what is left after spending on buildings and equipment — was negative $24.4 billion because it brought forward data-centre construction. The company said the timing shift does not change full-year spending, reaffirmed capital expenditure of $90 billion to $95 billion, and expects free cash flow of about negative $5 billion in the second half of the fiscal year. It says it is fully funded for its fiscal 2027–2030 investment cycle after raising $20 billion in the quarter — $10 billion of stock at $116 a share and $10 billion of senior notes — and counts on about $110 billion in customer prepayments, customer-supplied hardware and vendor financing to defer upfront outlays.",
+      "For the current quarter Oracle expects revenue growth of 36% to 40% and adjusted earnings of $2.03 to $2.11 a share, and it kept its full-year targets of revenue above $90 billion and adjusted earnings above $8.10 a share. The stock closed Monday at $98.60, about 60% below its June peak of $248.15."
+    ],
+    "tags": [
+      "Oracle",
+      "Earnings",
+      "AI"
+    ],
+    "sources": [
+      [
+        "Oracle (PR Newswire)",
+        "https://www.tradingview.com/news/prnewswire:0a41fc5b3bd08:0-oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion/"
+      ],
+      [
+        "Audited Traders",
+        "http://auditedtraders.com/news/oracle-q2-earnings-fiscal-2027-rpo"
+      ],
+      [
+        "Cranes Financial News",
+        "https://cranesfinancialnews.com/2026/12/oracle-earnings-q2-fy27-december-2026/"
+      ]
+    ],
+    "zh": {
+      "title": "甲骨文營收 221 億美元超預期，卻燒掉 244 億美元現金",
+      "sum": "甲骨文第二季營收 221 億美元、年增 38%，高於分析師預期的約 213 億美元，調整後每股盈餘 2.04 美元。但合約積壓從 8 月的 6,640 億美元降至 6,380 億美元，自由現金流在資料中心大舉支出後為負 244 億美元。",
+      "lede": "甲骨文 12 月 14 日週一公布第二季財報，營收 221 億美元、年增 38%，調整後每股盈餘 2.04 美元，雙雙優於華爾街預期。股價盤後上漲約 3%，但財報有兩個令人不安的數字：合約積壓從 8 月的 6,640 億美元降至 6,380 億美元，自由現金流為負 244 億美元。",
+      "body": [
+        "## 雲端基礎建設營收翻倍有餘",
+        "雲端營收成長 80% 至 143 億美元。雲端基礎建設——將算力出租給打造人工智慧的企業的業務——成長 146% 至 100 億美元，雲端應用成長 10% 至 43 億美元，甲骨文在財報新聞稿中表示。本季與 Google、Meta 等客戶簽下總計 420 億美元的新雲端基礎建設合約。公司也提前完成位於德州艾比林的十億瓦級 AI 資料中心園區。隨著客戶移向雲端，傳統業務萎縮：軟體營收下滑 4% 至 56 億美元，硬體下滑 7%。",
+        "## 積壓訂單不增反減，儘管新簽 420 億美元合約",
+        "剩餘履約義務（RPO）——已簽約但尚未交付的合約價值——季末為 6,380 億美元，較去年同期增加 1,150 億美元，但比 8 月公布的 6,640 億美元少了 260 億美元。數字對不上：6,640 億加上 420 億新合約應為 7,060 億美元，比最終數字高出約 680 億美元，而新聞稿並未解釋其餘部分——可能是合約調整、取消或重分類，但甲骨文沒有明說。給予該股「優於大盤」評級的 Oppenheimer 分析師 Brian Schwartz 曾稱甲骨文是「一家需要證明自己的股票，帶有信用風險」，但只要營收持續成長、資產負債表保持穩定，仍提供「具吸引力的風險報酬機會」。",
+        "## 燒錢是提前建設的代價",
+        "甲骨文營運現金流 64 億美元，年增 210%，但自由現金流——扣除建築與設備支出後剩下的現金——為負 244 億美元，原因是提前興建資料中心。公司表示，支出時點的提前不影響全年支出，重申資本支出 900 億至 950 億美元，並預期本財年下半年自由現金流約為負 50 億美元。公司表示，本季募資 200 億美元——以每股 116 美元發行 100 億美元股票、發行 100 億美元優先票據——之後，2027 至 2030 財年的投資計畫已全數獲得資金，並仰賴約 1,100 億美元的客戶預付款、客戶提供硬體與供應商融資來遞延前期支出。",
+        "甲骨文預期本季營收成長 36% 至 40%，調整後每股盈餘 2.03 至 2.11 美元，並維持全年目標：營收超過 900 億美元、調整後每股盈餘超過 8.10 美元。股價週一收在 98.60 美元，較 6 月高點 248.15 美元低約 60%。"
+      ]
+    }
+  },
+  {
+    "id": "jpmorgan-2027-outlook-gold-4500-no-bitcoin",
+    "cat": "Forecasts",
+    "date": "Dec 15, 2026",
+    "time": "17:27",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/jpmorgan-2027-outlook-gold-4500-no-bitcoin.svg",
+    "alt": "Gold bars stacked in a vault",
+    "cover": "JPMorgan backs gold, drops Bitcoin",
+    "sub": "S&P 500 target 8,200 in 2027 outlook",
+    "title": "JPMorgan sees gold at $4,500 in 2027 and leaves Bitcoin out of its outlook",
+    "sum": "JPMorgan's 2027 outlook targets the S&P 500 at 8,200 and gold at $4,500 an ounce by the fourth quarter of 2027, about 20% above current prices. Across every forecast, the bank's research team never mentions Bitcoin — seven weeks after its asset-management arm projected bitcoin would return 10% a year and beat gold.",
+    "lede": "JPMorgan's 2027 outlook backs artificial intelligence stocks and gold, targeting the S&P 500 at 8,200 and gold at $4,500 an ounce by the fourth quarter of 2027, about 20% above its $3,738 price when the report was published. Across every forecast in the outlook, published by JPMorgan Global Research this week, the bank's research team never mentions Bitcoin.",
+    "body": [
+      "## The AI buildout runs longer, the bank says",
+      "JPMorgan links its stock target to above-trend earnings growth from the AI buildout. Dubravko Lakos-Bujas, the bank's head of global markets strategy, expects that spending cycle to run longer: 'Within the AI theme, bottlenecks migrated from the physical world to financing and regulation in 2026, which should extend the AI buildout rather than curtail spending.' The bank also expects Federal Reserve rate increases in December, January and March. Its gold view rests on cheaper oil — Brent crude averaging $72 a barrel — and an eventual pause in Fed hikes.",
+      "## Seven weeks earlier, the same bank tipped Bitcoin to beat gold",
+      "In October, JPMorgan Asset Management's long-term capital market assumptions projected bitcoin would return 10% a year over 10 to 15 years, ahead of gold, the first time the report had included bitcoin. Its gold assumption was 5.5% a year. But the release still kept bitcoin out of model portfolios, giving only a return range with no allocation. In February, JPMorgan strategists led by Nikolaos Panigirtzoglou said bitcoin looked more attractive than gold after adjusting for volatility, estimating that matching gold's volatility would put it near $266,000, more than five times its current price.",
+      "## Other forecasters have turned cautious on Bitcoin",
+      "Standard Chartered halved its end-2027 bitcoin target to $100,000 on December 4, citing AI and quantum-computing risks to older wallets. CoinShares, a digital asset manager, expects bitcoin to trade between $60,000 and $90,000 until inflation clearly eases, with further rate hikes holding back its upside. Bitcoin traded near $47,539 when JPMorgan's outlook was published, down more than 6% in 24 hours, and has since fallen below $46,000.",
+      "The gap between the calls shows how far apart forecasters sit: JPMorgan's research arm does not forecast bitcoin at all, Standard Chartered sees $100,000 by the end of 2027, and the bank's own asset-management arm's volatility-matched estimate implies about $266,000."
+    ],
+    "tags": [
+      "JPMorgan",
+      "Gold",
+      "Bitcoin"
+    ],
+    "sources": [
+      [
+        "BeInCrypto",
+        "https://www.tradingview.com/news/beincrypto:8748a345e094b:0-jpmorgan-leaves-bitcoin-out-of-its-2027-outlook-weeks-after-tipping-it-to-beat-gold/"
+      ],
+      [
+        "GazeWire",
+        "https://gazewire.com/economy/capital-markets/jpmorgan-s-2027-outlook-backs-ai-and-gold-omits-bitcoin"
+      ],
+      [
+        "Bittime",
+        "https://www.bittime.com/en/blog/jpmorgan-abaikan-bitcoin-dalam-outlook-2027-pilih-emas-dan-saham-ai"
+      ]
+    ],
+    "zh": {
+      "title": "摩根大通看金價 2027 年達 4,500 美元，展望中隻字未提比特幣",
+      "sum": "摩根大通 2027 年展望預期標普 500 指數達 8,200 點、金價於 2027 年第四季升至每盎司 4,500 美元，較目前水準高約 20%。但整份展望中，研究團隊隻字未提比特幣——就在七週前，該行資產管理部門才預測比特幣年報酬 10%，勝過黃金。",
+      "lede": "摩根大通全球研究團隊本週發布的 2027 年展望看好人工智慧股票與黃金，預期標普 500 指數達 8,200 點、金價於 2027 年第四季升至每盎司 4,500 美元，較報告發布時的 3,738 美元高約 20%。整份展望中，研究團隊隻字未提比特幣。",
+      "body": [
+        "## 該行表示，AI 建設週期將拉得更長",
+        "摩根大通將其股市目標與 AI 建設帶動的超趨勢盈餘成長掛鉤。該行全球市場策略主管 Dubravko Lakos-Bujas 預期這波支出週期將持續更久：「在 AI 主題內，瓶頸已於 2026 年從實體世界轉向融資與監管，這應會延長 AI 建設，而非縮減支出。」該行也預期聯準會將在 12 月、1 月與 3 月升息。其黃金觀點建立在油價走低——布蘭特原油均價每桶 72 美元——以及聯準會最終暫停升息的預期上。",
+        "## 七週前，同一家銀行才看好比特幣勝過黃金",
+        "10 月，摩根大通資產管理部門的長期資本市場假設預測，比特幣未來 10 至 15 年年報酬 10%，勝過黃金，是該報告首次納入比特幣。其黃金假設為年報酬 5.5%。但該報告仍未將比特幣納入模型投資組合，僅給出報酬區間、未配置部位。2 月，由 Nikolaos Panigirtzoglou 領軍的摩根大通策略團隊表示，經波動率調整後，比特幣比黃金更具吸引力，估計若波動率與黃金相當，比特幣價格將接近 266,000 美元，是目前價格的五倍以上。",
+        "## 其他預測機構對比特幣轉趨謹慎",
+        "渣打銀行 12 月 4 日將 2027 年底比特幣目標腰斬至 100,000 美元，理由是 AI 與量子運算對舊錢包的風險。數位資產管理公司 CoinShares 預期，在通膨明顯緩和之前，比特幣將在 60,000 至 90,000 美元區間交易，進一步升息將壓抑漲幅。摩根大通展望發布時，比特幣約報 47,539 美元，24 小時內下跌逾 6%，此後已跌破 46,000 美元。",
+        "各家預測之間的差距顯示預測者立場分歧之大：摩根大通研究部門完全不預測比特幣，渣打看 2027 年底 100,000 美元，而該行自家資產管理部門經波動率調整的估計則意味著約 266,000 美元。"
+      ]
+    }
+  },
+  {
+    "id": "south-korea-free-ai-for-all-launch",
+    "cat": "AI Tech",
+    "date": "Dec 15, 2026",
+    "time": "19:40",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/south-korea-free-ai-for-all-launch.svg",
+    "alt": "The Seoul skyline at dusk",
+    "cover": "South Korea switches on free AI",
+    "sub": "Three domestic agents for all 51 million citizens",
+    "title": "South Korea launches free AI agents for all 51 million citizens",
+    "sum": "South Korea will switch on free, government-backed AI services on Tuesday, December 15, pitching them as a home-grown alternative to foreign services such as OpenAI's ChatGPT. Three services built by SK Telecom, KT and Kakao on domestic models will be available by phone, text, messenger and TV.",
+    "lede": "South Korea on Monday unveiled a free, government-backed artificial intelligence service that will be available from 10 a.m. on Tuesday, December 15, pitching it as a home-grown alternative to foreign AI services such as OpenAI's ChatGPT. The services, dubbed 'AI for All,' were rolled out by the science ministry with telecom companies SK Telecom and KT and tech company Kakao, using domestically developed AI models.",
+    "body": [
+      "## Three companies, three front doors",
+      "Each consortium built its own service under the shared brand. SK Telecom's A.ll works by phone call or text message, without an app, and can make calls and reservations on a user's behalf. Kakao's Dr. TalkTalk lives inside KakaoTalk, which most South Koreans already use daily, and is built on Kakao's Kanana model and LG AI Research's EXAONE; it can obtain public certificates and book high-speed train tickets, subject to approval and identity checks. KT's EeumCube offers specialist agents in seven areas, from real estate and finance to welfare, identifying the public benefits a user may be eligible for and helping them apply. The services also work through apps, websites and television.",
+      "## A campaign pledge, now a live service",
+      "'From students, young people and newlyweds to small business owners and the elderly, citizens will use a variety of AI assistants for each stage of life,' Science Minister Bae Kyung-hoon said at the launch event in Seoul. The programme was a campaign pledge by President Lee Jae Myung, and the ministry picked the three consortia from six applicants in August, supplying 512 Nvidia B200 graphics processors to share. The government earmarked about 250 billion won for the service in its 2027 budget, including about 170 billion won for computing resources such as graphics processing units. A 16-day public trial from December 15 to 30 will collect feedback on accuracy, bias and safety.",
+      "## The gap with paid foreign models is wide",
+      "Bae told a Cabinet meeting this month that the service's capability was almost 90% of the performance of paid foreign AI services, though he did not name the services or the criteria. Artificial Analysis, an AI model benchmarking platform, scored the underlying models used by the service operators at between 8 and 11 on its intelligence index, compared with 65 for the top-ranked Anthropic model as of December 14. South Korea is one of the largest users of paid AI services, ranking among the world's top five markets for paid ChatGPT Pro subscribers, according to OpenAI in November; ChatGPT's mobile app had 24.7 million monthly active users in South Korea in September, nearly half the country's population of about 51.06 million.",
+      "Experts said the nationwide scope of the service, and its use of only domestic AI models, appeared to be unique. Henry Haggard, a former US diplomat in Seoul and a senior adviser at the AI Diplomatic Engagement Network, said the aim was to keep South Korea in the conversation rather than compete head-on with the United States and China."
+    ],
+    "tags": [
+      "South Korea",
+      "AI",
+      "Agents"
+    ],
+    "sources": [
+      [
+        "The Straits Times",
+        "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals"
+      ],
+      [
+        "Channel NewsAsia",
+        "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+      ],
+      [
+        "The Korea Herald",
+        "https://www.khan.co.kr/en/article/202612141411017"
+      ]
+    ],
+    "zh": {
+      "title": "南韓今日起向全民免費提供 AI 助理，5,100 萬人都能用",
+      "sum": "南韓將於 12 月 15 日週二啟用政府支持的免費 AI 服務，定位為 OpenAI ChatGPT 等外國服務的本土替代方案。SK Telecom、KT 與 Kakao 以本土模型打造的三項服務，將透過電話、簡訊、通訊軟體與電視提供。",
+      "lede": "南韓 12 月 14 日週一公布一項政府支持的免費人工智慧服務，將於 12 月 15 日週二上午 10 時起提供，定位為 OpenAI ChatGPT 等外國 AI 服務的本土替代方案。這項名為「AI for All」的服務由科學技術情報通信部偕同電信業者 SK Telecom、KT 與科技公司 Kakao 推出，採用本土開發的 AI 模型。",
+      "body": [
+        "## 三家公司，三種入口",
+        "每個聯盟都在共同品牌下打造各自的服務。SK Telecom 的 A.ll 透過電話或簡訊使用，無需安裝 App，可代用戶打電話、訂位。Kakao 的 Dr. TalkTalk 內建於多數南韓人每天使用的 KakaoTalk，採用 Kakao 的 Kanana 模型與 LG AI Research 的 EXAONE，可代辦公共證明文件、預訂高鐵車票，須經用戶同意與身分驗證。KT 的 EeumCube 在房地產、金融、福利等七個領域提供專業助理，可找出用戶符合資格的公共福利並協助申請。這些服務也可透過 App、網站與電視使用。",
+        "## 競選承諾，如今上線",
+        "「從學生、年輕人、新婚夫妻到小企業主與長者，市民將在人生的每個階段使用各式各樣的 AI 助理，」科學技術情報通信部長官裴慶勳在首爾的發布會上表示。這項計畫是總統李在明競選時的承諾，科學部 8 月從六組申請者中選出三個聯盟，並提供 512 顆 Nvidia B200 圖形處理器供其共用。政府在 2027 年預算中為這項服務編列約 2,500 億韓元，其中約 1,700 億韓元用於圖形處理器等運算資源。12 月 15 日至 30 日為期 16 天的公開試用將收集準確性、偏見與安全性方面的回饋。",
+        "## 與付費外國模型的差距仍大",
+        "裴慶勳本月在內閣會議上表示，這項服務的能力已達付費外國 AI 服務表現的近 90%，但他未指明比較的服務或標準。AI 模型基準平台 Artificial Analysis 給予營運商所用底層模型的智慧指數為 8 至 11 分，相較之下，截至 12 月 14 日排名第一的 Anthropic 模型為 65 分。根據 OpenAI 11 月的資料，南韓是付費 AI 服務的最大使用國之一，付費 ChatGPT Pro 訂戶數量位居全球前五；ChatGPT 手機 App 9 月在南韓的月活躍用戶達 2,470 萬，接近全國約 5,106 萬人口的一半。",
+        "專家表示，這項服務的全國規模、以及僅使用本土 AI 模型的做法，看來是獨一無二的。曾任美國駐首爾外交官、現為 AI 外交參與網絡高級顧問的 Henry Haggard 表示，其目標是讓南韓留在對話之中，而非與美國和中國正面競爭。"
+      ]
+    }
+  },
+  {
+    "id": "ledger-taproot-flaw-exposes-1211-btc",
+    "cat": "Crypto",
+    "date": "Dec 14, 2026",
+    "time": "09:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/ledger-taproot-flaw-exposes-1211-btc.svg",
+    "alt": "A Ledger hardware wallet showing Bitcoin on its screen",
+    "cover": "Ledger flaw exposed 1,211 bitcoin",
+    "sub": "Update the app, then move the funds",
+    "title": "Ledger confirms Taproot flaw exposed 1,211 Bitcoin to key theft",
+    "sum": "Ledger confirmed on Friday that older versions of its Bitcoin app could leak the private key of a heavily used Taproot address, and told affected users to update to version 2.6.0 and move their funds immediately. Galaxy Research counted about 52,000 Taproot addresses holding 1,211 bitcoin that had signed enough transactions to be exposed.",
+    "lede": "Ledger confirmed on Friday that older versions of its Bitcoin app could leak the private key of a heavily used Taproot address, and told affected users to update the app and move their funds immediately. Galaxy Research counted about 52,000 Taproot addresses holding 1,211 bitcoin — 0.006% of all bitcoin — that had signed enough transactions to be exposed, and found 22 addresses emptied between December 1 and 10.",
+    "body": [
+      "## A small bias in the randomness turned signatures into a key",
+      "Taproot transactions use Schnorr signatures, defined in BIP-340, and every signature needs a one-time secret value called a nonce. Ledger traced the flaw to a randomness API in its software development kit, the shared code its apps call when they sign: the API converted the output of the chip's hardware random-number generator into nonce-sized numbers, and the numbers were not spread evenly. With enough signatures from the same key, an attacker could work backward to the private key, Galaxy Research said, adding that the problem is “almost certainly specific to Ledger's Bitcoin app, not a flaw in Taproot or in Bitcoin itself.” The fix was in Bitcoin app version 2.6.0, released on November 12, which changed how the app generates nonces to the method Taproot's own specification recommends. Ledger described the update as general security hardening rather than a response to any exploit, and said version 2.6.0 “also closed this avenue.”",
+      "## Only Taproot accounts that sent bitcoin are at risk",
+      "The exposure is narrow. Only Taproot accounts — addresses starting with “bc1p” — that sent bitcoin using a Bitcoin app older than 2.6.0 are at risk, Ledger said. Taproot addresses that only received funds are not affected, and neither are Native SegWit, nested SegWit or legacy addresses. Recovery phrases are not affected, Ledger said, and no other signer has been implicated. The order matters: update the Bitcoin app to 2.6.0 first, then move the funds — ideally to a new recovery phrase generated on the updated device, and at minimum to a different account or a Native SegWit address. Ledger said the next address in the same Taproot account is not enough, because signatures already made with vulnerable versions remain on the blockchain. Robert Clarke, co-founder of Satflow, who raised the alarm on December 10 after helping victims whose Taproot addresses were emptied, said: “In each case only the Taproot address was taken. Balances on other addresses from the same seed phrase were left untouched.”",
+      "## The same weakness reached seven more apps",
+      "Ledger said on December 11 that its investigation was complete and the same weakness in its shared SDK affected seven more device apps: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar. The counts of what was taken vary by counter and window: Galaxy Research counted 22 addresses emptied between December 1 and 10, together about 1.1 bitcoin, and noted the data does not show who emptied them, while Ledger cited about 1 bitcoin in transactions consistent with potential exploitation. Ledger said on December 13 it is reviewing loss reports case by case through its support channels, but it has announced no compensation policy. Ledger has not said when it first knew of the flaw, and its full technical report has not yet been published.",
+      "The advisory came about 11 hours after Clarke's warning, and the fix had been shipping for a month — version 2.6.0 was released on November 12 without any mention of the Taproot vulnerability in its changelog."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Ledger",
+      "Security"
+    ],
+    "sources": [
+      [
+        "Decrypt",
+        "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+      ],
+      [
+        "Cointelegraph",
+        "https://www.tradingview.com/news/cointelegraph:addc3d8b0094b:0-ledger-says-bitcoin-taproot-flaw-was-patched-in-november/"
+      ],
+      [
+        "The Threshold",
+        "https://thethreshold.media/blog/ledger-taproot-flaw-who-is-at-risk-what-to-do-2026"
+      ]
+    ],
+    "zh": {
+      "title": "Ledger 證實 Taproot 簽名瑕疵，1,211 枚比特幣面臨私鑰外洩風險",
+      "sum": "Ledger 週五證實，舊版比特幣應用程式可能外洩常用 Taproot 地址的私鑰，並要求受影響用戶立即更新至 2.6.0 版並轉移資金。Galaxy Research 統計約 52,000 個 Taproot 地址、共 1,211 枚比特幣簽署次數已達暴露門檻。",
+      "lede": "Ledger 週五證實，舊版比特幣應用程式可能外洩常用 Taproot 地址的私鑰，並要求受影響用戶立即更新應用程式並轉移資金。Galaxy Research 統計，約 52,000 個 Taproot 地址、共 1,211 枚比特幣簽署次數已達暴露門檻，占全部比特幣的 0.006%；12 月 1 日至 10 日間已有 22 個地址被清空。",
+      "body": [
+        "## 隨機數的小偏差，讓簽名變成鑰匙",
+        "Taproot 交易使用 BIP-340 定義的 Schnorr 簽名，每次簽名都需要一個一次性秘密值，稱為 nonce。Ledger 追查發現，問題出在軟體開發套件中的隨機數 API——各應用程式簽名時共用的程式碼：該 API 將晶片硬體隨機數產生器的輸出轉換為 nonce 大小的數字時，分布並不均勻。Galaxy Research 表示，同一把鑰匙累積足夠多次簽名後，攻擊者就能反推私鑰，並稱問題「幾乎可以肯定只出在 Ledger 的比特幣應用程式，而非 Taproot 或比特幣本身」。修復已包含在 11 月 12 日發布的比特幣應用程式 2.6.0 版，該版本改用 Taproot 規格建議的方式產生 nonce。Ledger 稱這次更新屬於一般安全強化，而非針對任何漏洞的回應，並表示 2.6.0 版「也封閉了這條利用途徑」。",
+        "## 只有發送過比特幣的 Taproot 帳戶有風險",
+        "暴露範圍很窄。Ledger 表示，只有使用 2.6.0 以前版本發送過比特幣的 Taproot 帳戶（地址以 bc1p 開頭）有風險；僅接收過資金的 Taproot 地址不受影響，Native SegWit、巢狀 SegWit 與舊式地址也不受影響。助記詞不受影響，Ledger 表示也沒有其他簽名器被牽連。順序很重要：先將比特幣應用程式更新至 2.6.0，再轉移資金——最好轉到在更新後裝置上產生的新助記詞，至少也要轉到不同帳戶或 Native SegWit 地址。Ledger 表示，同一 Taproot 帳戶內的下一個地址並不夠安全，因為舊版本簽名早已記錄在區塊鏈上。Satflow 共同創辦人 Robert Clarke 於 12 月 10 日協助受害者後發出警告，他說：「每起案例都只有 Taproot 地址被清空，同一助記詞下其他地址的餘額都完好無損。」",
+        "## 同一個弱點波及另外七款應用程式",
+        "Ledger 於 12 月 11 日表示調查已完成，共用 SDK 的同一個弱點還影響另外七款裝置應用程式：Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi 與 Solar。被盜金額因統計口徑與時間窗而異：Galaxy Research 統計 12 月 1 日至 10 日間 22 個地址被清空，共約 1.1 枚比特幣，並指出數據無法顯示是誰清空的；Ledger 則稱約 1 枚比特幣的交易符合潛在利用特徵。Ledger 於 12 月 13 日表示正逐案審查損失通報，但尚未公布任何賠償政策。Ledger 未說明何時首次得知此瑕疵，完整技術報告也尚未發布。",
+        "Ledger 的公告距 Clarke 發出警告約 11 小時，而修復早已推出一個月——2.6.0 版於 11 月 12 日發布，更新日誌中完全未提及 Taproot 漏洞。"
+      ]
+    }
+  },
+  {
+    "id": "boj-set-to-raise-rates-to-1-5-percent-highest-since-1995",
+    "cat": "Macro",
+    "date": "Dec 14, 2026",
+    "time": "11:48",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/boj-set-to-raise-rates-to-1-5-percent-highest-since-1995.svg",
+    "alt": "The Bank of Japan headquarters building in Tokyo",
+    "cover": "Japan set to hike again",
+    "sub": "Highest policy rate since 1995",
+    "title": "Bank of Japan set to lift rates to 1.5%, highest since 1995",
+    "sum": "The Bank of Japan is set to raise its policy rate 25 basis points to 1.5% at its December 17–18 meeting — its third hike of 2026 and the highest rate since 1995. Wholesale prices rose 7.7% in November, and the yen has slid past 161 per dollar.",
+    "lede": "The Bank of Japan is set to raise its policy rate by 25 basis points to 1.5% at its December 17–18 meeting, its third increase this year and the highest Japanese policy rate since 1995. Wholesale prices rose 7.7% in November, and the yen has slid past 161 per dollar, prompting Finance Minister Satsuki Katayama to warn on December 11 that Tokyo will take “decisive action” in currency markets “without hesitation” if needed.",
+    "body": [
+      "## Three hikes in one year, the first since 1989",
+      "The central bank has already raised rates in June and September 2026, and a third increase in a single year would be the first since 1989, in the bubble-economy era, according to the Yomiuri Shimbun. The Nikkei reported on December 10 that the bank plans to keep raising rates in 2027, amid concern that a weaker yen could fuel inflation. At its October meeting the bank concluded that underlying inflation had reached its 2% target. The final decision will be made after assessing how exchange-rate fluctuations affect price trends, and a widening gap between US and Japanese rates — after the Federal Reserve raised its own rate on December 9 — could push the yen down further.",
+      "## Producer prices are passing through to consumers",
+      "Japan's corporate goods price index rose 7.7% year on year in November, the freshest hard number in the story, released on December 10, and the index has risen more than 6% every month since May. Governor Kazuo Ueda said in a speech in Nagoya in November: “Upward price pressure in corporate transactions is clearly being passed on to consumer prices.” The pressure is broadening: food makers plan to raise prices on 4,144 items by April 2027, four times the number for all of 2026, according to Teikoku Databank, and ocean freight costs jumped 120% year on year in October, central bank data showed. Sources told Reuters the bank sees rising inflation risks for 2027 but little chance of a wage-price spiral.",
+      "## The yen, and what comes next",
+      "The yen touched 161.70 per dollar on December 11, its weakest in more than four months, briefly strengthening to 161.39 after officials spoke, then weakening again. Katayama said: “We won't hesitate to take decisive action whenever necessary.” Chief currency official Atsushi Mimura added that “excessive moves will naturally be corrected.” Many market players see the rate rising to 1.75% or 2.0% by next June before the bank pauses, sources told Reuters. Katayama discussed foreign exchange with US Treasury Secretary Scott Bessent on December 3, and the two agreed to maintain close coordination.",
+      "Japan last intervened in currency markets over three consecutive trading days starting July 30, when the yen was near 164 per dollar."
+    ],
+    "tags": [
+      "Japan",
+      "Interest Rates",
+      "Yen"
+    ],
+    "sources": [
+      [
+        "Nikkei Asia",
+        "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027"
+      ],
+      [
+        "The Japan News / Yomiuri",
+        "https://japannews.yomiuri.co.jp/business/economy/20261211-363597/"
+      ],
+      [
+        "CNA / Reuters",
+        "https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376"
+      ]
+    ],
+    "zh": {
+      "title": "日本央行料升息至 1.5%，創 1995 年以來最高",
+      "sum": "日本央行料於 12 月 17–18 日會議升息 25 個基點至 1.5%，為 2026 年第三次升息、1995 年以來最高利率。11 月批發物價年增 7.7%，日圓已跌破 161 兌一美元。",
+      "lede": "日本央行料於 12 月 17–18 日會議升息 25 個基點至 1.5%，為 2026 年第三次升息，也是 1995 年以來最高的日本政策利率。11 月批發物價年增 7.7%，日圓已跌破 161 兌一美元，財務大臣片山皋月 12 月 11 日警告，東京必要時將「毫不猶豫」對匯市採取「果斷行動」。",
+      "body": [
+        "## 一年升息三次，為 1989 年以來首見",
+        "日本央行已於 2026 年 6 月與 9 月升息；《讀賣新聞》指出，一年內第三次升息將是泡沫經濟時代的 1989 年以來首見。《日經新聞》12 月 10 日報導，央行計畫 2027 年繼續升息，因為擔心日圓走弱會推高通膨。央行在 10 月會議上認定，核心通膨已達到 2% 目標。最終決定將在評估匯率波動對物價趨勢的影響後作出；而美國聯準會 12 月 9 日升息後，美日利差擴大，可能進一步壓低日圓。",
+        "## 生產者物價正傳導至消費者物價",
+        "日本 11 月企業物價指數年增 7.7%，是本篇最新的硬數據，於 12 月 10 日發布；該指數自 5 月以來每月漲幅都超過 6%。總裁植田和男 11 月在名古屋演講時說：「企業交易中的上行物價壓力，顯然正在傳導至消費者物價。」壓力正在擴大：據帝國數據銀行統計，食品廠商計畫在 2027 年 4 月前調漲 4,144 項商品價格，是 2026 年全年的四倍；央行數據顯示，10 月海運費用年增 120%。知情人士向路透表示，央行認為 2027 年通膨風險上升，但出現薪資物價螺旋的可能性不大。",
+        "## 日圓，以及接下來的走勢",
+        "日圓 12 月 11 日觸及 161.70 兌一美元，為四個多月來最弱；官員發言後一度回升至 161.39，隨後再度走弱。片山皋月說：「只要有必要，我們將毫不猶豫採取果斷行動。」財務省財務官三村淳補充：「過度波動自然會得到修正。」知情人士向路透表示，許多市場人士預期利率在明年 6 月前升至 1.75% 或 2.0%，之後央行才會暫停。片山皋月 12 月 3 日曾與美國財長貝森特討論匯率，雙方同意保持密切協調。",
+        "日本上一次干預匯市是在 7 月 30 日起連續三個交易日，當時日圓接近 164 兌一美元。"
+      ]
+    }
   }
 ]
