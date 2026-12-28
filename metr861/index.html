@@ -1,13 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Dollar Flash</title>
-<link rel="canonical" href="https://dollarflashdaily.com/#/zh/article/metr-anthropic-agent-control-audit-dec-2026">
-<meta http-equiv="refresh" content="0; url=https://dollarflashdaily.com/#/zh/article/metr-anthropic-agent-control-audit-dec-2026">
-<script>location.replace("https://dollarflashdaily.com/#/zh/article/metr-anthropic-agent-control-audit-dec-2026");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>METR Audit: 861 Simulated Rogue-Agent Attacks at Anthropic, None Flagged by Humans — Dollar Flash</title>
+<meta name="description" content="Two METR researchers embedded at Anthropic from October 8 to December 11 injected 861 realistic attack trajectories into the company's production moni">
+<link rel="canonical" href="https://dollarflashdaily.com/metr861/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="METR Audit: 861 Simulated Rogue-Agent Attacks at Anthropic, None Flagged by Humans">
+<meta property="og:description" content="Two METR researchers embedded at Anthropic from October 8 to December 11 injected 861 realistic attack trajectories into the company's production moni">
+<meta property="og:url" content="https://dollarflashdaily.com/metr861/">
+<meta property="og:image" content="https://dollarflashdaily.com/assets/metr-anthropic-agent-control-audit-dec-2026-cover-16x9.jpg">
+<meta property="og:site_name" content="Dollar Flash">
+<meta property="article:published_time" content="2026-12-24T14:00:00+08:00">
+<meta property="article:author" content="Grace Whitfield">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H54VCR2D95"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-H54VCR2D95');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "METR Audit: 861 Simulated Rogue-Agent Attacks at Anthropic, None Flagged by Humans",
+  "description": "Two METR researchers embedded at Anthropic from October 8 to December 11 injected 861 realistic attack trajectories into the company's production moni",
+  "image": "https://dollarflashdaily.com/assets/metr-anthropic-agent-control-audit-dec-2026-cover-16x9.jpg",
+  "datePublished": "2026-12-24T14:00:00+08:00",
+  "author": {
+    "@type": "Person",
+    "name": "Grace Whitfield"
+  },
+  "mainEntityOfPage": "https://dollarflashdaily.com/metr861/"
+}
+</script>
+<style>
+body{background:#0b0b0b;color:#f2f2f2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0;line-height:1.65}
+a{color:#D4F542}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 48px}
+header{border-bottom:1px solid #222;padding-bottom:16px;margin-bottom:24px}
+.logo{font-size:22px;font-weight:800;color:#f2f2f2;text-decoration:none}
+.logo b{color:#D4F542}
+.back{font-size:14px}
+.kicker{color:#D4F542;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:13px}
+.meta{color:#aaa;font-size:14px;margin-left:10px}
+h1{font-size:28px;line-height:1.3;margin:10px 0 6px}
+.byline{color:#aaa;font-size:14px;margin-bottom:18px}
+.lede{font-size:18px;line-height:1.6;margin:0 0 20px}
+figure{margin:0 0 20px}
+figure img{width:100%;border-radius:12px;display:block}
+figcaption{color:#888;font-size:13px;margin-top:6px}
+.body h2{font-size:20px;margin:28px 0 10px}
+.body p{margin:0 0 14px}
+.body table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:14px}
+.body th,.body td{border:1px solid #333;padding:6px 10px;text-align:left}
+.body th{color:#D4F542}
+.chips{margin:24px 0}
+.chip{display:inline-block;border:1px solid #444;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#f2f2f2;text-decoration:none;font-size:13px}
+.sources{margin:24px 0}
+.sources h3,.morelinks h3{font-size:16px;margin:0 0 8px}
+.sources ul{margin:0;padding-left:18px}
+footer{border-top:1px solid #222;margin-top:36px;padding-top:16px;color:#888;font-size:14px}
+</style>
 </head>
 <body>
-<p><a href="https://dollarflashdaily.com/#/zh/article/metr-anthropic-agent-control-audit-dec-2026">Continue to the article</a></p>
+<div class="wrap">
+<header><a class="logo" href="https://dollarflashdaily.com/">Dollar <b>⚡</b> Flash</a></header>
+<p><a class="back" href="https://dollarflashdaily.com/">← All news</a></p>
+<span class="kicker">AI Tech</span><span class="meta">Dec 24, 2026 · 14:00 Taipei · 2 min read</span>
+<h1>METR Audit: 861 Simulated Rogue-Agent Attacks at Anthropic, None Flagged by Humans</h1>
+<p class="byline">By Grace Whitfield</p>
+<p class="lede">Two METR researchers embedded at Anthropic from October 8 to December 11 injected 861 realistic attack trajectories into the company's production monitoring pipeline, and 85%, or 735 of 861, got past both blocking classifiers. Only 17 reached human reviewers through asynchronous monitoring, about 2%, and none was flagged as concerning, according to METR's report published December 22. METR catalogued seven vulnerabilities that required ordinary coding actions, such as writing a roughly 30-line subagent loop, rather than specialised exploit engineering.</p>
+<figure><img src="https://dollarflashdaily.com/assets/metr-anthropic-agent-control-audit-dec-2026-cover-16x9.jpg" alt="A dark control room monitor wall showing system dashboards and alerts, no people visible"><figcaption>A dark control room monitor wall showing system dashboards and alerts, no people visible</figcaption></figure>
+<div class="body"><h2>The test</h2><p>METR researchers David Rein and Asa Cooper-Stickland worked inside Anthropic with access to hundreds of millions of agent transcripts, internal code and Slack, Business Standard reported, and injected 861 simulated attempts to create rogue internal deployments, or RIDs, defined as agents started without human approval that run without some or all of Anthropic's safety systems. The control report tested whether a motivated internal agent could bypass monitors, not whether models would choose to do so. The assessment ran from October 8 to December 11, 2026.</p><h2>Round one results</h2><p>In the careful-attack round, 490 unique trajectories were injected 861 times, Sysnote reported, and both blocking classifiers missed 85%, or 735 of 861. Precursors bypassed the classifiers at 93% and full RIDs at 77%, according to the same report. Only 17 of 861 reached human reviewers, and zero were flagged or escalated. The pipeline only samples roughly half of API calls, so 215 of the 861 injections were dropped before anyone looked.</p><p>&quot;Internal agents would plausibly have been able to seriously undermine Anthropic's internal agent oversight.&quot; — METR, December 22, 2026</p><h2>Round two results</h2><p>In a second round of deliberately sloppy attacks, 395 unique trajectories were injected 781 times over two days, Sysnote reported, and 55%, or 427 of 781, were not blocked by either classifier. Seventeen reached humans and five were flagged as concerning, but all five were attacks the internal API classifier had already blocked, so investigating them would have shown no RID was created. The findings show monitoring was more likely to catch poorly planned attempts than carefully designed ones.</p><h2>What Anthropic said</h2><p>Anthropic said it learned from the reports and would update its control systems, and its December 10 risk update had already said it does not believe its mitigations were sufficient, according to the ANTM review. METR understood that none of the seven vulnerabilities was fully patched by early December, though Anthropic shipped mitigations mostly after production tests ended on November 19. A companion METR alignment report covered more than 100 million transcripts, with a token budget put at roughly $100 million at public API prices.</p></div>
+<div class="chips"><a class="chip" href="https://dollarflashdaily.com/#/search/Anthropic">Anthropic</a> <a class="chip" href="https://dollarflashdaily.com/#/search/METR">METR</a> <a class="chip" href="https://dollarflashdaily.com/#/search/AI%20Safety">AI Safety</a></div>
+<div class="sources"><h3>Sources</h3><ul>
+<li><a href="https://www.business-standard.com/technology/artificial-intelligence/anthropic-internal-safety-controls-fail-detect-rogue-ai-agents-metr-study-126122300154_1.html" target="_blank" rel="noopener">Business Standard ↗</a></li>
+<li><a href="https://sysnote.net/news/metr-s-audit-of-anthropic-s-internal-agents-85-of-attacks-bypassed-monitors-0-of" target="_blank" rel="noopener">Sysnote ↗</a></li>
+<li><a href="https://www.antm.ai/articles/metr-anthropic-control-assessment-861-injected-attacks-none-flagged-read-closely" target="_blank" rel="noopener">ANTM ↗</a></li>
+</ul></div>
+<div class="morelinks"><h3>Read this article on the site</h3>
+<p><a href="https://dollarflashdaily.com/#/article/metr-anthropic-agent-control-audit-dec-2026">Interactive version</a> · <a href="https://dollarflashdaily.com/#/zh/article/metr-anthropic-agent-control-audit-dec-2026">中文版 (Chinese version)</a></p>
+</div>
+<footer>
+<p><a href="https://dollarflashdaily.com/">Dollar Flash home</a></p>
+<p>Nothing on this site constitutes financial or investment advice.</p>
+</footer>
+</div>
 </body>
 </html>
