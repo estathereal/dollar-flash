@@ -182,24 +182,7 @@ section.cat{border-top:1px solid var(--line);margin-top:44px;padding-top:30px}
 .rowitem h3{margin:6px 0 6px;font-size:20px;line-height:1.35}
 .rowitem p{margin:0;color:var(--muted);line-height:1.55;font-size:15px}
 .rowitem:hover h3{color:var(--lime)}
-.avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;display:block;flex:none}
-.authorhead{display:flex;gap:22px;align-items:center;padding:38px 0 4px}
-.authorhead h1{margin:0 0 6px;font-size:34px;display:flex;align-items:center;gap:4px}
-.authorhead h1 .bolt{width:13px;height:42px}
-.authorhead p{margin:0;color:var(--muted)}
 .article .byline.authorline{margin:-4px 0 16px}
-.authorshead{font-size:15px;margin:34px 0 6px;display:flex;align-items:center;gap:8px}
-.authorshead::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lime)}
-.authors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;margin:6px 0 14px}
-.authoritem{display:flex;gap:12px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);min-width:0}
-.initials{width:38px;height:38px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);color:var(--lime);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}
-.authorname{font-weight:700;line-height:1.35;padding-top:9px}
-.authorcount{color:var(--muted);font-size:12.5px;margin-top:2px}
-.authoritem .astory{display:block;color:var(--muted);font-size:13px;line-height:1.45;margin-top:6px}
-.authoritem .astory:hover{color:var(--lime)}
-@media(max-width:1020px){.authors{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:600px){.authors{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.authorname{font-size:14.5px}}
-.authorshead,.authors{display:none!important}
 .empty{color:var(--muted);padding:40px 0;font-size:16px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--muted);font-size:13.5px;display:flex;gap:20px;flex-wrap:wrap}
 footer b{color:var(--text)}
@@ -288,9 +271,9 @@ footer .bolt{width:6px;height:19px}footer a:hover{color:var(--lime)}
 <script>
 var CATS=["AI Tech","Crypto","Macro","US Stocks","Forecasts"];
 /* Rotating author bylines: new articles carry author:"<name>" with the
-   next name from this roster, in order. Articles without an author
-   field keep the Dollar Flash byline, unchanged. */
-var AUTHORS=["Ethan Cole","Maya Bennett","Jordan Hayes","Sofia Ramirez","Noah Patterson","Grace Whitfield","Caleb Morrison","Ava Sullivan","Dylan Foster","Rachel Kim"];
+   next name from the rotation (hidden_files/author-rotation.json), in
+   order. Articles without an author field keep the Dollar Flash
+   byline, unchanged. */
 var ARTICLES=[
 {"id": "cardano-dijkstra-hard-fork-preview-dec-28", "cat": "Crypto", "date": "Dec 28, 2026", "time": "14:00", "author": "Sofia Ramirez", "read": "2 min read", img:"assets/cardano-dijkstra-hard-fork-preview-dec-28.svg", "alt": "Close-up photograph of a computer monitor showing lines of blockchain code and a network diagram on a dark screen, no people visible", "cover": "DIJKSTRA GOES LIVE", "sub": "Cardano's biggest consensus change since Shelley hits the testnet", "code": "adadijkstra", "title": "Cardano's Dijkstra hard fork goes live on Preview as ADA trades near $0.123", "sum": "Cardano's Preview test network switched to protocol version 12 on December 28, the first live step of the Dijkstra hard fork. Developers patched a 1.5% stake-pool fee error hours before the switch, and the first Linear Leios block is expected on December 31. ADA traded near $0.123, down about 2.4% in 24 hours.", "lede": "Cardano's Preview test network switched to protocol version 12 at 00:00 UTC on December 28, the first live step of the Dijkstra hard fork, the network's next major upgrade. The switch followed ratification of the hard fork initiation action on December 27, and it opens live testing of Ouroboros Linear Leios, the scaling upgrade at the heart of Dijkstra. ADA traded near $0.123 on December 28, down about 2.4% over 24 hours.", "body": ["## A last-minute fee fix before the switch", "Cardano developers released cardano-node 12.0.1 on December 26, a maintenance pre-release that corrected the minimum stake pool margin in the Dijkstra genesis files from 1.5% back to zero, after Japanese stake pool operator SIPO caught the error. The fix applied to the Preview, Preprod and mainnet genesis files, and Intersect urged Preview operators to upgrade before the December 28 switch to stay in sync. The release notes, published December 26, state that Preview was expected to hard fork to Dijkstra at 00:00 UTC on December 28.", "## Leios testing starts with a 75% stake threshold", "Stake pool operators can register Leios voting keys from December 28, and Intersect expects the first certified Linear Leios block on Preview on December 31, which requires votes representing at least 75% of active stake. Leios is the headline feature of Dijkstra, and Input Output's October roadmap said it should initially lift transaction capacity to three to five times its current level. Blink Labs completed all 34 issues on its Dingo milestone for Dijkstra and Leios on December 26, five days ahead of schedule, though five mainnet-readiness tasks remain, including an independent security audit.", "## Governance votes still trail the upgrade", "The CAP-12 constitutional amendment, which sets limits for 15 Dijkstra-era parameters, was submitted on December 22, and DRep support stood at 32.24% on December 26, short of the 75% of active DRep voting power plus five of seven Constitutional Committee votes required for approval, with voting closing on January 24, 2027. A separate proposal for a 520 million ADA treasury spending ceiling for 2027 had 13.2% DRep support on December 27, with voting closing on January 9, 2027. EMURGO and Yoroi deregistered as DReps on December 21, removing about 553.6 million ADA of delegated voting power.", "## Price drifts lower in thin holiday trading", "ADA traded at $0.1233 on December 28, down 2.41% over 24 hours and 5.62% over seven days, with a market capitalisation of $4.64 billion, according to CoinStats. Futures data showed $538,580 in ADA liquidations over 24 hours across Binance, Bybit and OKX, with 96.6% from long positions, while open interest held near $267.8 million. No mainnet date for Dijkstra has been set, and Intersect's target is the first quarter of 2027.", "\"the biggest consensus-level change to the Cardano blockchain since the Shelley era\" — Intersect, 2026 Year in Review, December 7, 2026"], "tags": ["Cardano", "Dijkstra", "Leios"], "sources": [["CoinStats", "https://coinstats.app/ai/a/latest-news-for-cardano"], ["Daily on Cardano", "https://www.dailyoncardano.com/read/v-ZGadfjrXkS0"], ["VerkleTree", "https://verkletree.com/news/cardano-node-12-0-1-preview-dijkstra-hard-fork/"]]},
 {"id": "chainlink-year-end-recap-16-billion-ccip", "cat": "Crypto", "date": "Dec 28, 2026", "time": "14:00", "author": "Noah Patterson", "read": "2 min read", img:"assets/chainlink-year-end-recap-16-billion-ccip.svg", "alt": "Photograph of rows of server racks with blinking lights in a data centre, no people visible", "cover": "SIXTEEN BILLION ON CHAINLINK RAILS", "sub": "Institutions arrive as the Reserve buys a fraction of new supply", "code": "link16b", "title": "Chainlink says $16 billion moved onto its CCIP rails in 2026 as LINK trades near $7.90", "sum": "Chainlink's December 27 year-end recap said more than $16 billion in value migrated onto its CCIP cross-chain rails in 2026, alongside a US digital-commodity label, two ETFs, Schwab and Fidelity listings and CME futures for LINK. The same recap's reserve figures show buybacks far smaller than token releases: $58.5 million spent acquiring 6.07 million LINK against about 70 million tokens released. LINK traded near $7.90 on December 27.", "lede": "More than $16 billion in value migrated onto Chainlink's CCIP cross-chain rails during 2026, and LINK ended the year with a US digital-commodity label, two exchange-listed funds, listings at Charles Schwab and Fidelity, and regulated futures at CME Group. LINK traded around $7.86 to $7.93 on December 27, up slightly on the day but down about 18% over 30 days.", "body": ["## A commodity label and three routes into LINK", "US regulators at the SEC and CFTC identified LINK as a digital commodity in 2026, according to Chainlink, in a joint interpretive release dated March 17, 2026. The Grayscale Chainlink Trust ETF, ticker GLNK, began trading on NYSE Arca on December 2, 2025, and the Bitwise Chainlink ETF, ticker CLNK, followed on the same exchange on January 14, 2026, according to Crypto Briefing's report of the recap. Charles Schwab, which manages more than $13 trillion in client assets, opened LINK trading through Schwab Crypto accounts, and Fidelity, with more than $7.9 trillion under management, added the token to Fidelity Crypto. CME Group launched LINK futures and Micro LINK futures on February 9, 2026.", "## Sixteen billion dollars of bridges retired", "Chainlink reports $37 trillion in value enabled through its technology and more than $16 billion migrated onto its CCIP rails during 2026 as projects retired older bridges. BitGo moved more than $7.7 billion in Wrapped Bitcoin to CCIP, Aave V4 launched with Chainlink as its exclusive oracle, and Polymarket named Chainlink its official oracle for high-speed markets, according to Crypto Bulletin's account of the recap. Tokenised assets need data feeds and safe bridges, and the figures show Chainlink winning a real share of that plumbing work.", "## Reserve buying trails releases by a wide margin", "Chainlink's Reserve, which converts eligible service revenue into LINK through payment abstraction, received another 142,067 LINK on December 24, after 151,576 LINK on December 17. Alea Research counted $58.5 million spent acquiring 6.07 million LINK over the year through December 12, while roughly 70 million previously allocated tokens were released over the same stretch. At the December 12 reference price of $7.13, those released tokens had a notional value of about $499.1 million, about 8.5 times what the Reserve spent buying, so reserve purchases equalled about 8.7% of releases.", "## Adoption and supply tell two stories at once", "The network is more embedded in institutional finance than a year ago, with ETFs, brokerages, regulated futures and tokenised-asset bridges all in place, while the token faces a release schedule that dwarfs the buyback meant to absorb it. LINK's market capitalisation stood at about $6.05 billion on December 27, and the token was down 0.48% over seven days. The next checkpoint is flow: monthly creations and redemptions in GLNK and CLNK, alongside open interest in CME's LINK contracts, will show whether the designation converts into durable institutional positions.", "\"a landmark year\" — Chainlink, X post, December 27, 2026"], "tags": ["Chainlink", "LINK", "CCIP"], "sources": [["Crypto Briefing", "https://cryptobriefing.com/chainlink-link-etfs-brokerages-futures-access/"], ["Crypto Bulletin", "https://cryptobulletin.info/chainlink-reserve-607-million-link-70-million-releases-dec-28/"], ["Mempool Brief", "https://mempoolbrief.com/articles/sec-cftc-commodity-tag-for-link-lands-with-schwab-fidelity"]]},
@@ -3269,7 +3252,7 @@ var ZH={
 var CAT_ZH={"AI Tech":"AI 科技","Crypto":"加密貨幣","Macro":"宏觀","US Stocks":"美股","Forecasts":"市場預測"};
 var TAG_ZH={"Persian Gulf":"波斯灣","Shipping":"航運","Humanoid Robots":"人形機器人","AI Infrastructure":"AI 基礎設施","Small Caps":"小型股","Standard Chartered":"渣打銀行","Wynn Resorts":"永利度假村","2027 Picks":"2027 年首選","Smart Glasses":"智慧眼鏡","ETF Flows":"ETF 資金流","Options Expiry":"期權到期","Privacy Coins":"隱私幣","Short Liquidations":"空頭清算","Jobs":"就業","Labor Market":"勞動市場","Chip Exports":"晶片出口","Trade":"貿易","Nasdaq-100":"納斯達克 100","AI Stocks":"AI 股","2027 Forecast":"2027 年預測","Open Weights":"開源權重","Tencent":"騰訊","Privacy":"隱私","Import Prices":"進口物價","BLS":"美國勞工統計局","Capital Goods":"資本財","Semiconductors":"半導體","AI Chips":"AI 晶片","Wells Fargo":"富國銀行","JPMorgan":"摩根大通","Banks":"銀行","Lawsuit":"訴訟","Voice AI":"語音 AI","ETF Outflows":"ETF 資金外流","Short Squeeze":"空頭回補","EU Sanctions":"歐盟制裁","Russia":"俄羅斯","Kyrgyzstan":"吉爾吉斯","ECB":"歐洲央行","Eurozone Inflation":"歐元區通膨","Christine Lagarde":"拉加德","Andrew Bailey":"貝利","Pound Sterling":"英鎊","Micron":"美光","Memory Chips":"記憶體晶片","AI Demand":"AI 需求","Citi":"花旗","Retail":"零售","Price Target":"目標價","AI Coding Agents":"AI 編碼代理","Enterprise AI":"企業 AI","Tokenization":"代幣化","Bank of England":"英國央行","Furniture":"家具","Guidance":"財測","Geothermal":"地熱","Energy":"能源","Optical":"光學網路","Biotech":"生技","Phase 2":"二期試驗","Sleep":"睡眠","TSMC":"台積電","Texas":"德州","Funding":"融資","Valuation":"估值","Crypto":"加密貨幣","Japan":"日本","Yen":"日圓","Oracle":"甲骨文","Earnings":"財報","Morgan Stanley":"摩根士丹利","AI Agents":"AI 助理","Security":"安全","Interest Rates":"利率","S&P 500":"標普 500","Stocks":"股票","Gold":"黃金","AI Models":"AI 模型","Quantum":"量子","Tokenisation":"代幣化","UK":"英國","Regulation":"監管","Stablecoins":"穩定幣","Binance":"幣安","AI Safety":"AI 安全","Cryptography":"密碼學","Agents":"智能體","China":"中國","Chips":"晶片","Export Controls":"出口管制","M&A":"併購","Federal Reserve":"聯準會","Rates":"利率","Inflation":"通膨","Australia":"澳洲","Forecast":"預測","SEC":"美國證券交易委員會","Wall Street":"華爾街","Fed":"聯準會","Trump":"川普","Bank of America":"美國銀行","Fidelity":"富達","BlackRock":"貝萊德","Bitcoin":"比特幣","Bitcoin ETF":"比特幣 ETF","Ethereum":"以太幣","Oil":"原油","Strait of Hormuz":"荷姆茲海峽","Bank of Japan":"日本央行","Dollar":"美元","AI chips":"AI 晶片","Steel":"鋼鐵","Advanced packaging":"先進封裝","Robotics":"機器人","Apple":"蘋果","Citigroup":"花旗","Goldman Sachs":"高盛"};
 var T={
- en:{author:"Author",authors:"Authors",storyCount:function(n){return n+(n===1?" story":" stories")},latest:"Latest",stories:"stories",more:function(c){return "More "+c+" →"},by:"By",
+ en:{latest:"Latest",stories:"stories",more:function(c){return "More "+c+" →"},by:"By",
   search:"Search",searchAria:"Search news",results:function(n,q){return n+" result"+(n===1?"":"s")+" for “"+q+"”"},
   noResults:"No stories match. Try Bitcoin, Fed, Nvidia or Ethereum.",allNews:"← All news",sources:"Sources",
   square:"Binance Square version",squareNote:"Copy the short English post, download the 16:9 cover (1200×675) — the same image shown on this site — then publish it on Binance Square.",
@@ -3280,7 +3263,7 @@ var T={
   justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow",about:"About",cards:"Promo Codes",cardsFull:"Promo Codes",
   disclaimer:"Dollar Flash publishes news summaries for informational purposes only. Nothing on this site constitutes financial or investment advice. Always do your own research before making any investment decision.",
   aboutBody:["Dollar Flash is a daily news site covering crypto, macroeconomics, US stocks, market forecasts and AI tech in short flashes — five stories a day, numbers first, no filler.","Every article is a summary synthesized from public reporting, with sources listed at the bottom of each article."]},
- zh:{author:"作者",authors:"作者",storyCount:function(n){return n+" 則新聞"},latest:"最新",stories:"則新聞",more:function(c){return "更多"+c+" →"},by:"作者",
+ zh:{latest:"最新",stories:"則新聞",more:function(c){return "更多"+c+" →"},by:"作者",
   search:"搜尋",searchAria:"搜尋新聞",results:function(n,q){return "「"+q+"」共有 "+n+" 則結果"},
   noResults:"沒有符合的新聞。試試比特幣、聯準會、Nvidia 或以太幣。",allNews:"← 全部新聞",sources:"來源",
   square:"幣安 Square 版",squareNote:"複製英文短文、下載 16:9 封面圖（1200×675，與網站顯示的是同一張），再發布到幣安 Square。貼文維持英文。",
@@ -3345,7 +3328,6 @@ function base(){return lang==='zh'?'#/zh':'#'}
 function homeHref(){return lang==='zh'?'#/zh':'#/'}
 function catHref(c){return base()+'/cat/'+encodeURIComponent(c)}
 function articleHref(id){return base()+'/article/'+id}
-function authorHref(){return base()+'/author'}
 function aboutHref(){return base()+'/about'}
 function cardsHref(){return base()+'/cards'}
 function searchHref(q){return base()+'/search/'+encodeURIComponent(q)}
@@ -3394,11 +3376,9 @@ function chrome(activeCat){
  document.getElementById('nav').innerHTML=CATS.map(function(c){
    return '<a data-cat="'+esc(c)+'" href="'+catHref(c)+'"'+(c===activeCat?' class="on"':'')+'>'+esc(catName(c))+'</a>'}).join('')
    +'<a class="nav-cards'+(activeCat==='cards'?' on':'')+'" href="'+cardsHref()+'">'+t().cards+'</a>'
-   +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('mnav').innerHTML='<a href="'+homeHref()+'"'+(!activeCat?' class="on"':'')+'>'+t().home+'</a>'
    +CATS.map(function(c){return '<a href="'+catHref(c)+'"'+(c===activeCat?' class="on"':'')+'>'+esc(catName(c))+'</a>'}).join('')
    +'<a class="nav-cards'+(activeCat==='cards'?' on':'')+'" href="'+cardsHref()+'">'+t().cards+'</a>'
-   +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('ticker').innerHTML='<b>'+t().justIn+'</b><a class="hide" href="'+articleHref(ARTICLES[0].id)+'">'+esc(titleOf(ARTICLES[0]))+'</a><span class="sp"></span><span class="date" id="ettime">'+etNowText()+'</span>';
  if(!etTimer)etTimer=setInterval(function(){var el=document.getElementById('ettime');if(el)el.textContent=etNowText()},30000);
  document.getElementById('foot-cats').innerHTML=CATS.map(function(c){
@@ -3507,7 +3487,7 @@ function home(){
       +'<div><span class="kicker">'+esc(catName(a.cat))+'</span><span class="meta">'+dateOf(a)+' · '+readOf(a)+'</span></div>'
       +'<'+tag+' class="herotitle"><a href="'+articleHref(a.id)+'">'+esc(titleOf(a))+'</a></'+tag+'>'
       +'<p class="sum">'+esc(sumOf(a))+'</p>'
-      +'<div class="byline">'+t().by+' <a href="'+authorHref()+'">'+esc(a.author||'Dollar Flash')+'</a></div></div>'}).join('')+'</div>'
+      +'<div class="byline">'+t().by+' '+esc(a.author||'Dollar Flash')+'</div></div>'}).join('')+'</div>'
   +'<aside class="latest"><h2>'+t().latest+' <span id="slide-count">01 / 05</span></h2>'
   +slides.map(function(a,i){
      return '<a class="lat'+(i===0?' on':'')+'" href="'+articleHref(a.id)+'"><span class="c">'+esc(catName(a.cat))+'</span><span class="d">'+dateOf(a)+' '+timeOf(a)+'</span><div class="t">'+esc(titleOf(a))+'</div><div class="s">'+esc(sumOf(a))+'</div><span class="prog"><i></i></span></a>'}).join('')
@@ -3540,21 +3520,6 @@ function catView(c){
  /* the category page (via the More link) shows every story;
     only the homepage caps each topic at 9 */
  app.innerHTML='<div class="listhead"><h1>'+esc(catName(c))+'</h1><p>'+list.length+' '+t().newest+'</p></div><div class="rows">'+list.map(rowItem).join('')+'</div>';
-}
-function authorView(){
- stopSlideshow();
- chrome('');
- app.innerHTML='<div class="authorhead"><img class="avatar" src="assets/logo.svg" alt="Dollar Flash logo"><div><h1><span>Dollar</span>'+BOLT+'<span>Flash</span></h1><p>'+t().bio+'</p></div></div>'
-  +'<h2 class="authorshead">'+t().authors+'</h2><div class="authors">'
-  +AUTHORS.map(function(name){
-     var mine=ARTICLES.filter(function(a){return a.author===name});
-     var initials=name.split(' ').map(function(w){return w.charAt(0)}).join('');
-     return '<div class="authoritem"><span class="initials" aria-hidden="true">'+esc(initials)+'</span><div><div class="authorname">'+esc(name)+'</div>'
-      +(mine.length?'<div class="authorcount">'+esc(t().storyCount(mine.length))+'</div>'
-        +mine.map(function(a){return '<a class="astory" href="'+articleHref(a.id)+'">'+esc(titleOf(a))+'</a>'}).join(''):'')
-      +'</div></div>'}).join('')
-  +'</div>'
-  +'<div class="rows">'+ARTICLES.map(rowItem).join('')+'</div>';
 }
 function aboutView(){
  stopSlideshow();
@@ -3608,10 +3573,10 @@ function articleView(id){
   +'<div class="article">'
   +'<span class="kicker">'+esc(catName(a.cat))+'</span><span class="meta">'+dateOf(a)+' · '+readOf(a)+'</span>'
   +'<h1>'+esc(titleOf(a))+'</h1>'
-  +(a.author?'<div class="byline authorline">'+t().by+' <a href="'+authorHref()+'">'+esc(a.author||'Dollar Flash')+'</a></div>':'')
+  +(a.author?'<div class="byline authorline">'+t().by+' '+esc(a.author||'Dollar Flash')+'</div>':'')
   +'<p class="lede">'+esc(ledeOf(a))+'</p>'
   +cover(a,'lg')+'<p class="caption">'+esc(a.alt)+'</p>'
-  +(a.author?'':'<div class="byline">'+t().by+' <a href="'+authorHref()+'">'+esc(a.author||'Dollar Flash')+'</a></div>')
+  +(a.author?'':'<div class="byline">'+t().by+' '+esc(a.author||'Dollar Flash')+'</div>')
   +'<div class="body">'+bodyHtml(a)+'</div>'
   +'<div class="chips">'+a.tags.map(function(x){return '<a href="'+searchHref(x)+'">'+esc(tagName(x))+'</a>'}).join('')+'</div>'
   +'<div class="sources"><h3>'+t().sources+'</h3>'+a.sources.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+' ↗</a>'}).join('')+'</div>'
@@ -3749,6 +3714,12 @@ var CARDS_PAGE_HTML = `<div class="cp">
 
 <div>
 
+<section id="brokers">
+  <h2 class="sec">美股券商</h2>
+  <p class="sec-sub">股票券商的推薦連結，有獎勵的放這裡。</p>
+  <div class="ex-rows" id="broker-rows"></div>
+</section>
+
 <section id="exchanges">
   <h2 class="sec">交易所</h2>
   <div class="ex-rows" id="exchange-rows"></div>
@@ -3757,12 +3728,6 @@ var CARDS_PAGE_HTML = `<div class="cp">
 <section id="cards">
   <h2 class="sec">卡片</h2>
   <div class="ex-rows" id="card-rows"></div>
-</section>
-
-<section id="brokers">
-  <h2 class="sec">美股券商</h2>
-  <p class="sec-sub">股票券商的推薦連結，有獎勵的放這裡。</p>
-  <div class="ex-rows" id="broker-rows"></div>
 </section>
 
 <section id="nft">
@@ -3811,6 +3776,12 @@ var CARDS_PAGE_HTML_EN = `<div class="cp">
 
 <div>
 
+<section id="brokers">
+  <h2 class="sec">US Stock Brokers</h2>
+  <p class="sec-sub">Stock brokerage referral links with rewards go here.</p>
+  <div class="ex-rows" id="broker-rows"></div>
+</section>
+
 <section id="exchanges">
   <h2 class="sec">Exchanges</h2>
   <div class="ex-rows" id="exchange-rows"></div>
@@ -3819,12 +3790,6 @@ var CARDS_PAGE_HTML_EN = `<div class="cp">
 <section id="cards">
   <h2 class="sec">Cards</h2>
   <div class="ex-rows" id="card-rows"></div>
-</section>
-
-<section id="brokers">
-  <h2 class="sec">US Stock Brokers</h2>
-  <p class="sec-sub">Stock brokerage referral links with rewards go here.</p>
-  <div class="ex-rows" id="broker-rows"></div>
 </section>
 
 <section id="nft">
@@ -3979,7 +3944,6 @@ function route(hashOverride){
  document.getElementById('lang-en').classList.toggle('on',lang==='en');
  document.getElementById('lang-zh').classList.toggle('on',lang==='zh');
  if(view==='cat'&&CATS.indexOf(arg)>-1)catView(arg);
- else if(view==='author')authorView();
  else if(view==='about')aboutView();
  else if(view==='cards')cardsView();
  else if(view==='article')articleView(arg);
