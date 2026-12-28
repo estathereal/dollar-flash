@@ -3552,5 +3552,398 @@
         "Synergy Network 創辦人 Rob Marek 說：「量子恐懼是觸發點，但總體環境解釋了復甦緩慢的原因。」市場目前預期聯準會 1 月再度升息的機率很高，美元也已升至 21 個月新高。週三的 ETF 資金流數據將於收盤後公布，聯準會下次政策會議定於 1 月 26 至 27 日。"
       ]
     }
+  },
+  {
+    "id": "google-1-billion-ftc-gemini-children-settlement",
+    "cat": "AI Tech",
+    "date": "Dec 17, 2026",
+    "time": "14:00",
+    "author": "Grace Whitfield",
+    "read": "2 min read",
+    "img": "assets/google-1-billion-ftc-gemini-children-settlement.svg",
+    "alt": "A smartphone showing an AI chatbot on screen",
+    "cover": "A record price for children's privacy",
+    "sub": "Google to pay $1 billion over Gemini and under-13s",
+    "title": "Google to pay record $1 billion over Gemini reaching children under 13",
+    "sum": "Google agreed to pay a record $1 billion to settle Federal Trade Commission charges that it turned its Gemini chatbot and Gemini-powered search features on by default for children under 13 without parental consent, violating the Children's Online Privacy Protection Rule. It is the largest penalty ever obtained for a COPPA violation. Google must offer a version of Search without AI features for under-13s and delete personal information collected from children through Gemini.",
+    "lede": "Google will pay a record $1 billion to settle Federal Trade Commission charges that it turned its Gemini chatbot and Gemini-powered search features on by default for children under 13 without parental consent. The penalty is the largest ever obtained for a violation of the Children's Online Privacy Protection Rule, and the proposed order — filed December 16 in a California federal court — still needs a judge's approval.",
+    "body": [
+      "## Gemini was switched on without a real choice",
+      "The FTC alleged that Google turned its Gemini chatbot — and the Gemini-powered chatbot feature it layered into search — on by default for children under 13 without adequately notifying parents and schools or obtaining their consent, despite claiming a commitment to choice, transparency and control. The company updated its COPPA-required parental notice in April 2025, but the notice buried references to Gemini and \"generative AI\" behind \"show more\" buttons, and the only email to parents who had already created accounts never said the service would be switched on by default, the FTC said. Google had already turned Gemini off by default on parent-supervised under-13 accounts in October 2025.",
+      "## Parents decide, not companies",
+      "\"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies,\" said Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection. \"Today's historic settlement highlights the high price companies will pay when they try to take control away from parents about their children's online interactions.\" The complaint said Google ignored warnings from employees and backtracked on its own plan to offer Gemini to children only after developing a version trained for under-13s and obtaining consent.",
+      "## What Google must now do",
+      "The proposed order requires Google to provide a version of Search without AI Overviews, AI Mode or Lens for users under 13 — K-12 school administrators globally can choose it, and parents can do the same via Family Link. The Web-mode control must reach US schools within 120 days of court approval, and parents of covered child accounts within a further 90 days. Google must delete personal information collected from children through Gemini unless verified parental consent was obtained, and is barred from misrepresenting parental controls or the child-safety of its conversational AI services.",
+      "## The case followed a classroom investigation",
+      "The settlement followed a Wall Street Journal investigation into Google's Chromebook presence in US classrooms as a launchpad for its AI tools, Reuters reported. Google's own internal testing showed the version of Gemini rolled out to under-13s would let children seek information on topics such as vaping and sexual encounters, according to the complaint. The FTC vote authorising the filing was 2–0, and Google neither admits nor denies the allegations."
+    ],
+    "tags": [
+      "Google",
+      "FTC",
+      "Gemini"
+    ],
+    "sources": [
+      [
+        "FTC",
+        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+      ],
+      [
+        "Reuters",
+        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+      ],
+      [
+        "The Wall Street Journal",
+        "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92"
+      ]
+    ],
+    "zh": {
+      "title": "Google 因 Gemini 觸及 13 歲以下兒童，將支付創紀錄的 10 億美元",
+      "sum": "Google 同意支付創紀錄的 10 億美元，與聯邦貿易委員會和解；該委員會指控 Google 在未經家長同意的情況下，預設為 13 歲以下兒童開啟 Gemini 聊天機器人與 Gemini 搜尋功能，違反兒童網路隱私保護規則。這是有史以來針對違反 COPPA 的最大罰款。Google 必須為 13 歲以下用戶提供不含 AI 功能的搜尋版本，並刪除透過 Gemini 收集的兒童個人資訊。",
+      "lede": "Google 將支付創紀錄的 10 億美元，與聯邦貿易委員會和解；該委員會指控 Google 在未經家長同意的情況下，預設為 13 歲以下兒童開啟 Gemini 聊天機器人與 Gemini 搜尋功能。這是有史以來針對違反兒童網路隱私保護規則的最大罰款，擬議和解令已於 12 月 16 日提交加州聯邦法院，仍待法官批准。",
+      "body": [
+        "## Gemini 在未給家長真正選擇的情況下被開啟",
+        "聯邦貿易委員會指控，Google 在未充分通知家長與學校、未取得同意的情況下，預設為 13 歲以下兒童開啟 Gemini 聊天機器人，以及疊加在搜尋中的 Gemini 聊天功能，儘管該公司聲稱致力於選擇權、透明度與控制權。委員會表示，Google 於 2025 年 4 月更新 COPPA 規定的家長通知，但將 Gemini 與「生成式 AI」的提及藏在「顯示更多」按鈕後方，而寄給已為孩子建立帳戶的家長的唯一一封電子郵件，也從未說明該服務將預設開啟。Google 已於 2025 年 10 月在有家長監管的 13 歲以下帳戶上預設關閉 Gemini。",
+        "## 決定權在家長，不在企業",
+        "聯邦貿易委員會消費者保護局局長 Christopher Mufarrige 表示：「決定孩子何時以及如何與強大的新科技互動的，是家長，不是科技公司。」「今天這項歷史性和解凸顯了企業試圖奪走家長對孩子網路互動的控制權時，將付出的高昂代價。」訴狀指出，Google 無視員工警告，並推翻了自己原本的計畫——該計畫是在開發出專為 13 歲以下兒童訓練的版本並取得同意後，才向兒童提供 Gemini。",
+        "## Google 現在必須做什麼",
+        "擬議和解令要求 Google 為 13 歲以下用戶提供不含 AI 摘要、AI 模式或 Lens 的搜尋版本——全球 K-12 學校管理員可以選擇，家長也可透過 Family Link 選擇。網頁模式控制功能必須在法院批准後 120 天內提供給美國學校，並在之後 90 天內提供給相關兒童帳戶的家長。Google 必須刪除透過 Gemini 收集的兒童個人資訊，除非已取得經核實的家長同意；同時不得就家長控制功能或其對話式 AI 服務的兒童安全性作出不實陳述。",
+        "## 此案源於課堂調查",
+        "路透報導，這項和解源於華爾街日報對 Google 以 Chromebook 在美國課堂的布局作為其 AI 工具跳板的調查。訴狀指出，Google 自身的內部測試顯示，向 13 歲以下兒童推出的 Gemini 版本會讓孩子查詢電子菸與性接觸等主題的資訊。聯邦貿易委員會授權提告的投票為 2 比 0，Google 既不承認也不否認指控。"
+      ]
+    }
+  },
+  {
+    "id": "samsung-133-billion-texas-chip-expansion",
+    "cat": "AI Tech",
+    "date": "Dec 17, 2026",
+    "time": "14:00",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/samsung-133-billion-texas-chip-expansion.svg",
+    "alt": "A semiconductor fabrication plant at dusk",
+    "cover": "Texas gets three more fabs",
+    "sub": "Samsung lifts its chip bet to $133 billion",
+    "title": "Samsung lifts Texas chip investment to $133 billion with three more 2nm fabs",
+    "sum": "Samsung Electronics will raise its planned Texas semiconductor investment to as much as $133 billion, up from over $37 billion, adding about $96 billion for three more fabs in Taylor, Texas. About $75 billion goes to the new fabs, which will make logic chips on 2-nanometre and smaller processes, including base dies for high-bandwidth memory. The Taylor campus will eventually house five foundry fabs.",
+    "lede": "Samsung Electronics will build three more semiconductor fabs in Taylor, Texas, lifting its total investment in the state to as much as $133 billion — about $96 billion more than the over $37 billion it had previously committed. About $75 billion of the new money goes to the three fabs, which will produce logic chips on 2-nanometre and smaller processes, including base dies for high-bandwidth memory, the company and the US Department of Commerce said on December 16.",
+    "body": [
+      "## Five fabs on one campus",
+      "The Taylor campus will eventually house five foundry fabs, the Korea Times reported. Fab 1 in Taylor is now operational, with mass production targeted for 2027, and Fab 2 is under construction, with production targeted for 2030. No production timelines were given for the three new fabs. Samsung also operates two fabs in Austin, where infrastructure upgrades are under way to introduce new technologies on mature process nodes.",
+      "## Logic, not memory, for the US",
+      "The new fabs will produce logic chips using process nodes of 2 nanometres and below for advanced components, such as base dies for high-bandwidth memory, while also supporting advanced packaging, Samsung said. As advanced memory chips grow more sophisticated, their production increasingly requires foundry processes for logic components — Samsung uses advanced logic processes to manufacture the base dies for HBM4, the Korea Times noted. Expanding foundry capacity rather than building memory fabs in the US also helps Samsung avoid adding to concerns about a potential memory-chip oversupply.",
+      "## A tax credit deadline helped set the timing",
+      "\"For more than three decades, our semiconductor manufacturing operation in Texas has grown alongside our customers, partners and communities, building a strong foundation for innovation and shared prosperity,\" Samsung Electronics CEO Jun Young-hyun said. The extension of the US semiconductor investment tax credit — the Advanced Manufacturing Investment Credit — is a factor in the commitment, and it is set to expire at the end of this year. The Semiconductor Industry Association said the incentive's absence would risk the US losing its ability to attract future chip investment.",
+      "## Tariffs and a summit frame the announcement",
+      "The commitment came amid Washington's pressure to impose up to a 25% tariff on semiconductor imports, pressing Korean chipmakers to increase US investment while curbing production capacity expansion in Korea, the Korea Times reported. The announcement came two days before President Lee Jae Myung is expected to address the issue at his summit with US President Donald Trump in Florida on Friday. The same day US chip stocks rallied, with the Philadelphia Semiconductor Index up 6%."
+    ],
+    "tags": [
+      "Samsung",
+      "Texas",
+      "Semiconductors"
+    ],
+    "sources": [
+      [
+        "Korea Times",
+        "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+      ],
+      [
+        "Yonhap",
+        "https://m-en.yna.co.kr/view/AEN20261217000351315"
+      ],
+      [
+        "Korea JoongAng Daily",
+        "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417"
+      ]
+    ],
+    "zh": {
+      "title": "三星將德州晶片投資提高至 1,330 億美元，再建三座 2 奈米廠",
+      "sum": "三星電子將把德州半導體投資計畫提高至最高 1,330 億美元，高於先前的逾 370 億美元，新增約 960 億美元用於在德州泰勒再建三座晶圓廠。其中約 750 億美元投入新廠，將以 2 奈米及更先進製程生產邏輯晶片，包括高頻寬記憶體的基礎裸晶。泰勒園區最終將擁有五座晶圓代工廠。",
+      "lede": "三星電子將在德州泰勒再建三座半導體晶圓廠，使其在該州的總投資提高至最高 1,330 億美元——比先前承諾的逾 370 億美元多出約 960 億美元。公司與美國商務部 12 月 16 日表示，新增資金中約 750 億美元將投入這三座晶圓廠，以 2 奈米及更先進製程生產邏輯晶片，包括高頻寬記憶體的基礎裸晶。",
+      "body": [
+        "## 一座園區，五座晶圓廠",
+        "韓國時報報導，泰勒園區最終將擁有五座晶圓代工廠。泰勒一廠現已開始營運，目標 2027 年量產；二廠正在興建，目標 2030 年投產。三座新廠未公布生產時程。三星在奧斯汀另有兩座晶圓廠，正在進行基礎設施升級，以在成熟製程節點上導入新技術。",
+        "## 在美國做邏輯晶片，而非記憶體",
+        "三星表示，新廠將以 2 奈米及更先進製程生產邏輯晶片，用於先進元件，例如高頻寬記憶體的基礎裸晶，同時支援先進封裝。韓國時報指出，隨著先進記憶體晶片愈來愈複雜，其生產愈來愈需要邏輯元件的晶圓代工製程——三星使用先進邏輯製程製造 HBM4 的基礎裸晶。在美國擴大晶圓代工產能而非興建記憶體廠，也有助三星避免加劇記憶體晶片可能供過於求的疑慮。",
+        "## 稅收抵免期限影響了宣布時機",
+        "三星電子執行長暨裝置解決方案事業負責人 Jun Young-hyun 表示：「三十多年來，我們在德州的半導體製造業務與客戶、合作夥伴和社區一同成長，為創新與共同繁榮奠定了堅實基礎。」美國半導體投資稅收抵免——先進製造投資抵免——的延長是這項承諾的考量因素之一，該抵免將於今年年底到期。美國半導體產業協會表示，若沒有這項獎勵，美國將面臨失去吸引未來晶片生態系投資能力的風險。",
+        "## 關稅與峰會為宣布定調",
+        "韓國時報報導，這項承諾是在華盛頓施壓對半導體進口課徵最高 25% 關稅之際作出的，促使韓國晶片製造商增加美國投資，同時抑制在韓國的產能擴張。宣布的兩天後，韓國總統李在明預計將於週五在佛羅里達與美國總統川普的峰會上討論此議題。同一天美國晶片股大漲，費城半導體指數上漲 6%。"
+      ]
+    }
+  },
+  {
+    "id": "tether-usdt-overtakes-ethereum-number-two",
+    "cat": "Crypto",
+    "date": "Dec 17, 2026",
+    "time": "12:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/tether-usdt-overtakes-ethereum-number-two.svg",
+    "alt": "A Tether coin beside an Ethereum coin on a dark surface",
+    "cover": "A stablecoin takes the No. 2 spot",
+    "sub": "$171.5 billion of USDT now sits ahead of ether",
+    "title": "Tether's USDT overtakes Ethereum as the No. 2 crypto by market value",
+    "sum": "Tether's USDT passed Ethereum to become the second-largest cryptocurrency by market value, CoinMarketCap data showed on December 16, with USDT at $171.5 billion against $165.5 billion for ether. The flip came from ether falling, not USDT growing — ether is down about 9% in a week and 26% in a month, while USDT's own supply shrank.",
+    "lede": "Tether's USDT overtook Ethereum on December 15 to become the world's second-largest cryptocurrency by market value, ending the day at $172 billion, nearly $3 billion ahead of ether, CryptoSlate data showed. By late on December 16 the gap had widened to about $6 billion — USDT at $171.5 billion against $165.5 billion for ether — after ether slid to about $1,353, down 9% in a week.",
+    "body": [
+      "## Ether fell; the stablecoin did not rise",
+      "The flip is a measure of how much value has drained out of volatile tokens, not evidence of a stablecoin buying spree. Ether has lost about $55.6 billion in market value over the past month, against a roughly $3.67 billion decline for USDT, CryptoSlate reported. USDT's circulating supply actually shrank by about 3.5 billion tokens between November 15 and December 15, and DefiLlama data put its supply at about $172 billion, down from roughly $175.9 billion in mid-November. A stablecoin designed to stay at $1 can only climb the ranking when the asset ahead of it falls.",
+      "## It already happened twice this month",
+      "USDT first closed above ether on December 5, when ether ended at $162.4 billion against $172.5 billion for USDT, CoinMarketCap's closing data showed. Ether moved back ahead from December 6 to 13, then USDT led again on the December 14 and 15 closes. The two assets also traded places intraday on December 15 and 16, with the gap at one point close to a rounding error, before ether's slide widened it. Ether's market value closed at about $404.9 billion on January 14, its 2026 high, and is now about 59% below that level.",
+      "## Staking exits are piling up",
+      "The ranking flip landed while more ether holders were asking to leave staking. Validator Queue data for December 15 showed about 1.45 million ETH in the exit queue against 336,825 ETH waiting to enter, more than four to one, The Block reported. By December 16 the exit queue had reached 1.52 million ETH, about $2.09 billion and its highest level this year. Ether would need to reach about $1,403 to retake the No. 2 spot, only about 3% above its current price, according to CoinGecko data.",
+      "## Bitcoin is still far ahead",
+      "Bitcoin remains the largest cryptocurrency by a wide margin, with a market value of about $890 billion, roughly 54% of the total crypto market, CoinDesk data showed. Bloomberg Intelligence's Mike McGlone wrote on X on December 15: \"Tether passed Ethereum to become the No. 2 crypto by market value on Dec. 15, and the top US dollar stablecoin looks on track to eventually surpass Bitcoin, with negative implications for risk assets.\" For USDT to overtake bitcoin, the largest cryptocurrency would have to fall about 81% from $44,234 to around $8,531, CryptoSlate estimated."
+    ],
+    "tags": [
+      "Tether",
+      "USDT",
+      "Ethereum"
+    ],
+    "sources": [
+      [
+        "CoinMarketCap",
+        "https://coinmarketcap.com/academy/article/tether-overtakes-ethereum-second-largest-crypto"
+      ],
+      [
+        "CryptoSlate",
+        "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/"
+      ]
+    ],
+    "zh": {
+      "title": "Tether 穩定幣 USDT 超越以太幣，成為第二大加密貨幣",
+      "sum": "CoinMarketCap 12 月 16 日數據顯示，Tether 的 USDT 超越以太幣，成為市值第二大的加密貨幣，USDT 為 1,715 億美元，以太幣為 1,655 億美元。這次翻轉是因為以太幣下跌，而非 USDT 成長——以太幣一週跌約 9%、一個月跌 26%，USDT 自身供應反而縮水。",
+      "lede": "CryptoSlate 數據顯示，Tether 的 USDT 12 月 15 日超越以太幣，成為全球市值第二大的加密貨幣，當日收盤為 1,720 億美元，領先以太幣近 30 億美元。到了 12 月 16 日晚間，差距擴大到約 60 億美元——USDT 為 1,715 億美元，以太幣為 1,655 億美元，以太幣跌至約 1,353 美元，一週跌 9%。",
+      "body": [
+        "## 以太幣跌了，穩定幣沒有漲",
+        "這次翻轉衡量的是波動幣種流失了多少價值，而非穩定幣出現買盤。CryptoSlate 報導，過去一個月以太幣市值蒸發約 556 億美元，USDT 僅減少約 36.7 億美元。11 月 15 日至 12 月 15 日，USDT 流通供應實際縮減約 35 億枚，DefiLlama 數據顯示其供應約為 1,720 億美元，低於 11 月中旬的約 1,759 億美元。一個設計上錨定 1 美元的穩定幣，只有在前面的資產下跌時才能爬升排名。",
+        "## 本月已經發生過兩次",
+        "CoinMarketCap 收盤數據顯示，USDT 12 月 5 日首次收在以太幣之上，當時以太幣收於 1,624 億美元，USDT 為 1,725 億美元。12 月 6 日至 13 日以太幣重回領先，隨後 USDT 在 12 月 14 日與 15 日收盤再度超前。12 月 15 日與 16 日盤中，兩者也曾互換位置，一度差距小到幾乎可以忽略，之後以太幣下滑才拉開差距。以太幣市值在 1 月 14 日收於約 4,049 億美元，為 2026 年高點，如今已較該水準下跌約 59%。",
+        "## 質押退出隊伍正在拉長",
+        "排名翻轉之際，越來越多以太幣持有者要求退出質押。The Block 報導，12 月 15 日驗證者隊列數據顯示，退出隊列約有 145 萬枚 ETH，等待進入的僅 336,825 枚，比例超過四比一。到了 12 月 16 日，退出隊列達到 152 萬枚 ETH，約 20.9 億美元，為今年最高。CoinGecko 數據顯示，以太幣需要漲到約 1,403 美元才能奪回第二名，僅比現價高約 3%。",
+        "## 比特幣仍然遙遙領先",
+        "CoinDesk 數據顯示，比特幣仍以約 8,900 億美元的市值穩居第一，約占加密貨幣總市值的 54%。彭博行業研究的 Mike McGlone 12 月 15 日在 X 上寫道：「Tether 於 12 月 15 日超越以太幣，成為市值第二大的加密貨幣，而這個最大的美元穩定幣看來有望最終超越比特幣，對風險資產有負面影響。」CryptoSlate 估算，USDT 若要超越比特幣，比特幣須從 44,234 美元下跌約 81% 至約 8,531 美元。"
+      ]
+    }
+  },
+  {
+    "id": "sec-defi-lending-pools-not-securities",
+    "cat": "Crypto",
+    "date": "Dec 17, 2026",
+    "time": "12:00",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/sec-defi-lending-pools-not-securities.svg",
+    "alt": "A laptop showing a decentralized finance dashboard with code",
+    "cover": "DeFi lending gets a green light",
+    "sub": "Staff view turns on who can change the terms",
+    "title": "SEC staff says certain DeFi lending pools are not securities",
+    "sum": "The SEC's Division of Corporation Finance said on December 16 that permissionless lending of non-security crypto assets through smart contracts does not involve the offer and sale of securities, so participants do not need to register those transactions. The view covers pools whose code is fixed or whose controls cannot materially affect suppliers' returns — and it is staff guidance only, with no legal force.",
+    "lede": "Staff at the US Securities and Exchange Commission said on December 16 that activities in certain onchain crypto lending pools do not involve the offer and sale of securities, in a statement from the Division of Corporation Finance. The view covers permissionless pools that lend non-security crypto assets through smart contracts, including issuing and redeeming pool tokens — and it means participants do not need to register those transactions under the Securities Act of 1933 or fit them into an exemption.",
+    "body": [
+      "## The test is who can change the terms",
+      "Two kinds of pool qualify. The first uses non-privileged smart contracts: immutable code that nobody can change after deployment. The second uses privileged contracts whose access controls do not let the pool provider, an administrator or anyone else take actions that materially affect the returns suppliers earn. The statement lists five such actions: changing interest rate parameters, adding or removing assets that may be borrowed or posted as collateral, changing origination or liquidation loan-to-value ratios, changing the share of interest the pool keeps for expenses, and moving the assets into another pool.",
+      "## Bug fixes and oracle changes stay inside",
+      "Not every admin power breaks coverage. The Division classified three categories of action as maintenance that does not materially affect returns: technical upgrades, bug fixes and security patches; selecting or changing the oracle; and providing the main software interface. By contrast, a pool whose controls allow someone to change rates, collateral lists or loan-to-value ratios falls outside the statement and needs a facts-and-circumstances analysis under the Howey investment-contract test.",
+      "## A $36.75 billion market, led by two protocols",
+      "Lending pools held $36.75 billion in deposits on December 16, according to DefiLlama, roughly 13% of the $281.7 billion of stablecoins outstanding. Aave V3 held $11.60 billion and Morpho Blue $8.16 billion, together 53.8% of the category. The statement does not cover pools that lend tokenised securities or assets subject to an investment contract, and it does not address Investment Company Act or Advisers Act status. Aave founder Stani Kulechov welcomed the statement as a win for DeFi.",
+      "## Staff view only — and one gap left open",
+      "Like all staff statements, it is not a Commission rule and has no legal force or effect; the Commission has neither approved nor disapproved it. The staff found a supplier's interest in a pool \"lacks the characteristics typically associated with debt: there is no promisor, no principal amount that must be repaid, and no promised sum or coupon.\" One question is expressly unanswered: footnote 46 says the statement \"does not address whether and to what extent the use of a time lock may impact the analysis.\""
+    ],
+    "tags": [
+      "SEC",
+      "DeFi",
+      "Lending"
+    ],
+    "sources": [
+      [
+        "VASP Tracker",
+        "https://vasptracker.com/en/news/2026-12-17-sec-staff-say-certain-permissionless-defi-lending-pools-do-not-involve-securities/"
+      ],
+      [
+        "Mempool Brief",
+        "https://mempoolbrief.com/articles/sec-staff-draws-access-control-line-for-onchain-lending-pools"
+      ]
+    ],
+    "zh": {
+      "title": "SEC 表態：部分 DeFi 借貸池不屬於證券",
+      "sum": "美國證券交易委員會公司金融部 12 月 16 日表示，透過智能合約進行的非證券加密資產無許可借貸，不涉及證券的發行與銷售，參與者無需為這些交易註冊。該觀點涵蓋程式碼固定、或控制權無法實質影響出借方收益的借貸池——但這只是員工指引，不具法律效力。",
+      "lede": "美國證券交易委員會公司金融部 12 月 16 日發布聲明表示，特定鏈上加密借貸池的活動不涉及證券的發行與銷售。該觀點涵蓋透過智能合約進行非證券加密資產無許可借貸的借貸池，包括發行與贖回池代幣——參與者無需依據 1933 年《證券法》為這些交易註冊或尋求豁免。",
+      "body": [
+        "## 關鍵在於誰能改動條款",
+        "兩種借貸池符合條件。第一種使用無特權智能合約：部署後無人可以更改的不可變程式碼。第二種使用特權合約，但其存取控制不允許借貸池提供者、管理員或任何其他人採取會實質影響出借方收益的行動。聲明列出五種此類行動：更改利率參數、新增或移除可借入或作為抵押品的資產、更改放款或清算的貸款價值比、更改借貸池為支出保留的利息份額，以及將資產移至另一個借貸池。",
+        "## 修復漏洞與更換預言機仍在範圍內",
+        "並非所有管理權限都會破壞適用性。該部門將三類行動歸為不實質影響收益的維護行為：技術升級、漏洞修復與安全補丁；選擇或更換預言機；以及提供主要軟體介面。相比之下，若借貸池的控制權允許某人更改利率、抵押品清單或貸款價值比，則不在聲明範圍內，須依 Howey 投資契約測試進行個案事實分析。",
+        "## 367.5 億美元市場，由兩大協議主導",
+        "DefiLlama 數據顯示，12 月 16 日借貸池持有 367.5 億美元存款，約占 2,817 億美元穩定幣流通量的 13%。Aave V3 持有 116 億美元，Morpho Blue 持有 81.6 億美元，合計占該類別的 53.8%。聲明不涵蓋出借代幣化證券或受投資契約約束資產的借貸池，也不涉及《投資公司法》或《投資顧問法》的地位問題。Aave 創辦人 Stani Kulechov 對這份聲明表示歡迎，稱其為 DeFi 的勝利。",
+        "## 僅為員工觀點——還有一個缺口未解",
+        "與所有員工聲明一樣，它不是委員會規則，不具法律效力；委員會既未批准也未否決。員工認為，出借方在借貸池中的權益「缺乏債務通常具有的特徵：沒有承諾人、沒有必須償還的本金，也沒有承諾的金額或票息。」一個問題被明確留白：第 46 條註腳指出，聲明「未討論使用時間鎖是否以及在多大程度上影響分析」。"
+      ]
+    }
+  },
+  {
+    "id": "ecb-expected-hike-275-december",
+    "cat": "Macro",
+    "date": "Dec 17, 2026",
+    "time": "12:00",
+    "author": "Maya Bennett",
+    "read": "2 min read",
+    "img": "assets/ecb-expected-hike-275-december.svg",
+    "alt": "The European Central Bank building in Frankfurt at dusk",
+    "cover": "A third hike in 2026",
+    "sub": "All 73 economists polled expect a quarter-point rise",
+    "title": "ECB expected to lift its rate to 2.75% in a third hike this year",
+    "sum": "The European Central Bank is expected to raise its deposit rate by 25 basis points to 2.75% on December 17, its third hike of 2026, according to all 73 economists polled by Reuters. Inflation is running at about double the bank's 2% target, and the decision — at 14:15 CET — is Lagarde's penultimate meeting before Pablo Hernández de Cos takes over in February.",
+    "lede": "The European Central Bank is all but certain to raise interest rates on December 17, lifting its deposit rate by 25 basis points to 2.75%, its third increase of 2026. All 73 economists polled by Reuters expected the move, and financial markets have fully priced it in, as inflation runs at about double the bank's 2% target after an energy price surge.",
+    "body": [
+      "## The hike is telegraphed; what comes next is not",
+      "The 25-basis-point rise has been so well telegraphed, including by the ECB's own chief economist, that markets treat it as a lock, Reuters reported. Beyond Thursday there is little consensus: financial investors and roughly half of ECB watchers see one more hike, probably in March, before a lengthy pause, while the other half see this third move as the last in the current cycle. The bank has already said it will raise next year's inflation forecast and push the timeline for getting price growth back to target into 2028.",
+      "## Inflation is still about double the target",
+      "Eurozone inflation stood at 3.7% in November, down from 4.0% in October but still almost double the 2% target, with the US war with Iran pushing up oil and gas costs. The ECB has already increased borrowing costs twice this year, moving ahead of global peers. Derivatives markets imply a 99.1% probability of Thursday's hike, and 38 of the 73 economists polled see the deposit rate reaching 3.00% in the first quarter of 2027, while 34 see December as the end.",
+      "## Lagarde's penultimate meeting",
+      "Thursday's decision, announced at 14:15 CET with Christine Lagarde's press conference at 14:45 CET, is the ECB president's penultimate meeting: she leaves in early February, and EU leaders appointed former Bank of Spain governor Pablo Hernández de Cos as her successor on December 16. Lagarde will want to avoid sending any signal at her last two meetings that would tie her successor's hands, Reuters reported. The bank will also publish new staff projections running to 2029.",
+      "## The Bank of England meets the same day",
+      "The Bank of England also decides on Thursday, and markets put the chance of a quarter-point rise to 4.25% at roughly three in four, its second increase in six weeks, though the vote is expected to be close, probably 5-4. JPMorgan's Greg Fuzesi said of the ECB's outlook: \"These forecasts suggest that the 'direction of travel' is still upwards.\" The Bank of Japan follows on Friday, widely expected to lift its rate to 1.50%, and in the US, fed funds futures imply an 80.4% chance of a 25-basis-point Fed hike in January."
+    ],
+    "tags": [
+      "ECB",
+      "Interest Rates",
+      "Europe"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/"
+      ],
+      [
+        "Reuters",
+        "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
+      ]
+    ],
+    "zh": {
+      "title": "歐洲央行料將升息至 2.75%，為今年第三度升息",
+      "sum": "路透調查的 73 位經濟學家一致預期，歐洲央行 12 月 17 日將升息 25 個基點至 2.75%，為今年第三度升息。通膨約為該行 2% 目標的兩倍，這次決議——歐洲中部時間 14:15 公布——是拉加德卸任前倒數第二次會議，明年 2 月將由 Pablo Hernández de Cos 接任。",
+      "lede": "歐洲央行幾乎確定將在 12 月 17 日升息，將存款利率上調 25 個基點至 2.75%，為今年第三度升息。路透調查的 73 位經濟學家全數預期此舉，金融市場也已完全反映，背景是能源價格飆升推動通膨升至約該行 2% 目標的兩倍。",
+      "body": [
+        "## 升息已明示，下一步卻未定",
+        "這次 25 個基點的升息早已被充分明示，包括歐洲央行首席經濟學家本人也釋出訊號，市場視之為定局，路透報導。但週四之後幾乎沒有共識：金融投資人與約半數歐洲央行觀察者預期 3 月可能再升息一次，之後長時間按兵不動，另一半則認為這第三次升息就是本輪週期的最後一次。歐洲央行已表示將上調明年通膨預測，並把通膨回落至目標的時間推遲到 2028 年。",
+        "## 通膨仍約為目標的兩倍",
+        "歐元區 11 月通膨為 3.7%，低於 10 月的 4.0%，但仍接近 2% 目標的兩倍，美國與伊朗的戰爭推高了油氣成本。歐洲央行今年已升息兩次，走在全球同業之前。衍生品市場顯示週四升息的機率為 99.1%，受訪的 73 位經濟學家中有 38 位預期存款利率將在 2027 年第一季達到 3.00%，34 位認為 12 月就是終點。",
+        "## 拉加德倒數第二次會議",
+        "週四的決議將於歐洲中部時間 14:15 公布，拉加德 14:45 召開記者會，這是歐洲央行總裁卸任前的倒數第二次會議：她將於 2 月初離任，歐盟領袖已於 12 月 16 日任命前西班牙央行總裁 Pablo Hernández de Cos 為繼任者。路透報導，拉加德會希望在最後兩次會議上避免發出任何束縛繼任者手腳的訊號。歐洲央行還將公布延續至 2029 年的最新員工預測。",
+        "## 英國央行同一天開會",
+        "英國央行也在週四做出決議，市場認為升息 25 個基點至 4.25% 的機率約為四分之三，這將是六週內的第二次升息，但投票預料接近，可能以 5 比 4 通過。摩根大通的 Greg Fuzesi 談到歐洲央行的前景時說：「這些預測顯示，『前進方向』仍然是向上。」日本央行則在週五跟進，市場普遍預期將升息至 1.50%。美國方面，聯邦基金期貨顯示 1 月升息 25 個基點的機率為 80.4%。"
+      ]
+    }
+  },
+  {
+    "id": "ai-cyberattacks-hit-unemployment-systems-17-states",
+    "cat": "Macro",
+    "date": "Dec 17, 2026",
+    "time": "12:00",
+    "author": "Jordan Hayes",
+    "read": "2 min read",
+    "img": "assets/ai-cyberattacks-hit-unemployment-systems-17-states.svg",
+    "alt": "A dark computer screen with warning symbols and code",
+    "cover": "Hackers hit the jobless system",
+    "sub": "Maryland declares an emergency as portals go dark",
+    "title": "AI-driven cyberattacks hit unemployment systems in at least 17 US states",
+    "sum": "Cyberattacks believed to be assisted by AI tools have hit unemployment insurance systems in at least 17 US states since December 4, taking at least seven states' claims portals offline. Maryland declared a state of emergency on December 11, the Social Security Administration cut its links to state systems on December 12, and tonight's jobless claims report — the first since the attacks — may be distorted.",
+    "lede": "Attacks believed to be assisted by artificial intelligence tools have hit unemployment insurance systems in at least 17 US states since December 4, taking at least seven states' online claims portals offline. Maryland became the first state to declare a state of emergency over the attacks on December 11, deploying National Guard cyber specialists, and a federal criminal investigation is now underway.",
+    "body": [
+      "## What happened, state by state",
+      "The attacks began on December 4, with different problems in different states: spikes in unemployment claims filed in the names of deceased people, and unusual changes to claimants' email and banking information, the Associated Press reported. At one point the AP found sites offline in nine states — Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin. As of December 12, systems were still offline in at least Kansas, Maryland, Missouri and Texas, while New Jersey and Wisconsin had restored service. In South Carolina, an unauthorised user accessed the full name, partial Social Security number and wage information of about 2,400 people in the state's unemployment insurance tax system; in New Jersey, 112 people's information was compromised.",
+      "## Maryland declares the first cyber emergency",
+      "Maryland Governor Wes Moore signed a state of emergency on December 11, the first governor to take such action over a cyberattack, after the state's BEACON unemployment portal was taken offline on December 8. The order says Maryland \"along with other state governments and numerous public and private organizations across the world, has faced an overwhelming wave of cybersecurity incidents powered by artificial intelligence.\" About 90% of Maryland beneficiaries had completed their required certifications before the portal went down, and their payments would be processed on time. Kansas said on December 15 that AI was used to gain unauthorised access and that it is rebuilding parts of its system.",
+      "## Washington cuts links and opens an investigation",
+      "The Social Security Administration suspended its computer connections to state unemployment systems on December 12, and the Labor Department's Office of Inspector General is leading a federal criminal investigation. President Trump ordered a federal cybersecurity review on December 11, signing National Security Presidential Memorandum 19, which gives civilian agencies 30 days to list their internet-facing systems and 90 days to assess them, using AI. A private-sector cybersecurity source briefed on some of the cases told CNN there was AI tool involvement in some, if not all, of the attacks.",
+      "## Tonight's jobless claims may be distorted",
+      "The Labor Department publishes its weekly jobless claims report on Thursday at 8:30 a.m. ET, the first since the attacks began, and the figures may be distorted by portals that were offline. Last week's report showed 193,000 initial claims and 1.661 million continuing claims, a 3.75-year low. Economists expect about 195,000 initial claims this week. Markets are watching the number closely: fed funds futures imply about an 80% chance of another Fed rate rise in January, and the claims data is one of the few hard reads on the labour market before then."
+    ],
+    "tags": [
+      "Cyberattack",
+      "Unemployment",
+      "AI"
+    ],
+    "sources": [
+      [
+        "CNN",
+        "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta"
+      ],
+      [
+        "CyberAttack Tracker",
+        "https://cyberattacktracker.com/hospital-school-city-cyberattacks/state-unemployment-systems-cyberattacks-2026-12-04/"
+      ]
+    ],
+    "zh": {
+      "title": "AI 驅動的網攻衝擊美國至少 17 州失業系統",
+      "sum": "自 12 月 4 日以來，據信由 AI 工具協助的網路攻擊已衝擊美國至少 17 州的失業保險系統，至少七州的申領網站被迫下線。馬里蘭州 12 月 11 日宣布進入緊急狀態，社會安全局 12 月 12 日切斷與各州系統的連結，而今晚公布的初領失業金報告——攻擊發生後的第一份——可能失真。",
+      "lede": "自 12 月 4 日以來，據信由人工智慧工具協助的攻擊已衝擊美國至少 17 州的失業保險系統，至少七州的線上申領網站被迫下線。馬里蘭州 12 月 11 日成為第一個就此宣布進入緊急狀態的州，並調動國民警衛隊網路專家，聯邦刑事調查現已展開。",
+      "body": [
+        "## 各州情況一覽",
+        "攻擊始於 12 月 4 日，各州問題不同：以已故者名義提交的失業金申請激增，申領者的電子郵件與銀行資訊出現異常變更，美聯社報導。某一時刻，美聯社發現九個州的網站下線——堪薩斯、馬里蘭、密蘇里、新澤西、賓夕法尼亞、南卡羅來納、南達科他、德州與威斯康辛。截至 12 月 12 日，堪薩斯、馬里蘭、密蘇里與德州的系統仍未恢復，新澤西與威斯康辛則已恢復服務。南卡羅來納州約 2,400 人的全名、部分社會安全號碼與薪資資訊在該州失業保險稅務系統中遭未經授權者存取；新澤西則有 112 人的資訊外洩。",
+        "## 馬里蘭州宣布首個網路緊急狀態",
+        "馬里蘭州州長 Wes Moore 於 12 月 11 日簽署緊急狀態令，是首位就網路攻擊採取此類行動的州長，此前該州 BEACON 失業系統已於 12 月 8 日下線。命令指出，馬里蘭州「與全球其他州政府及眾多公私組織一樣，正面臨一波由人工智慧驅動的壓倒性網路安全事件」。約 90% 的馬里蘭州受益人在網站下線前已完成本週所需的認證，款項將準時發放。堪薩斯州 12 月 15 日表示，攻擊者利用 AI 取得未經授權的存取，該州正在重建部分系統。",
+        "## 華府切斷連結並展開調查",
+        "社會安全局 12 月 12 日暫停與各州失業系統的電腦連結，勞工部監察長辦公室正主導聯邦刑事調查。川普總統 12 月 11 日下令進行聯邦網路安全審查，並簽署第 19 號國家安全總統備忘錄，要求文官機構在 30 天內列出所有對外系統、90 天內完成評估，並使用 AI 進行。一名知悉部分案件的民間網路安全消息人士告訴 CNN，部分甚至全部攻擊都涉及 AI 工具。",
+        "## 今晚的初領失業金數據可能失真",
+        "勞工部將於週四美東時間上午 8:30 公布每週初領失業金報告，這是攻擊開始後的第一份，數據可能因網站下線而失真。上週報告顯示初領失業金 19.3 萬人，續領 166.1 萬人，為三年九個月低點。經濟學家預期本週初領人數約 19.5 萬人。市場正密切關注這項數據：聯邦基金期貨顯示 1 月再度升息的機率約為 80%，而失業金數據是升息前少數幾項勞動市場硬數據之一。"
+      ]
+    }
+  },
+  {
+    "id": "wall-street-rebounds-chips-december-16",
+    "cat": "US Stocks",
+    "date": "Dec 17, 2026",
+    "time": "12:00",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/wall-street-rebounds-chips-december-16.svg",
+    "alt": "The New York Stock Exchange facade with a rising chart overlay",
+    "cover": "Chips lead the comeback",
+    "sub": "Nasdaq jumps as the Dow snaps a five-day slide",
+    "title": "Wall Street rebounds as chips rally on hopes of more exports to China",
+    "sum": "US stocks rebounded on December 16, with the Nasdaq up 1.48% to 23,448.50 and the S&P 500 up 1.17% to 6,974.08, after China said President Trump signalled the US is willing to export more computing chips to China. Chipmakers led the rally — AMD rose 9.30% and Micron 7.88% — while the Dow snapped a five-session losing streak.",
+    "lede": "US stocks bounced back on December 16, with the Nasdaq Composite rising 1.48% to 23,448.50 and the S&P 500 gaining 1.17% to 6,974.08, after China said President Trump told President Xi at a dinner near Miami that the United States is willing to export more computing chips to China. The Dow added 0.43% to 47,916.42, snapping a five-session losing streak a day after it gave up all of its 2026 gains.",
+    "body": [
+      "## It was essentially a chip day",
+      "Technology rose 2.98% while the next-best sector, communication services, managed just 0.70%, and both consumer sectors fell. AMD jumped 9.30%, Arm 9.17% and Broadcom 3.07%, while Nvidia gave back almost all of an early jump before recovering to close up 3.41% at $123.28. Micron climbed 7.88% to $801.79 on an $8.5 billion Apple deal, Qualcomm rose 7.69% and Intel 4.54%. Eight of the 11 sectors rose, but apart from technology none gained more than 0.7%.",
+      "## The signal came from Beijing, not Washington",
+      "China's foreign ministry and Xinhua said Trump told Xi the US is willing to export more computing chips to China, but gave no detail on which chips or any rule change, and the White House did not confirm it. CNBC also cited a Reuters report that Nvidia told Chinese customers it was suspending shipments of some AI chips permitted under US rules. A bipartisan group of senators has urged the Commerce Department to revoke or suspend licences for advanced AI chip exports, and the tariff truce expires on January 10.",
+      "## The backdrop is still soft",
+      "The same day, S&P Global's December flash PMIs all missed: manufacturing 52.2 against 54.0 expected, services 51.7 against 54.5, and the composite at 51.3, a nine-month low. The manufacturing output index fell to 49.2, its first contraction since May 2025, and input cost inflation picked up again. November retail sales were flat at $748.7 billion as gasoline receipts fell 5.3%, though sales excluding gas rose 0.5% and excluding autos and gas rose 0.7%. The 10-year Treasury yield rose to 4.89% and gold fell 1.74% to $3,673.10.",
+      "## Micron's earnings are the next test",
+      "Investors now look to Micron's earnings after the close on Thursday, December 17, with options implying an 8.2% move either way, and they will want to see it reinforce the strength of AI-driven demand across the hardware supply chain. Marketbrief's editor wrote: \"Until Micron's results show whether the rebound has substance, watching beats chasing.\" The S&P 500 sits about 26 points below 7,000, and losing 6,900 again would make this a one-day bounce."
+    ],
+    "tags": [
+      "Stocks",
+      "Nasdaq",
+      "Chips"
+    ],
+    "sources": [
+      [
+        "Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      ],
+      [
+        "MarketBrief",
+        "https://www.marketbrief.io.kr/en/brief/2026-12-16"
+      ]
+    ],
+    "zh": {
+      "title": "美股反彈，晶片股因對中出口放寬希望大漲",
+      "sum": "美股 12 月 16 日反彈，納斯達克上漲 1.48% 至 23,448.50 點，標普 500 上漲 1.17% 至 6,974.08 點，此前中國表示川普總統向習近平釋出美國願意向中國出口更多運算晶片的訊號。晶片股領漲——AMD 上漲 9.30%，美光上漲 7.88%——道瓊則終止連續五個交易日的跌勢。",
+      "lede": "美股 12 月 16 日反彈，納斯達克綜合指數上漲 1.48% 至 23,448.50 點，標普 500 上漲 1.17% 至 6,974.08 點，此前中國表示，川普總統在邁阿密附近的一場晚宴上告訴習近平主席，美國願意向中國出口更多運算晶片。道瓊上漲 0.43% 至 47,916.42 點，終止連續五個交易日的跌勢——前一天道瓊才剛抹去 2026 年以來的全部漲幅。",
+      "body": [
+        "## 實質上就是晶片的一天",
+        "科技股上漲 2.98%，表現次佳的通訊服務僅上漲 0.70%，兩個消費類股則下跌。AMD 大漲 9.30%，Arm 上漲 9.17%，博通上漲 3.07%，輝達盤中一度大漲後回吐幾乎全部漲幅，最終收漲 3.41% 至 123.28 美元。美光受惠於與蘋果的 85 億美元交易，上漲 7.88% 至 801.79 美元，高通上漲 7.69%，英特爾上漲 4.54%。11 個類股中有 8 個上漲，但除了科技股，沒有任何類股漲幅超過 0.7%。",
+        "## 訊號來自北京，而非華府",
+        "中國外交部與新華社表示，川普告訴習近平，美國願意向中國出口更多運算晶片，但未說明涉及哪些晶片或任何規則變更，白宮也未證實。CNBC 另引述路透報導稱，輝達已告知中國客戶，將暫停出貨部分符合美國規定的 AI 晶片。兩黨參議員小組已敦促商務部撤銷或暫停先進 AI 晶片出口許可，關稅休戰將於 1 月 10 日到期。",
+        "## 背景仍然疲軟",
+        "同一天，標普全球 12 月快閃 PMI 全數低於預期：製造業 52.2，低於預期的 54.0；服務業 51.7，低於預期的 54.5；綜合指數 51.3，為九個月低點。製造業產出指數跌至 49.2，為 2025 年 5 月以來首次萎縮，投入成本通膨再度升溫。11 月零售銷售持平於 7,487 億美元，汽油銷售下滑 5.3%，但不含汽油上升 0.5%，不含汽車與汽油上升 0.7%。10 年期美債殖利率升至 4.89%，黃金下跌 1.74% 至每盎司 3,673.10 美元。",
+        "## 美光財報是下一個考驗",
+        "投資人現在關注美光將於週四 12 月 17 日收盤後公布的財報，選擇權市場預期股價可能上下波動 8.2%，市場希望看到它印證 AI 帶動的硬體供應鏈需求強勁。Marketbrief 編輯寫道：「在美光財報證明反彈是否具有實質之前，觀望勝過追價。」標普 500 距離 7,000 點約 26 點，若再度跌破 6,900 點，這波反彈將只是一日行情。"
+      ]
+    }
   }
 ]
