@@ -3750,13 +3750,11 @@ var CARDS_PAGE_HTML = `<div class="cp">
 
 <section id="exchanges">
   <h2 class="sec">交易所</h2>
-  <p class="sec-sub">按優惠清楚程度排：折扣寫得最明白的在前面。</p>
   <div class="ex-rows" id="exchange-rows"></div>
 </section>
 
 <section id="cards">
   <h2 class="sec">卡片</h2>
-  <p class="sec-sub">有推薦碼的卡片，目前只有這一張。</p>
   <div class="ex-rows" id="card-rows"></div>
 </section>
 
@@ -3814,13 +3812,11 @@ var CARDS_PAGE_HTML_EN = `<div class="cp">
 
 <section id="exchanges">
   <h2 class="sec">Exchanges</h2>
-  <p class="sec-sub">Ordered by how clear the benefit is — the plainest discounts first.</p>
   <div class="ex-rows" id="exchange-rows"></div>
 </section>
 
 <section id="cards">
   <h2 class="sec">Cards</h2>
-  <p class="sec-sub">The only card with a referral code, for now.</p>
   <div class="ex-rows" id="card-rows"></div>
 </section>
 
@@ -3866,21 +3862,21 @@ var BINANCE_CODE = "PZO7O7OW";
 /* Promo-code directory data: only entries with a referral code.
    get/get_en is the lime "you get" line under the name. */
 var EXCHANGES=[
- {name:"Bybit", tag:"交易活動多，也有加密卡", tag_en:"Lots of trading promos, plus a crypto card",
-  get:"期貨與期權手續費 85 折", get_en:"15% off Futures and Options trading fees",
-  code:"YV7JLO", link:"https://www.bybit.com/invite?ref=YV7JLO&medium=referral&utm_campaign=evergreen&share_to=link",
-  pill:"期貨與期權手續費 85 折", pill_en:"15% off Futures and Options trading fees"},
+ {name:"Binance 幣安", name_en:"Binance", tag:"全球最大，流動性最好", tag_en:"World's largest, best liquidity",
+  get:"交易手續費回饋 20%", get_en:"20% back on trading fees",
+  code:"PZO7O7OW", link:null, pill:"交易手續費回饋 20%", pill_en:"20% back on trading fees"},
  {name:"Hyperliquid", tag:"鏈上交易所，量體最大", tag_en:"On-chain exchange, largest by volume",
   get:"交易手續費減 4%", get_en:"4% off trading fees",
   code:"ESTAHYPE", link:"https://app.hyperliquid.xyz/join/ESTAHYPE",
   pill:"交易手續費減 4%", pill_en:"4% off trading fees"},
- {name:"Binance 幣安", name_en:"Binance", tag:"全球最大，流動性最好", tag_en:"World's largest, best liquidity",
-  get:"交易手續費回饋 20%", get_en:"20% back on trading fees",
-  code:"PZO7O7OW", link:null, pill:"交易手續費回饋 20%", pill_en:"20% back on trading fees"},
  {name:"Bitfinex", tag:"USD 放貸收息的配對平台", tag_en:"USD lending platform for earning interest",
   get:"終身 6% 手續費折扣", get_en:"Lifetime 6% off trading fees",
   code:"9bhujNtV3", link:"https://www.bitfinex.com/?refcode=9bhujNtV3",
-  pill:"終身 6% 手續費折扣", pill_en:"Lifetime 6% off trading fees"}
+  pill:"終身 6% 手續費折扣", pill_en:"Lifetime 6% off trading fees"},
+ {name:"Bybit", tag:"交易活動多，也有加密卡", tag_en:"Lots of trading promos, plus a crypto card",
+  get:"期貨與期權手續費 85 折", get_en:"15% off Futures and Options trading fees",
+  code:"YV7JLO", link:"https://www.bybit.com/invite?ref=YV7JLO&medium=referral&utm_campaign=evergreen&share_to=link",
+  pill:"期貨與期權手續費 85 折", pill_en:"15% off Futures and Options trading fees"}
 ];
 var CARD={name:"Plasma One", code:"ESTAES", codeLink:"https://plasma.org/download/ESTAES", link:"https://plasma.org/download/ESTAES",
  get:"Plasma One App 使用資格", get_en:"Access to the Plasma One app",
