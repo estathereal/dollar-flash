@@ -3736,7 +3736,7 @@ app.addEventListener('click',function(e){
    in both language modes. Route: #/cards and #/zh/cards. */
 /* Promo codes directory — bilingual, 10 entries with a referral code only.
    Route: #/cards and #/zh/cards. */
-var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁目錄"><button type="button" data-jump="exchanges">交易所</button><button type="button" data-jump="cards">卡片</button><button type="button" data-jump="wallets">錢包</button><button type="button" data-jump="brokers">券商</button><button type="button" data-jump="nft">NFT 市場</button><button type="button" data-jump="tools">工具</button><button type="button" data-jump="faq">常見問題</button></div>
+var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁目錄"><button type="button" data-jump="exchanges">交易所</button><button type="button" data-jump="cards">卡片</button><button type="button" data-jump="brokers">美股券商</button><button type="button" data-jump="nft">NFT 市場</button><button type="button" data-jump="tools">工具</button><button type="button" data-jump="faq">常見問題</button></div>
 
 
 
@@ -3763,14 +3763,8 @@ var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁
   <div class="ex-rows" id="card-rows"></div>
 </section>
 
-<section id="wallets">
-  <h2 class="sec">錢包</h2>
-  <p class="sec-sub">花穩定幣的錢包 App，有推薦碼的放這裡。</p>
-  <div class="ex-rows" id="wallet-rows"></div>
-</section>
-
 <section id="brokers">
-  <h2 class="sec">券商</h2>
+  <h2 class="sec">美股券商</h2>
   <p class="sec-sub">股票券商的推薦連結，有獎勵的放這裡。</p>
   <div class="ex-rows" id="broker-rows"></div>
 </section>
@@ -3806,7 +3800,7 @@ var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁
 
 <div class="toast" id="cp-toast" role="status" aria-live="polite"></div></div>`;
 
-var CARDS_PAGE_HTML_EN = `<div class="cp"><div class="cp-subnav" aria-label="On this page"><button type="button" data-jump="exchanges">Exchanges</button><button type="button" data-jump="cards">Cards</button><button type="button" data-jump="wallets">Wallets</button><button type="button" data-jump="brokers">Brokerages</button><button type="button" data-jump="nft">NFT Marketplaces</button><button type="button" data-jump="tools">Tools</button><button type="button" data-jump="faq">FAQ</button></div>
+var CARDS_PAGE_HTML_EN = `<div class="cp"><div class="cp-subnav" aria-label="On this page"><button type="button" data-jump="exchanges">Exchanges</button><button type="button" data-jump="cards">Cards</button><button type="button" data-jump="brokers">US Stock Brokers</button><button type="button" data-jump="nft">NFT Marketplaces</button><button type="button" data-jump="tools">Tools</button><button type="button" data-jump="faq">FAQ</button></div>
 
 
 
@@ -3833,14 +3827,8 @@ var CARDS_PAGE_HTML_EN = `<div class="cp"><div class="cp-subnav" aria-label="On 
   <div class="ex-rows" id="card-rows"></div>
 </section>
 
-<section id="wallets">
-  <h2 class="sec">Wallets</h2>
-  <p class="sec-sub">Stablecoin spending wallet apps — entries with referral codes go here.</p>
-  <div class="ex-rows" id="wallet-rows"></div>
-</section>
-
 <section id="brokers">
-  <h2 class="sec">Brokerages</h2>
+  <h2 class="sec">US Stock Brokers</h2>
   <p class="sec-sub">Stock brokerage referral links with rewards go here.</p>
   <div class="ex-rows" id="broker-rows"></div>
 </section>
@@ -3877,60 +3865,53 @@ var CARDS_PAGE_HTML_EN = `<div class="cp"><div class="cp-subnav" aria-label="On 
 <div class="toast" id="cp-toast" role="status" aria-live="polite"></div></div>`;
 
 var BINANCE_CODE = "PZO7O7OW";
-var SQUARE_PROFILE = "https://www.binance.com/zh-TC/square/profile/dollarflash";
 
 /* Promo-code directory data: only entries with a referral code.
    get/get_en is the lime "you get" line under the name. */
 var EXCHANGES=[
  {name:"Bybit", tag:"交易活動多，也有加密卡", tag_en:"Lots of trading promos, plus a crypto card",
-  get:"你拿：期貨與期權手續費 85 折", get_en:"You get: 15% off Futures and Options trading fees",
+  get:"期貨與期權手續費 85 折", get_en:"15% off Futures and Options trading fees",
   code:"YV7JLO", link:"https://www.bybit.com/invite?ref=YV7JLO&medium=referral&utm_campaign=evergreen&share_to=link",
   pill:"期貨與期權手續費 85 折", pill_en:"15% off Futures and Options trading fees"},
  {name:"Hyperliquid", tag:"鏈上交易所，量體最大", tag_en:"On-chain exchange, largest by volume",
-  get:"你拿：交易手續費減 4%（前 $25M 交易量）", get_en:"You get: 4% off trading fees (first $25M in volume)",
+  get:"交易手續費減 4%（前 $25M 交易量）", get_en:"4% off trading fees (first $25M in volume)",
   code:"ESTAHYPE", link:"https://app.hyperliquid.xyz/join/ESTAHYPE",
   pill:"用這個代碼註冊，省手續費", pill_en:"Join with this code to save on fees"},
  {name:"Binance 幣安", name_en:"Binance", tag:"全球最大，流動性最好", tag_en:"World's largest, best liquidity",
-  get:"你拿：交易手續費回饋 20%", get_en:"You get: 20% back on trading fees",
+  get:"交易手續費回饋 20%", get_en:"20% back on trading fees",
   code:"PZO7O7OW", link:null, pill:null, pill_en:null},
  {name:"Bitfinex", tag:"USD 放貸收息的配對平台", tag_en:"USD lending platform for earning interest",
   note:"台灣居民無法開戶", note_en:"Not available to Taiwan residents",
-  get:"你拿：終身 6% 手續費折扣", get_en:"You get: Lifetime 6% off trading fees",
+  get:"終身 6% 手續費折扣", get_en:"Lifetime 6% off trading fees",
   code:"9bhujNtV3", link:"https://www.bitfinex.com/?refcode=9bhujNtV3",
   pill:"用推薦碼註冊 Bitfinex", pill_en:"Sign up to Bitfinex with this referral code"}
 ];
-var CARD={name:"幣安卡 Binance Card", name_en:"Binance Card",
- tag:"幣安用戶付訂閱順手開", tag_en:"Binance users: open one for subscriptions",
- get:"你拿：交易手續費回饋 20%", get_en:"You get: 20% back on trading fees",
- code:"PZO7O7OW", link:SQUARE_PROFILE, pill:"Dollar Flash 幣安主頁", pill_en:"Dollar Flash Binance profile"};
-var WALLETS=[
- {name:"Plasma One", code:"ESTAES", codeLink:"https://plasma.org/download/ESTAES", link:"https://plasma.org/download/ESTAES",
-  get:"你拿：Plasma One App 使用資格", get_en:"You get: Access to the Plasma One app",
-  tag:"用這個代碼取得 Plasma One 使用資格，下載 App 後代碼會自動帶入",
-  tag_en:"Use this code to get access to Plasma One — the code is ready in the app after download.",
-  pill:"下載 App", pill_en:"Download the app"}
-];
+var CARD={name:"Plasma One", code:"ESTAES", codeLink:"https://plasma.org/download/ESTAES", link:"https://plasma.org/download/ESTAES",
+ get:"Plasma One App 使用資格", get_en:"Access to the Plasma One app",
+ tag:"用這個代碼取得 Plasma One 使用資格，下載 App 後代碼會自動帶入",
+ tag_en:"Use this code to get access to Plasma One — the code is ready in the app after download.",
+ pill:"下載 App", pill_en:"Download the app"};
 var BROKERS=[
  {name:"Robinhood", link:"https://join.robinhood.com/estac",
-  get:"你拿：$5–$200 股票獎勵（保證至少 $5）", get_en:"You get: $5–$200 stock reward (at least $5 guaranteed)",
+  get:"$5–$200 股票獎勵（保證至少 $5）", get_en:"$5–$200 stock reward (at least $5 guaranteed)",
   tag:"註冊並連結銀行帳戶，拿 $5–$200 股票獎勵（保證至少 $5，可自選 26 檔大公司股票）",
   tag_en:"Sign up and link your bank to claim a $5–$200 stock reward (at least $5 guaranteed; pick from 26 leading companies)",
   pill:"註冊", pill_en:"Sign up"}
 ];
 var NFTS=[
  {name:"OpenSea", link:"https://opensea.io/r/HodledAdmiral920",
-  get:"你拿：代幣兌換手續費 9 折", get_en:"You get: 10% off token swap fees",
+  get:"代幣兌換手續費 9 折", get_en:"10% off token swap fees",
   tag:"代幣兌換手續費 9 折", tag_en:"10% off token swap fees",
   note:"推薦人 HodledAdmiral920", note_en:"Referred by HodledAdmiral920",
   pill:"註冊", pill_en:"Sign up"}
 ];
 var TOOLS=[
  {name:"Nansen", code:"peak_sporty_sleuth", link:"https://nsn.ai/peak_sporty_sleuth",
-  get:"你拿：手續費 9 折", get_en:"You get: 10% off fees",
+  get:"手續費 9 折", get_en:"10% off fees",
   tag:"鏈上數據與交易 App", tag_en:"On-chain analytics and trading app",
   pill:"手續費 9 折", pill_en:"10% off fees"},
  {name:"OpenMarket", code:"1GNWLOFwVl", codeLink:"https://openmarket.xyz/?ref=1GNWLOFwVl", link:"https://openmarket.xyz/?ref=1GNWLOFwVl",
-  get:"你拿：Plus / Max 9 折", get_en:"You get: 10% off Plus and Max",
+  get:"Plus / Max 9 折", get_en:"10% off Plus and Max",
   tag:"多市場圖表與訂單流終端。", tag_en:"Multi-market charting and order-flow terminal.",
   pill:"Plus / Max 9 折", pill_en:"10% off Plus / Max"}
 ];
@@ -3977,7 +3958,6 @@ function exRow(o){
 }
 function renderExchanges(){document.getElementById("exchange-rows").innerHTML=EXCHANGES.map(exRow).join("");}
 function renderCards(){document.getElementById("card-rows").innerHTML=exRow(CARD);}
-function renderWallets(){document.getElementById("wallet-rows").innerHTML=WALLETS.map(exRow).join("");}
 function renderBrokers(){document.getElementById("broker-rows").innerHTML=BROKERS.map(exRow).join("");}
 function renderNfts(){document.getElementById("nft-rows").innerHTML=NFTS.map(exRow).join("");}
 function renderTools(){document.getElementById("tool-rows").innerHTML=TOOLS.map(exRow).join("");}
@@ -3990,7 +3970,7 @@ document.querySelectorAll("[data-jump]").forEach(function(el){
     if(target)target.scrollIntoView({behavior:"smooth"});
   });
 });
-renderExchanges(); renderCards(); renderWallets(); renderBrokers(); renderNfts(); renderTools();
+renderExchanges(); renderCards(); renderBrokers(); renderNfts(); renderTools();
 }
 function cardsView(){
  stopSlideshow();
