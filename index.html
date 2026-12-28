@@ -42,12 +42,14 @@ header{position:sticky;top:0;z-index:20;background:rgba(9,12,11,.94);backdrop-fi
 nav{display:flex;gap:20px;font-size:15px}
 nav a{color:var(--text);padding:10px 0;white-space:nowrap}
 nav a:hover,nav a.on{color:var(--lime)}
+nav a.nav-cards,nav a.nav-cards:hover{color:#FFC53D}
 .head .sp{flex:1}
 .langtoggle{display:flex;flex:none;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--panel2)}.langtoggle a{padding:9px 13px;font-size:13.5px;font-weight:700;color:var(--muted);line-height:1}.langtoggle a.on{background:var(--lime);color:var(--ink)}.langtoggle a:not(.on):hover{color:var(--lime)}
 @media(max-width:900px){nav{display:none}.head{gap:12px}}@media(max-width:480px){.wrap{padding:0 14px}.brand{font-size:18px}.brand .bolt{width:9px;height:28px}.langtoggle a{padding:9px 10px}}
 .mobilenav{display:none;gap:8px;padding:10px 0 12px;flex-wrap:wrap}
 .mobilenav a{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:9px 14px;white-space:nowrap;font-size:14px}
 .mobilenav a.on{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:700}
+.mobilenav a.nav-cards{background:#FFC53D;color:var(--ink);border-color:#FFC53D;font-weight:700}
 @media(max-width:900px){.mobilenav{display:flex}}
 /* follow links — Threads / Binance Square */
 .follow{display:flex;gap:6px;flex:none;align-items:center}
@@ -3391,11 +3393,11 @@ function chrome(activeCat){
  document.getElementById('brand').href=homeHref();
  document.getElementById('nav').innerHTML=CATS.map(function(c){
    return '<a data-cat="'+esc(c)+'" href="'+catHref(c)+'"'+(c===activeCat?' class="on"':'')+'>'+esc(catName(c))+'</a>'}).join('')
-   +'<a href="'+cardsHref()+'"'+(activeCat==='cards'?' class="on"':'')+'>'+t().cards+'</a>'
+   +'<a class="nav-cards'+(activeCat==='cards'?' on':'')+'" href="'+cardsHref()+'">'+t().cards+'</a>'
    +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('mnav').innerHTML='<a href="'+homeHref()+'"'+(!activeCat?' class="on"':'')+'>'+t().home+'</a>'
    +CATS.map(function(c){return '<a href="'+catHref(c)+'"'+(c===activeCat?' class="on"':'')+'>'+esc(catName(c))+'</a>'}).join('')
-   +'<a href="'+cardsHref()+'"'+(activeCat==='cards'?' class="on"':'')+'>'+t().cards+'</a>'
+   +'<a class="nav-cards'+(activeCat==='cards'?' on':'')+'" href="'+cardsHref()+'">'+t().cards+'</a>'
    +'<a href="'+authorHref()+'">'+t().author+'</a>';
  document.getElementById('ticker').innerHTML='<b>'+t().justIn+'</b><a class="hide" href="'+articleHref(ARTICLES[0].id)+'">'+esc(titleOf(ARTICLES[0]))+'</a><span class="sp"></span><span class="date" id="ettime">'+etNowText()+'</span>';
  if(!etTimer)etTimer=setInterval(function(){var el=document.getElementById('ettime');if(el)el.textContent=etNowText()},30000);
