@@ -3871,17 +3871,16 @@ var EXCHANGES=[
   code:"YV7JLO", link:"https://www.bybit.com/invite?ref=YV7JLO&medium=referral&utm_campaign=evergreen&share_to=link",
   pill:"期貨與期權手續費 85 折", pill_en:"15% off Futures and Options trading fees"},
  {name:"Hyperliquid", tag:"鏈上交易所，量體最大", tag_en:"On-chain exchange, largest by volume",
-  get:"交易手續費減 4%（前 $25M 交易量）", get_en:"4% off trading fees (first $25M in volume)",
+  get:"交易手續費減 4%", get_en:"4% off trading fees",
   code:"ESTAHYPE", link:"https://app.hyperliquid.xyz/join/ESTAHYPE",
-  pill:"用這個代碼註冊，省手續費", pill_en:"Join with this code to save on fees"},
+  pill:"交易手續費減 4%", pill_en:"4% off trading fees"},
  {name:"Binance 幣安", name_en:"Binance", tag:"全球最大，流動性最好", tag_en:"World's largest, best liquidity",
   get:"交易手續費回饋 20%", get_en:"20% back on trading fees",
-  code:"PZO7O7OW", link:null, pill:null, pill_en:null},
+  code:"PZO7O7OW", link:null, pill:"交易手續費回饋 20%", pill_en:"20% back on trading fees"},
  {name:"Bitfinex", tag:"USD 放貸收息的配對平台", tag_en:"USD lending platform for earning interest",
-  note:"台灣居民無法開戶", note_en:"Not available to Taiwan residents",
   get:"終身 6% 手續費折扣", get_en:"Lifetime 6% off trading fees",
   code:"9bhujNtV3", link:"https://www.bitfinex.com/?refcode=9bhujNtV3",
-  pill:"用推薦碼註冊 Bitfinex", pill_en:"Sign up to Bitfinex with this referral code"}
+  pill:"終身 6% 手續費折扣", pill_en:"Lifetime 6% off trading fees"}
 ];
 var CARD={name:"Plasma One", code:"ESTAES", codeLink:"https://plasma.org/download/ESTAES", link:"https://plasma.org/download/ESTAES",
  get:"Plasma One App 使用資格", get_en:"Access to the Plasma One app",
@@ -3944,6 +3943,8 @@ function exRow(o){
   }
   if(o.link&&o.pill){
     act+='<a class="btn primary" href="'+esc(o.link)+'" target="_blank" rel="noopener">'+esc(cpL(o,'pill'))+'</a>';
+  }else if(o.pill){
+    act+='<span class="btn primary">'+esc(cpL(o,'pill'))+'</span>';
   }
   return '<div class="ex-row wallet">'+
     '<div class="ex-name-wrap"><div class="ex-name">'+esc(cpL(o,'name'))+'</div>'+
