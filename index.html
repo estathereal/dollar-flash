@@ -212,9 +212,6 @@ footer .bolt{width:6px;height:19px}footer a:hover{color:var(--lime)}
 .cp{--lime-dim:#8fae2a;--red:#ff6a5e;--red-bg:#2a1210;--amber:#ffc53d;max-width:1080px;margin:0 auto;padding-bottom:72px;line-height:1.65}
 .cp button{font:inherit;cursor:pointer;min-height:40px}
 .cp *{box-sizing:border-box}
-.cp-subnav{display:flex;gap:8px;flex-wrap:wrap;padding:22px 0 0}
-.cp-subnav button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:700}
-.cp-subnav button:hover{border-color:var(--lime);color:var(--lime)}
 .cp .cp-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;padding:48px 0 10px;align-items:start}
 .cp .cp-hero h1{font-size:clamp(32px,5.4vw,50px);line-height:1.18;margin:0 0 16px;font-weight:900}
 .cp .cp-hero h1 .hl{color:var(--lime)}
@@ -3278,7 +3275,7 @@ var T={
   copyFail:"Copy failed — the text is selected, copy it manually",downloaded:"Cover downloaded",
   previewNote:"If the download does not start, long-press or right-click this cover to save it.",
   newest:"stories · newest first",bio:"Daily news on AI, crypto, macro and US stocks — collected every morning, every cover in the same style.",
-  justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow",about:"About",cards:"Cards",cardsFull:"Cards & Exchanges",
+  justIn:"⚡ JUST IN",home:"Latest",slideLabel:"Latest news slideshow",about:"About",cards:"Promo Codes",cardsFull:"Promo Codes",
   disclaimer:"Dollar Flash publishes news summaries for informational purposes only. Nothing on this site constitutes financial or investment advice. Always do your own research before making any investment decision.",
   aboutBody:["Dollar Flash is a daily news site covering crypto, macroeconomics, US stocks, market forecasts and AI tech in short flashes — five stories a day, numbers first, no filler.","Every article is a summary synthesized from public reporting, with sources listed at the bottom of each article."]},
  zh:{author:"作者",authors:"作者",storyCount:function(n){return n+" 則新聞"},latest:"最新",stories:"則新聞",more:function(c){return "更多"+c+" →"},by:"作者",
@@ -3289,7 +3286,7 @@ var T={
   copyFail:"複製失敗——文字已選取，請手動複製",downloaded:"封面圖已下載",
   previewNote:"如果下載沒有開始，長按或右鍵這張封面圖即可儲存。",
   newest:"則新聞 · 最新在前",bio:"每天早上收集 AI、加密貨幣、宏觀與美股新聞，每張封面都是同一套版式。",
-  justIn:"⚡ 快訊",home:"最新",slideLabel:"最新新聞幻燈片",about:"關於",cards:"加密卡",cardsFull:"加密卡與交易所",
+  justIn:"⚡ 快訊",home:"最新",slideLabel:"最新新聞幻燈片",about:"關於",cards:"優惠碼",cardsFull:"優惠碼一覽",
   disclaimer:"本站內容僅供參考，不構成任何投資或財務建議，投資前請自行研究。",
   aboutBody:["Dollar Flash 是每日新聞網站，用短快訊報導加密貨幣、宏觀經濟、美股、市場預測和 AI 科技，每天五篇，數字為主、不多話。","每篇文章都是綜合公開報導寫成的摘要，來源列在文章底部。"]}
 };
@@ -3736,7 +3733,7 @@ app.addEventListener('click',function(e){
    in both language modes. Route: #/cards and #/zh/cards. */
 /* Promo codes directory — bilingual, 10 entries with a referral code only.
    Route: #/cards and #/zh/cards. */
-var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁目錄"><button type="button" data-jump="exchanges">交易所</button><button type="button" data-jump="cards">卡片</button><button type="button" data-jump="brokers">美股券商</button><button type="button" data-jump="nft">NFT 市場</button><button type="button" data-jump="tools">工具</button><button type="button" data-jump="faq">常見問題</button></div>
+var CARDS_PAGE_HTML = `<div class="cp">
 
 
 
@@ -3759,7 +3756,7 @@ var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁
 
 <section id="cards">
   <h2 class="sec">卡片</h2>
-  <p class="sec-sub">有推薦碼的加密卡，目前只有這一張。</p>
+  <p class="sec-sub">有推薦碼的卡片，目前只有這一張。</p>
   <div class="ex-rows" id="card-rows"></div>
 </section>
 
@@ -3800,7 +3797,7 @@ var CARDS_PAGE_HTML = `<div class="cp"><div class="cp-subnav" aria-label="本頁
 
 <div class="toast" id="cp-toast" role="status" aria-live="polite"></div></div>`;
 
-var CARDS_PAGE_HTML_EN = `<div class="cp"><div class="cp-subnav" aria-label="On this page"><button type="button" data-jump="exchanges">Exchanges</button><button type="button" data-jump="cards">Cards</button><button type="button" data-jump="brokers">US Stock Brokers</button><button type="button" data-jump="nft">NFT Marketplaces</button><button type="button" data-jump="tools">Tools</button><button type="button" data-jump="faq">FAQ</button></div>
+var CARDS_PAGE_HTML_EN = `<div class="cp">
 
 
 
@@ -3823,7 +3820,7 @@ var CARDS_PAGE_HTML_EN = `<div class="cp"><div class="cp-subnav" aria-label="On 
 
 <section id="cards">
   <h2 class="sec">Cards</h2>
-  <p class="sec-sub">The only crypto card with a referral code, for now.</p>
+  <p class="sec-sub">The only card with a referral code, for now.</p>
   <div class="ex-rows" id="card-rows"></div>
 </section>
 
@@ -3963,13 +3960,6 @@ function renderNfts(){document.getElementById("nft-rows").innerHTML=NFTS.map(exR
 function renderTools(){document.getElementById("tool-rows").innerHTML=TOOLS.map(exRow).join("");}
 
 function initCardsPage(){
-document.querySelectorAll("[data-jump]").forEach(function(el){
-  el.addEventListener("click",function(ev){
-    ev.preventDefault(); ev.stopPropagation();
-    var target=document.getElementById(el.getAttribute("data-jump"));
-    if(target)target.scrollIntoView({behavior:"smooth"});
-  });
-});
 renderExchanges(); renderCards(); renderBrokers(); renderNfts(); renderTools();
 }
 function cardsView(){
