@@ -3284,10 +3284,10 @@ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').repl
 function t(){return T[lang]}
 function catName(c){return lang==='zh'?CAT_ZH[c]:c}
 function tagName(x){return lang==='zh'&&(TAG_ZH[x]||x)||x}
-function titleOf(a){return lang==='zh'?ZH[a.id].title:a.title}
-function sumOf(a){return lang==='zh'?ZH[a.id].sum:a.sum}
-function ledeOf(a){return lang==='zh'?(ZH[a.id].lede||ZH[a.id].sum):(a.lede||a.sum)}
-function bodyOf(a){return lang==='zh'?ZH[a.id].body:a.body}
+function titleOf(a){return lang==='zh'?(ZH[a.id]&&ZH[a.id].title)||a.title:a.title}
+function sumOf(a){return lang==='zh'?(ZH[a.id]&&ZH[a.id].sum)||a.sum:a.sum}
+function ledeOf(a){return lang==='zh'?((ZH[a.id]&&ZH[a.id].lede)||(ZH[a.id]&&ZH[a.id].sum)||a.lede||a.sum):(a.lede||a.sum)}
+function bodyOf(a){return lang==='zh'?(ZH[a.id]&&ZH[a.id].body)||a.body:a.body}
 /* All displayed dates and times are US Eastern (America/New_York,
    EST/EDT handled by Intl). Article date/time are stored in Taipei
    time (UTC+8, no daylight saving) and converted for display. */
@@ -3534,7 +3534,7 @@ function searchView(q){
  chrome('');
  var needle=q.toLowerCase();
  var list=ARTICLES.filter(function(a){
-   var hay=(a.title+' '+a.sum+' '+a.cat+' '+catName(a.cat)+' '+a.tags.join(' ')+' '+ZH[a.id].title+' '+ZH[a.id].sum).toLowerCase();
+   var hay=(a.title+' '+a.sum+' '+a.cat+' '+catName(a.cat)+' '+a.tags.join(' ')+' '+((ZH[a.id]&&ZH[a.id].title)||'')+' '+((ZH[a.id]&&ZH[a.id].sum)||'')).toLowerCase();
    return hay.indexOf(needle)>-1});
  app.innerHTML='<div class="listhead"><h1>'+(lang==='zh'?'搜尋':'Search')+'</h1><p>'+esc(t().results(list.length,q))+'</p></div>'
   +(list.length?'<div class="rows">'+list.map(rowItem).join('')+'</div>':'<div class="empty">'+t().noResults+'</div>');
