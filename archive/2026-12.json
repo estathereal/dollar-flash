@@ -2752,5 +2752,420 @@
         "日本上一次干預匯市是在 7 月 30 日起連續三個交易日，當時日圓接近 164 兌一美元。"
       ]
     }
+  },
+  {
+    "id": "strategy-admits-overissued-strc-buyback",
+    "cat": "US Stocks",
+    "date": "Dec 17, 2026",
+    "time": "16:05",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/strategy-admits-overissued-strc-buyback.svg",
+    "alt": "A stock chart falling on a trading screen",
+    "cover": "Strategy admits it over-issued STRC",
+    "sub": "Buybacks now cost more than new bitcoin",
+    "title": "Strategy admits it over-issued STRC as its stock hits a 52-week low",
+    "sum": "Strategy's head of investor relations said the company sold too much of its high-yielding STRC preferred stock while demand was strong from February to May, and is now spending billions buying it back. MSTR closed at $56.76 on December 15, its lowest since February 2024, and the company's \"bitcoin floor\" has fallen 36% from its May peak to $16,152.",
+    "lede": "Strategy admitted it over-issued its STRC preferred stock during the enthusiastic issuance stretch from February to May, investor relations head Chaitanya \"CJ\" Jain said on the Bitcoin Treasuries Podcast. The company has since spent about $3.7 billion buying the shares back, while its common stock closed at $56.76 on December 15 — its lowest since February 2024.",
+    "body": [
+      "## The admission came on episode 100 of the podcast",
+      "\"Yes, we did over-issue STRC when the markets were a bit enthusiastic,\" Jain said on episode 100 of the Bitcoin Treasuries Podcast, recorded December 11 and published December 14. Looking back, he said the company probably should have kept the dividend rate lower — or even cut it — and held back some of the cash raised instead of putting it all into bitcoin at once. CoinDesk reported the remarks on December 15.",
+      "## About $5 billion to $6 billion went out in four months",
+      "Since STRC launched in 2025, Strategy has issued about $10.5 billion of the preferred stock, including about $5 billion to $6 billion from February to May 2026, Jain said. First-quarter results show the dividend rate rose from 11.25% in February to 11.50% in March, and STRC sales brought in about $5.58 billion in gross proceeds from January 1 through May 3. The company has not sold STRC since the week of May 11, and began buying the shares back in July under a program announced June 29. STRC, a perpetual preferred stock with a $100 stated amount and a monthly-reset variable dividend, has traded below par since mid-May and fell as low as $71.25 in June; it traded at $92.18 on the day of the recording.",
+      "## Buybacks now absorb more cash than bitcoin purchases",
+      "Strategy has repurchased 38.1 million STRC shares for about $3.71 billion, including $2.68 billion for 27.4 million shares between September 14 and December 13. In the week ended December 13 alone, it bought 3,341,810 STRC shares for $307.2 million, funded by $364.9 million raised from selling 5,548,373 MSTR shares, a December 14 filing showed. Only $23.8 million of that week's money went to buying 500 bitcoin, at an average of $47,590 each — down from a single week in April when Strategy bought 34,164 coins. The board raised the buyback authorization to $5 billion from $4 billion on December 14, leaving $1.29 billion available as of December 13.",
+      "## The bitcoin floor fell 36% from its May peak",
+      "Strategy's \"bitcoin floor\" — the price at which its bitcoin holdings would cover debt and preferred-stock claims after counting cash — fell to $16,152 on December 14, down 36% from its $25,414 peak in May, CoinDesk reported on December 15. The company holds 853,500 bitcoin bought for $64.35 billion at an average cost of $75,392, alongside $4.53 billion in cash and reserves against $6.7 billion of debt. Jain said the buybacks aim to show STRC holders the company will support the shares when demand falls, and benefit MSTR holders because Strategy buys STRC below par while selling MSTR equity at a premium to its net asset value."
+    ],
+    "tags": [
+      "Strategy",
+      "MSTR",
+      "STRC"
+    ],
+    "sources": [
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"
+      ],
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"
+      ]
+    ],
+    "zh": {
+      "title": "Strategy 承認 STRC 超發，股價跌至 52 週新低",
+      "sum": "Strategy 投資人關係主管表示，公司在 2 月至 5 月需求強勁時賣出過多高收益 STRC 特別股，如今正花費數十億美元買回。MSTR 12 月 15 日收於 56.76 美元，創 2024 年 2 月以來最低；公司的「比特幣底線」較 5 月高點下跌 36% 至 16,152 美元。",
+      "lede": "Strategy 承認，在 2 月至 5 月熱絡的發行期間超發了 STRC 特別股，投資人關係主管 Chaitanya「CJ」Jain 在 Bitcoin Treasuries Podcast 上表示。此後公司已花費約 37 億美元買回這些股份，而其普通股 12 月 15 日收於 56.76 美元，創 2024 年 2 月以來最低。",
+      "body": [
+        "## 這番承認出自 Podcast 第 100 集",
+        "「是的，當市場有點熱情時，我們確實超發了 STRC，」Jain 在 12 月 11 日錄製、12 月 14 日播出的 Bitcoin Treasuries Podcast 第 100 集中說。回顧起來，他表示公司本應把股息率壓得更低——甚至考慮調降——並保留部分募得的現金，而不是一次全部投入比特幣。CoinDesk 於 12 月 15 日報導了這番談話。",
+        "## 四個月內發行了約 50 至 60 億美元",
+        "Jain 表示，自 STRC 於 2025 年推出以來，Strategy 已發行約 105 億美元的特別股，其中 2026 年 2 月至 5 月約 50 至 60 億美元。第一季財報顯示，股息率由 2 月的 11.25% 升至 3 月的 11.50%，1 月 1 日至 5 月 3 日 STRC 銷售帶來約 55.8 億美元總收入。自 5 月 11 日當週以來，公司未再出售 STRC，並於 7 月起根據 6 月 29 日宣布的計畫開始買回。STRC 是面額 100 美元、股息率每月重設的永續特別股，自 5 月中旬以來一直低於面額交易，6 月最低跌至 71.25 美元，錄製當天報 92.18 美元。",
+        "## 買回如今比買比特幣花更多現金",
+        "Strategy 已買回 3,810 萬股 STRC，花費約 37.1 億美元，其中 9 月 14 日至 12 月 13 日間以 26.8 億美元買回 2,740 萬股。僅截至 12 月 13 日的一週，公司就以 3.072 億美元買回 3,341,810 股 STRC，資金來自出售 5,548,373 股 MSTR 普通股募得的 3.649 億美元，12 月 14 日申報文件顯示。當週只有 2,380 萬美元用於買入 500 枚比特幣，均價每枚 47,590 美元，遠低於 4 月某一週買入的 34,164 枚。董事會 12 月 14 日將買回授權由 40 億美元提高至 50 億美元，截至 12 月 13 日尚餘 12.9 億美元可用。",
+        "## 比特幣底線較 5 月高點下跌 36%",
+        "Strategy 的「比特幣底線」——比特幣持倉在計入現金後足以覆蓋債務與特別股求償權的價格——12 月 14 日降至 16,152 美元，較 5 月高點 25,414 美元下跌 36%，CoinDesk 12 月 15 日報導。公司持有 853,500 枚比特幣，買入成本 643.5 億美元，均價每枚 75,392 美元，另有 45.3 億美元現金與儲備，對應 67 億美元債務。Jain 表示，買回是為了讓 STRC 持有人相信公司會在需求下滑時支撐股價，同時有利於 MSTR 持有人，因為 Strategy 以低於面額買回 STRC，卻以高於比特幣淨資產價值的溢價出售 MSTR 股權。"
+      ]
+    }
+  },
+  {
+    "id": "bofa-cuts-nvidia-target-180-keeps-buy",
+    "cat": "Forecasts",
+    "date": "Dec 17, 2026",
+    "time": "17:27",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/bofa-cuts-nvidia-target-180-keeps-buy.svg",
+    "alt": "A computer chip on a circuit board",
+    "cover": "BofA cuts Nvidia's target by $100",
+    "sub": "Still a Buy, at $180",
+    "title": "Bank of America cuts its Nvidia target to $180, but keeps a Buy",
+    "sum": "Bank of America cut its Nvidia price target to $180 from $280, a $100 reduction of about 36%, while keeping its Buy rating. Analyst Vivek Arya cited scrutiny of management and financial reporting, share loss to custom chips and tighter neocloud funding — and the bank now models just 13% sales growth in 2028, against 27% for consensus.",
+    "lede": "Bank of America cut its Nvidia price target to $180 from $280 on December 14, a $100 cut of about 36%, while keeping its Buy rating. The new target still implies about 41% upside from the $127.53 reference price, and the bank argues Nvidia now trades at about 8 times 2027 earnings — a deep valuation cushion while trust rebuilds.",
+    "body": [
+      "## Three concerns drove the reset",
+      "Analyst Vivek Arya gave three reasons for the cut, TheStreet reported. Scrutiny of Nvidia's management and financial reporting has grown and will take time to ease. Competition from custom-designed AI chips built by Nvidia's biggest cloud customers puts its market share at risk. And funding for neoclouds — the smaller firms that rent out AI computing power — has tightened, which could slow their hardware orders. \"Further consensus cuts and continued headline risk around AI/co. management could still pressure the stock,\" Arya wrote.",
+      "## Growth forecasts fall well below consensus",
+      "Bank of America now models Nvidia sales growth of 65% in calendar 2027 and 13% in 2028, below Wall Street consensus of 73% and 27%, with earnings per share of $16.11 in 2027 and $18.64 in 2028. The bank models the AI data-centre market expanding from about $600 billion in 2026 to $1.9 trillion by 2030, with Nvidia's share falling from 65% to 48% as custom chips take ground — while revenue still compounds at 22% a year and adjusted earnings per share at 26% through 2030.",
+      "## Nvidia is not the only cut on the Street",
+      "Evercore ISI cut its Nvidia target to $151 from $184 on the same day, while StoneX cut to $200 from $270, Citi to $190 from $240 and UBS to $170 from $220, in a broad reset of chip targets. Nvidia shares fell 3.07% on December 14 to close at $123.62, below their November 20 low and about 49% below the $243.37 peak. Evercore's Lipacis estimates the 11 neocloud companies plan to deploy 6.2 gigawatts of computing capacity in 2027, worth $211 billion — 29% of Nvidia's overall sales that year.",
+      "## The Buy rests on price, not momentum",
+      "At 8 times projected 2027 earnings and 7 times 2028 earnings, against 14 times for the Philadelphia Semiconductor Index and 17 times for the S&P 500, Bank of America argues Nvidia carries a deep valuation cushion while trust rebuilds. Arya had valued Nvidia at $350 before cutting it to $280, making the $180 target the second cut in a short span. The bank's note was published on Monday morning, December 14, and reported by Investing.com and Reuters the same day."
+    ],
+    "tags": [
+      "Nvidia",
+      "BofA",
+      "Price target"
+    ],
+    "sources": [
+      [
+        "TheStreet",
+        "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027"
+      ],
+      [
+        "Morningstar / MarketWatch",
+        "https://www.morningstar.com/news/marketwatch/2026121495/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says"
+      ]
+    ],
+    "zh": {
+      "title": "美銀將輝達目標價砍至 180 美元，但維持買進",
+      "sum": "美國銀行將輝達目標價由 280 美元下調至 180 美元，大砍 100 美元、約 36%，同時維持買進評級。分析師 Vivek Arya 指出管理層與財報受到審視、市占流失至客製化晶片，以及 neocloud 融資收緊；美銀目前預估輝達 2028 年營收僅成長 13%，遠低於市場共識的 27%。",
+      "lede": "美國銀行 12 月 14 日將輝達目標價由 280 美元下調至 180 美元，大砍 100 美元、約 36%，同時維持買進評級。新目標較 127.53 美元的參考價仍有約 41% 上漲空間，美銀認為輝達目前本益比約為 2027 年獲利的 8 倍，在重建信任期間具有深厚的估值緩衝。",
+      "body": [
+        "## 三個擔憂推動這次下修",
+        "分析師 Vivek Arya 提出三個下修理由，TheStreet 報導。首先，輝達管理層與財務報告受到的審視增加，需要時間才能緩解。其次，輝達最大雲端客戶自行設計的客製化 AI 晶片構成競爭，使其市占面臨風險。第三，neocloud——出租 AI 算力的小型公司——融資收緊，可能拖慢其硬體訂單。Arya 寫道：「市場共識進一步下修，以及圍繞 AI／公司管理層的持續新聞風險，仍可能對股價造成壓力。」",
+        "## 成長預估遠低於市場共識",
+        "美國銀行目前預估輝達 2027 年與 2028 年營收分別成長 65% 與 13%，低於華爾街共識的 73% 與 27%，每股盈餘分別為 16.11 美元與 18.64 美元。美銀預估 AI 資料中心市場將由 2026 年約 6,000 億美元擴大至 2030 年的 1.9 兆美元，輝達市占由 65% 降至 48%，客製化晶片搶走市占，但營收至 2030 年仍將以年均 22% 複合成長，調整後每股盈餘年均成長 26%。",
+        "## 輝達不是華爾街唯一調降的目標",
+        "同一天，Evercore ISI 將輝達目標價由 184 美元下調至 151 美元，StoneX 由 270 美元降至 200 美元，花旗由 240 美元降至 190 美元，瑞銀由 220 美元降至 170 美元，晶片股目標價全面下修。輝達股價 12 月 14 日下跌 3.07%，收於 123.62 美元，低於 11 月 20 日低點，較 243.37 美元高點下跌約 49%。Evercore 的 Lipacis 預估，11 家 neocloud 公司計畫 2027 年部署 6.2 吉瓦算力，價值 2,110 億美元，占輝達當年整體營收的 29%。",
+        "## 買進評級建立在價格上，而非動能上",
+        "以 2027 年預估獲利 8 倍、2028 年 7 倍計算，相較費城半導體指數的 14 倍與標普 500 指數的 17 倍，美國銀行認為輝達在重建信任期間具有深厚的估值緩衝。Arya 先前對輝達的估值為 350 美元，後降至 280 美元，180 美元已是短期內第二次下修。美銀的報告於 12 月 14 日週一上午發布，Investing.com 與路透社當天報導。"
+      ]
+    }
+  },
+  {
+    "id": "bitcoin-below-44000-leverage-reset-pre-etf",
+    "cat": "Crypto",
+    "date": "Dec 16, 2026",
+    "time": "09:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/bitcoin-below-44000-leverage-reset-pre-etf.svg",
+    "alt": "Bitcoin coins on a dark surface",
+    "cover": "Bitcoin breaks below $44,000",
+    "sub": "Leverage resets as buyers wait below $41,000",
+    "title": "Bitcoin breaks below $44,000 as leverage resets to pre-ETF levels",
+    "sum": "Bitcoin fell below $44,000 on Tuesday, its lowest in more than a week, as more than $700 million in leveraged positions was liquidated in 24 hours. Futures leverage has fallen back to where it stood before US spot bitcoin ETFs began trading, while more than $250 million in buy orders waits between $38,000 and $41,000.",
+    "lede": "Bitcoin dropped below $44,000 on Tuesday, December 15, touching an intraday low near $43,654 before recovering to about $45,280. The slide wiped out leveraged bets worth more than $700 million in a day, most of them longs, and left futures leverage at its lowest since before US spot bitcoin ETFs launched.",
+    "body": [
+      "## Leverage has fallen back to where it stood before the ETFs",
+      "CryptoQuant's leverage ratio stood near 0.22 on December 16, down from readings above 0.48 in late 2024 and 2025, CoinsLightning reported. The ratio compares open positions in bitcoin perpetual futures with exchanges' Tether reserves. Traders betting on higher prices saw about $575 million in long positions liquidated during the week as bitcoin fell below $45,000. The latest decline began on December 2, when US security agencies urged a faster switch to post-quantum cryptography; no official document named Bitcoin, and its price fell to about $40,900 on December 5.",
+      "## Buyers are waiting below $41,000",
+      "Glassnode identified more than $250 million in buy orders between $38,000 and $41,000 on Binance and Coinbase, bids that have sat there since the December 5 drop. A December 16 snapshot put bitcoin near $45,554, below holders' average cost of about $51,000, according to BeInCrypto and Glassnode data. On-chain data published on December 15 showed the share of bitcoin supply held below its purchase price at its highest since 2015.",
+      "## The move tracked risk assets, not a crypto event",
+      "\"Crypto is following risk assets lower today, with nothing crypto-specific behind the move itself,\" Sean McNulty, a derivatives trader at market maker AQC Tech, told Bloomberg. The dollar reached a fresh 21-month high as markets priced an 83% chance of another Fed hike in January, the Wall Street Journal reported. US spot bitcoin ETFs lost about $289 million on Monday alone and $527 million over three sessions. The $6.3 billion hack of Binance on October 29 knocked confidence, and the funds' outflows removed a key source of price support.",
+      "\"The resumption of Bitcoin's downward trend comes amid persistently weak sentiment that has failed to rebound, even as fears of encryption-breaking threats have eased,\" Samer Hasn, senior market analyst at XS.com, said.",
+      "Options trading on Derive's platform points to a slim chance of bitcoin recovering above $55,000 by Christmas, and a 10% to 15% chance of it finishing below $40,000. Implied volatility has fallen to about 60% from 106% during the quantum scare. The Crypto Fear and Greed Index read 5 out of 100, deep in 'extreme fear.'"
+    ],
+    "tags": [
+      "Bitcoin",
+      "Crypto",
+      "ETF"
+    ],
+    "sources": [
+      [
+        "Wall Street Journal",
+        "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818"
+      ],
+      [
+        "The Straits Times",
+        "https://www.straitstimes.com/business/bitcoin-falls-below-us44000-as-rate-and-growth-fears-deepen-crypto-sell-off"
+      ],
+      [
+        "Crypto Bulletin",
+        "https://cryptobulletin.info/bitcoin-price-today-dec-16/"
+      ],
+      [
+        "CoinsLightning",
+        "https://coinslightning.com/2026/12/15/bitcoin-futures-leverage-returns-to-pre-etf-levels-as-spot-bids-cluster-below-41000/"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣跌破 4.4 萬美元，槓桿水位回到 ETF 推出前",
+      "sum": "比特幣週二跌破 4.4 萬美元，創一週多新低，24 小時內超過 7 億美元槓桿倉位遭清算。期貨槓桿已回落至美國現貨比特幣 ETF 推出前的水準，而 3.8 萬至 4.1 萬美元之間有超過 2.5 億美元買單等著接。",
+      "lede": "比特幣 12 月 15 日週二跌破 4.4 萬美元，盤中最低觸及約 43,654 美元，隨後回升至約 45,280 美元。這波下跌讓 24 小時內超過 7 億美元的槓桿倉位遭清算，多數是看漲的多單，期貨槓桿也降至美國現貨比特幣 ETF 推出以來最低。",
+      "body": [
+        "## 槓桿已回落至 ETF 推出前的水準",
+        "CryptoQuant 的槓桿比率 12 月 16 日約為 0.22，低於 2024 年底與 2025 年高於 0.48 的讀數，CoinsLightning 報導。該比率比較比特幣永續合約的未平倉量與交易所的 Tether 儲備。比特幣跌破 4.5 萬美元的當週，看漲的交易員約有 5.75 億美元多單遭清算。這波跌勢始於 12 月 2 日，當時美國安全機構呼籲加快轉向可抵禦量子電腦的密碼學；沒有任何官方文件點名比特幣，價格在 12 月 5 日跌至約 40,900 美元。",
+        "## 買盤在 4.1 萬美元下方等著",
+        "Glassnode 指出，幣安與 Coinbase 在 3.8 萬至 4.1 萬美元之間有超過 2.5 億美元買單，自 12 月 5 日大跌後就一直掛在那裡。12 月 16 日的一份快照顯示比特幣約在 45,554 美元，低於持幣者約 51,000 美元的平均成本，數據來自 BeInCrypto 與 Glassnode。12 月 15 日公布的鏈上數據顯示，處於虧損狀態的比特幣供應占比創 2015 年以來最高。",
+        "## 這波下跌跟著風險資產走，不是加密圈自己的事",
+        "「今天加密貨幣跟著風險資產一起跌，背後沒有加密圈自己的原因，」做市商 AQC Tech 的衍生品交易員 Sean McNulty 向彭博表示。美元創下 21 個月新高，市場預期聯準會 1 月再升息的機率達 83%，《華爾街日報》報導。美國現貨比特幣 ETF 週一單日流出約 2.89 億美元，三個交易日共流出 5.27 億美元。10 月 29 日幣安遭駭 63 億美元打擊了市場信心，ETF 資金流出也抽走了重要的價格支撐。",
+        "「比特幣跌勢重啟，背景是市場情緒持續疲弱、遲遲未能反彈，即便加密技術遭破解的恐懼已經緩和，」XS.com 資深市場分析師 Samer Hasn 表示。",
+        "Derive 平台的選擇權交易顯示，比特幣在聖誕節前重回 5.5 萬美元以上的機率很低，跌破 4 萬美元的機率約 10% 至 15%。隱含波動率已從量子恐慌期間的 106% 回落至約 60%。加密貨幣恐懼與貪婪指數為 5（滿分 100），仍處於「極度恐懼」區間。"
+      ]
+    }
+  },
+  {
+    "id": "core-ppi-hot-williams-higher-rates-needed",
+    "cat": "Macro",
+    "date": "Dec 16, 2026",
+    "time": "11:48",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/core-ppi-hot-williams-higher-rates-needed.svg",
+    "alt": "The US Federal Reserve building in Washington",
+    "cover": "Core inflation runs hot again",
+    "sub": "A January hike looks more likely",
+    "title": "Hot core PPI and a Fed warning lift January hike odds to 83%",
+    "sum": "US producer prices sent a mixed signal in November: the headline index fell 0.1% while core prices rose 0.4%, double what economists expected. New York Fed President John Williams said higher borrowing costs will likely be needed next year, and markets now price an 83% chance of a January rate hike.",
+    "lede": "US wholesale inflation came in hotter than expected in November, with core producer prices rising 0.4% in the month — double the 0.2% economists forecast — even as the headline index fell 0.1%. New York Fed President John Williams said higher borrowing costs will likely be needed next year, and futures markets now put an 83% chance on another quarter-point hike in January.",
+    "body": [
+      "## Core prices rose twice as fast as expected",
+      "Headline PPI fell 0.1% month over month against a 0.2% decline expected, while core PPI — excluding food, energy and trade services — rose 0.4%, a second straight 0.4% gain, according to Reuters. Headline PPI rose 5.7% year over year, below the 5.8% consensus and down from 6.3% in October, revised from 6.5%. The data \"did little to dampen expectations for further Fed rate increases,\" the Wall Street Journal reported.",
+      "## Williams said higher borrowing costs will likely be needed",
+      "Williams said higher borrowing costs \"will likely be needed next year\" to bring inflation back to its goal. The Dow dropped to session lows after Williams spoke. The Fed raised its range to 4.00%–4.25% on December 9 in a unanimous vote, its second hike of 2026, and its median projection puts the policy rate at 4.6% by the end of 2027, implying two more quarter-point hikes. CME FedWatch puts the January hike odds at 82.7%.",
+      "## Three more central banks decide this week",
+      "All 73 economists in a Reuters poll expect the European Central Bank to lift its deposit rate from 2.50% to 2.75% on Thursday, December 17, and 34 of 60 expect the Bank of England to raise Bank Rate to 4.25%. The Bank of Japan meets December 17–18, with markets pricing a 96.8% chance of a rise from 1.25% to 1.50%, its highest since 1995. The dollar traded above 162 yen, a fresh 2026 high, and reached a 21-month high on safe-haven demand.",
+      "US retail sales for November arrive Wednesday at 8:30 a.m. ET, with analysts expecting no change. The Fed's next meeting is January 26–27. The 2-year Treasury yield stood at 4.683% and the 10-year at 4.839% after Tuesday's close."
+    ],
+    "tags": [
+      "Fed",
+      "PPI",
+      "Inflation"
+    ],
+    "sources": [
+      [
+        "Investrade",
+        "https://investrade.com/market-review-december-15-2026/"
+      ],
+      [
+        "Dependability Holdings",
+        "https://dependability.us/articles/afternoon-2026-12-15/"
+      ],
+      [
+        "Markets Capital",
+        "https://markets.capital/article/usdjpy-firms-before-us-ppi-boj-decision"
+      ],
+      [
+        "FIOPO",
+        "https://fiopoin.com/news/2026-12-13/three-big-central-banks-are-expected-to-follow-the-fed-and-raise-rates.html"
+      ]
+    ],
+    "zh": {
+      "title": "核心 PPI 超預期加上聯準會官員放鷹，1 月升息機率升至 83%",
+      "sum": "美國 11 月生產者物價指數好壞參半：整體指數月減 0.1%，核心物價卻月增 0.4%，是經濟學家預期的兩倍。紐約聯邦準備銀行總裁威廉斯表示，明年可能還需要更高的借貸成本，市場預期 1 月升息的機率已達 83%。",
+      "lede": "美國 11 月批發通膨高於預期，核心生產者物價月增 0.4%，是經濟學家預測 0.2% 的兩倍，整體指數則月減 0.1%。紐約聯邦準備銀行總裁威廉斯表示，明年可能還需要更高的借貸成本，期貨市場預期 1 月再升息一碼的機率已達 83%。",
+      "body": [
+        "## 核心物價漲幅是預期的兩倍",
+        "整體 PPI 月減 0.1%，符合預期的月減 0.2%；不含食品、能源與貿易服務的核心 PPI 月增 0.4%，連續第二個月上漲 0.4%，路透社報導。整體 PPI 年增 5.7%，低於預期的 5.8%，也低於 10 月的 6.3%（自 6.5% 下修）。《華爾街日報》報導，這份數據「幾乎沒有降低市場對聯準會進一步升息的預期」。",
+        "## 威廉斯：明年可能還需要更高的借貸成本",
+        "威廉斯表示，為了讓通膨回到目標，明年「可能還需要更高的借貸成本」。威廉斯發言後，道瓊指數跌至盤中低點。聯準會 12 月 9 日將利率區間上調至 4.00% 至 4.25%，全票通過，是 2026 年第二次升息；其中位預測顯示，政策利率到 2027 年底將達 4.6%，意味還要再升息兩次、每次一碼。CME FedWatch 顯示，1 月升息機率為 82.7%。",
+        "## 本週還有三家央行要開會",
+        "路透調查的 73 位經濟學家全數預期，歐洲央行將在 12 月 17 日週四把存款利率從 2.50% 上調至 2.75%；60 位受訪者中有 34 位預期英國央行將把基準利率上調至 4.25%。日本央行 12 月 17 至 18 日開會，市場預期從 1.25% 升至 1.50% 的機率高達 96.8%，將是 1995 年以來最高。美元兌日圓升破 162，創 2026 年新高；美元指數也創下 21 個月新高。",
+        "美國 11 月零售銷售將於週三美東時間上午 8:30 公布，分析師預期持平。聯準會下次會議是 1 月 26 至 27 日。週二收盤後，2 年期美債殖利率為 4.683%，10 年期為 4.839%。"
+      ]
+    }
+  },
+  {
+    "id": "dow-nasdaq-erase-2026-gains-nvidia-lowest-since-may",
+    "cat": "US Stocks",
+    "date": "Dec 16, 2026",
+    "time": "16:05",
+    "author": "Maya Bennett",
+    "read": "2 min read",
+    "img": "assets/dow-nasdaq-erase-2026-gains-nvidia-lowest-since-may.svg",
+    "alt": "The New York Stock Exchange trading floor",
+    "cover": "Dow and Nasdaq turn negative for 2026",
+    "sub": "Nvidia at its lowest since May 2025",
+    "title": "Dow and Nasdaq erase their 2026 gains as Nvidia hits its lowest since May 2025",
+    "sum": "US stocks fell sharply on Tuesday, with the Dow down 786 points and the S&P 500 posting its lowest close since April. The Dow and the Nasdaq both ended the day lower for 2026, while Nvidia fell 3.6% to its lowest close since May 2025 — even as Oracle jumped 9.9% on its earnings beat.",
+    "lede": "US stocks ended sharply lower on Tuesday, December 15, as rate-hike fears and doubts about the AI boom overwhelmed a jump in Oracle. The Dow fell 786.04 points, or 1.62%, to 47,713.51, its fifth straight decline and its first close lower for 2026 since April; the S&P 500 fell 1.30% to 6,893.46, its lowest close since April, and the Nasdaq fell 0.87% to 23,106.43, also negative for the year.",
+    "body": [
+      "## All eleven sectors finished lower",
+      "Every S&P 500 sector closed negative, with energy down 2.4% and industrials down 1.8%, Reuters reported. Breadth was 43 advancers against 207 decliners. The S&P 500 peaked at 7,014.76 in the first hour and closed at its session low. The VIX rose to 25.26, and the Russell 2000 slipped 1.34% to 2,585.55.",
+      "## Nvidia's slide overshadowed Oracle's jump",
+      "Nvidia fell 3.56% to $119.22, below $120 and nearly 50% below its October record close, after Reuters reported the company halted China shipments of several AI chips that meet US export rules. The stock took 12.4 points off the S&P 500. Oracle rose 9.86% to $108.32, its best day since November 23, after its revenue beat and $42 billion in new contracts with Google and Meta, adding 2.0 points to the index. Apple took 8.5 points off the index and Microsoft 5.1.",
+      "## Hot core PPI set the tone",
+      "November core PPI rose 0.4%, double the 0.2% consensus, and January Fed hike odds climbed to 82.7%. JPMorgan and Jefferies both cut their year-end 2027 S&P 500 targets on Tuesday, to 7,700 and 8,200. Oil fell 2% to its lowest close in more than four months, while gold rose 1%.",
+      "\"The rising cost of capital is starting to bite. If the Fed presses on with inflation-slaying rate hikes, the pain could deepen,\" Reuters columnist Mike Dolan wrote.",
+      "November retail sales arrive Wednesday at 8:30 a.m. ET, and Micron and Nike report on Thursday. Global PMIs are also due, and Fed Vice Chair for Supervision Michelle Bowman speaks."
+    ],
+    "tags": [
+      "S&P 500",
+      "Nvidia",
+      "Stocks"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-15/"
+      ],
+      [
+        "Investrade",
+        "https://investrade.com/market-review-december-15-2026/"
+      ],
+      [
+        "FirstFeed",
+        "https://firstfeednews.com/2026/12/15/market-closing-bell-dec-15-2026/"
+      ],
+      [
+        "Swingfolio",
+        "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+      ]
+    ],
+    "zh": {
+      "title": "道瓊與納斯達克抹去 2026 年漲幅，輝達跌至 2025 年 5 月以來最低",
+      "sum": "美股週二大幅下跌，道瓊重挫 786 點，標普 500 指數創下 4 月以來最低收盤。道瓊與納斯達克雙雙轉為 2026 年以來下跌，輝達大跌 3.6%，收在 2025 年 5 月以來最低；甲骨文則因財報利多勁揚 9.9%。",
+      "lede": "美股 12 月 15 日週二大幅收低，升息憂慮與對 AI 熱潮的疑慮，壓過了甲骨文的財報利多。道瓊指數下跌 786.04 點（1.62%），收在 47,713.51 點，連續第五天下跌，也是 4 月以來首次收在 2026 年開年下方；標普 500 指數下跌 1.30%，收在 6,893.46 點，創 4 月以來最低收盤；納斯達克下跌 0.87%，收在 23,106.43 點，同樣轉為今年以來下跌。",
+      "body": [
+        "## 標普 500 十一個類股全數收黑",
+        "標普 500 十一個類股全數收低，能源股跌 2.4%、工業股跌 1.8%，路透社報導。上漲家數僅 43 家，下跌家數 207 家。標普 500 開盤第一小時曾觸及 7,014.76 點，收盤卻落在盤中最低點。VIX 恐慌指數升至 25.26，羅素 2000 指數下跌 1.34%，收在 2,585.55 點。",
+        "## 輝達的跌勢蓋過甲骨文的漲勢",
+        "輝達下跌 3.56%，收在 119.22 美元，跌破 120 美元，較 10 月歷史收盤高點低了近 50%。路透獨家報導，輝達已暫停向中國出貨數款符合美國出口規定的 AI 晶片。輝達一檔就拖累標普 500 指數 12.4 點。甲骨文勁揚 9.86%，收在 108.32 美元，創 11 月 23 日以來最佳單日表現，主因財報優於預期，加上與 Google、Meta 簽下 420 億美元新合約，為指數貢獻 2.0 點。蘋果拖累指數 8.5 點，微軟 5.1 點。",
+        "## 火熱的核心 PPI 定調",
+        "11 月核心 PPI 月增 0.4%，是預期 0.2% 的兩倍，1 月升息機率升至 82.7%。摩根大通與傑富瑞週二雙雙下修 2027 年底標普 500 目標，分別至 7,700 點與 8,200 點。油價下跌 2%，創四個多月以來最低收盤，金價則上漲 1%。",
+        "路透專欄作家 Mike Dolan 寫道：「資本成本上升開始產生衝擊。若聯準會繼續以升息對抗通膨，痛苦可能加深。」",
+        "11 月零售銷售將於週三美東時間上午 8:30 公布，週四則有美光與 Nike 公布財報。全球 PMI 數據也將出爐，聯準會監管副主席鮑曼將發表談話。"
+      ]
+    }
+  },
+  {
+    "id": "jpmorgan-cuts-sp500-7700-street-low-2027",
+    "cat": "Forecasts",
+    "date": "Dec 16, 2026",
+    "time": "17:27",
+    "author": "Jordan Hayes",
+    "read": "2 min read",
+    "img": "assets/jpmorgan-cuts-sp500-7700-street-low-2027.svg",
+    "alt": "A stock market board above the trading floor",
+    "cover": "JPMorgan turns Wall Street's biggest bear",
+    "sub": "S&P 500 target cut to 7,700 for 2027",
+    "title": "JPMorgan cuts its 2027 S&P 500 target to 7,700, the lowest on Wall Street",
+    "sum": "JPMorgan cut its year-end 2027 S&P 500 target to 7,700 from 8,200, the lowest forecast among major Wall Street firms, citing tighter financial conditions and risks to the AI investment cycle. Jefferies cut its target to 8,200 from 9,000 on the same day.",
+    "lede": "JPMorgan slashed its year-end 2027 target for the S&P 500 to 7,700 on Tuesday, December 15, down from 8,200 — the lowest forecast on Wall Street. The cut, led by global market strategist Dubravko Lakos-Bujas, came a day after Jefferies lowered its own target to 8,200 from 9,000, and five days after JPMorgan's own 2027 outlook had set the target at 8,200.",
+    "body": [
+      "## The lowest call on the Street",
+      "The new target undercuts Bank of America, which previously held the lowest major forecast at 7,800, Bloomberg reported. The median year-end 2027 target among 16 brokerages tracked by Reuters stands at 8,350. Even after the cut, JPMorgan's target implies about a 10% gain from Monday's close of 6,984.58.",
+      "## Earnings expectations came down with it",
+      "JPMorgan cut its 2027 S&P 500 earnings-per-share forecast to $415 from $430, implying about 13% growth, below the market consensus of about 16%. Jefferies expects the same $415. The bank's strategists warned that \"what has, so far, been largely a sentiment shock could increasingly morph into weaker growth, particularly if the Fed continues to tighten.\"",
+      "## The Fed and the AI cycle are the worries",
+      "Lakos-Bujas warned the Fed could prioritise containing inflation over supporting growth under Chair Kevin Warsh's approach. \"The risk is not necessarily that underlying AI compute demand has substantially weakened, but rather an erosion of the favorable financing and regulatory conditions required to sustain the current pace of investment activity,\" the strategists wrote. The bank's forward business-cycle indicator fell for a second consecutive month, and its Market Leverage Index has dropped from its highest since the financial crisis to below the 40th percentile over five months.",
+      "The cuts contrast with HSBC and Oppenheimer, which both expect roughly a 20% gain for the index by the end of next year. JPMorgan also added Microsoft to its Analyst Focus List with a $625 price target, implying about 45% upside from Monday's close."
+    ],
+    "tags": [
+      "S&P 500",
+      "JPMorgan",
+      "Forecast"
+    ],
+    "sources": [
+      [
+        "TradingView / Stocktwits (Bloomberg)",
+        "https://www.tradingview.com/news/stocktwits:440f5954a094b:0-jpmorgan-sets-wall-street-s-lowest-2027-s-p-500-target-adds-microsoft-to-top-stock-list/"
+      ],
+      [
+        "MoneyControl",
+        "https://www.moneycontrol.com/news/markets/global-markets/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027-14104771.html"
+      ],
+      [
+        "Morningstar / MarketWatch",
+        "https://www.morningstar.com/news/marketwatch/2026121527/jpmorgan-and-jefferies-slash-2027-sp-500-targets-as-kevin-warshs-fed-clouds-the-outlook"
+      ]
+    ],
+    "zh": {
+      "title": "摩根大通將標普 500 2027 年目標下修至 7,700 點，全華爾街最低",
+      "sum": "摩根大通將 2027 年底標普 500 目標從 8,200 點下修至 7,700 點，成為華爾街主要券商中最低，理由是金融條件收緊與 AI 投資週期的風險。傑富瑞同一天也將目標從 9,000 點下修至 8,200 點。",
+      "lede": "摩根大通 12 月 15 日週二將 2027 年底標普 500 目標從 8,200 點大幅下修至 7,700 點，成為華爾街最低預測。這次下修由全球市場策略主管 Dubravko Lakos-Bujas 領銜，距離傑富瑞將目標從 9,000 點下修至 8,200 點僅隔一天，也距離摩根大通自家 2027 年展望訂出 8,200 點目標僅僅五天。",
+      "body": [
+        "## 全華爾街最低的預測",
+        "新目標低於美國銀行原本全華爾街最低的 7,800 點，彭博報導。路透追蹤的 16 家券商中，2027 年底目標中位數為 8,350 點。即便下修後，摩根大通的目標仍意味著從週一收盤 6,984.58 點上漲約 10%。",
+        "## 獲利預期也跟著下修",
+        "摩根大通將 2027 年標普 500 每股盈餘預測從 430 美元下修至 415 美元，意味獲利成長約 13%，低於市場共識的約 16%。傑富瑞的預測同樣是 415 美元。該行策略師警告，「到目前為止主要還是情緒衝擊，若聯準會持續緊縮，可能逐漸演變為成長走弱。」",
+        "## 擔憂來自聯準會與 AI 週期",
+        "Lakos-Bujas 警告，在沃什（Kevin Warsh）主導的聯準會之下，聯準會可能優先控制通膨，而非支撐經濟成長。策略師寫道：「風險未必是 AI 算力需求大幅減弱，而是支撐當前投資速度的有利融資與監管條件正在流失。」該行的前瞻景氣循環指標連續第二個月下滑，市場槓桿指數也從 2026 年中金融危機以來最高點，回落至過去五個月低於 40 百分位。",
+        "這波下修與匯豐與奧本海默形成對比，後兩者都預期指數到明年底上漲約 20%。摩根大通同時將微軟納入其分析師關注名單，目標價 625 美元，較週一收盤有約 45% 上漲空間。"
+      ]
+    }
+  },
+  {
+    "id": "openai-beal-conjecture-proof-million-dollar-prize",
+    "cat": "AI Tech",
+    "date": "Dec 16, 2026",
+    "time": "19:40",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/openai-beal-conjecture-proof-million-dollar-prize.svg",
+    "alt": "Mathematical equations written in chalk on a blackboard",
+    "cover": "An AI model claims a $1 million math proof",
+    "sub": "Beal's conjecture, open since 1993",
+    "title": "OpenAI says its model proved Beal's conjecture, a $1 million math prize problem",
+    "sum": "OpenAI said an unnamed internal model produced a proof of Beal's conjecture, a number-theory problem open since 1993 that carries a $1 million prize, and a new proof of Fermat's Last Theorem. The 45-page paper and a Lean machine-check arrived on December 14–15, but no outside mathematician has publicly confirmed the proof, and the prize requires publication in a refereed journal.",
+    "lede": "OpenAI said on December 15 that an unnamed internal model has proved Beal's conjecture, a number-theory problem open since 1993 that carries a $1 million prize from the American Mathematical Society. The company posted a 45-page paper and a machine-checked Lean formalization, and the same release claims a new proof of Fermat's Last Theorem — but no mathematician outside OpenAI has publicly confirmed either proof.",
+    "body": [
+      "## The paper opens with five words",
+      "\"We prove Beal's conjecture.\" The lead paper, \"Beal's conjecture and primes of order three,\" was one of four manuscripts dated December 14 added to OpenAI's public openai/math repository on GitHub, in pull request #9. Beal's conjecture says that if x^i + y^j = z^k with all exponents at least 3, the three bases share a prime factor. It generalizes Fermat's Last Theorem, which the paper says follows as a corollary — the equal-exponent case gives a new proof of Fermat.",
+      "## The machine check takes a different route",
+      "The Lean formalization, which lets a computer check every step, passed when one independent outlet rebuilt it — but OpenAI's own notes say the Lean proof \"differs from the proof in the first paper,\" and the formalization does not cover the main results of the other three papers. Lean, Comparator and the numerical searches were not rerun while preparing the pull request. The repository describes the manuscripts as \"raw research data, rather than polished academic papers,\" and warns that unformalized results may contain errors. OpenAI has previously withdrawn results after publication.",
+      "## The prize is not in reach yet",
+      "The $1 million Beal Prize, held by the American Mathematical Society, goes only to a proof published in a refereed journal, followed by a two-year wait; a preprint on GitHub does not qualify, and there is no precedent for crediting a proof to an AI company rather than named mathematicians. The prize began at $5,000 in 1997 and rose to $1 million in 2013. Separately, all 41 statements in the Alpöge–Anonymous–Claude project passed an independent Lean check led by MIT mathematician Andrew Sutherland.",
+      "OpenAI President Greg Brockman called the moment \"a discovery renaissance,\" and CEO Sam Altman reposted the announcement with the word \"enjoy!\" The repository now holds 752 manuscripts in 380 families."
+    ],
+    "tags": [
+      "OpenAI",
+      "AI",
+      "Math"
+    ],
+    "sources": [
+      [
+        "OfficeChai",
+        "https://officechai.com/ai/openai-beals-conjecture/?ref=aibalkan.ai"
+      ],
+      [
+        "LaunchKudos",
+        "https://launchkudos.com/news/openai-beal-conjecture-proof-lean-verified-explained"
+      ],
+      [
+        "FoxVector",
+        "https://foxvector.com/stories/01a26dbf-b6c4-3348-7141-041f4473b702"
+      ],
+      [
+        "AGI Hunt",
+        "https://agihunt.info/en/daily/2026-12-16"
+      ]
+    ],
+    "zh": {
+      "title": "OpenAI 稱其模型證明了比爾猜想，懸賞 100 萬美元的數學難題",
+      "sum": "OpenAI 表示，一個未具名的內部模型證明了比爾猜想——自 1993 年懸而未決、懸賞 100 萬美元的數論難題，並給出費馬大定理的新證明。這份 45 頁論文與 Lean 機器驗證於 12 月 14 至 15 日釋出，但尚未有 OpenAI 以外的數學家公開確認，獎金也要求論文刊登於同行評審期刊。",
+      "lede": "OpenAI 12 月 15 日表示，一個未具名的內部模型已證明比爾猜想——自 1993 年懸而未決、由美國數學學會懸賞 100 萬美元的數論難題。公司公布了一份 45 頁論文與機器驗證的 Lean 形式化證明，同一批資料也聲稱給出費馬大定理的新證明——但目前沒有任何 OpenAI 以外的數學家公開確認這兩項證明。",
+      "body": [
+        "## 論文開頭只有五個字",
+        "「我們證明了比爾猜想。」這篇題為《比爾猜想與三階質數》的論文，是 12 月 14 日加入 OpenAI 公開的 openai/math GitHub 儲存庫的四份手稿之一，於 12 月 15 日透過第 9 號合併請求釋出。比爾猜想指出，若 x^i + y^j = z^k 且指數皆不小於 3，則三個底數必有共同質因數。這是費馬大定理的推廣，論文稱等指數的情況可作為推論，給出費馬大定理的新證明。",
+        "## 機器驗證走的是另一條路",
+        "Lean 形式化證明讓電腦逐行檢查每一步，一家獨立媒體重建後順利通過——但 OpenAI 自己的說明指出，Lean 證明「與第一篇論文的證明不同」，且形式化證明並未涵蓋另外三篇論文的主要結果。準備這份合併請求時，Lean、Comparator 與數值搜尋都沒有重新執行。儲存庫將這些手稿描述為「原始研究資料，而非打磨過的學術論文」，並警告未經形式化的結果可能有誤。OpenAI 過去也曾在發表後撤回結果。",
+        "## 獎金還拿不到",
+        "由美國數學學會持有的 100 萬美元比爾獎金，只頒給刊登於同行評審期刊的證明，之後還要再等兩年；GitHub 上的預印本並不符合資格，而且把證明歸功於一家 AI 公司而非具名數學家，也沒有先例。獎金 1997 年從 5,000 美元起步，2013 年提高到 100 萬美元。另外，Alpöge–Anonymous–Claude 計畫的全部 41 項陳述，已通過由麻省理工學院數學家 Andrew Sutherland 領導的獨立 Lean 驗證。",
+        "OpenAI 總裁 Greg Brockman 稱這一刻是「發現的文藝復興」，執行長 Sam Altman 轉發公告時只寫了一個字：「enjoy!」。該儲存庫目前收錄 752 份手稿，分屬 380 個家族。"
+      ]
+    }
   }
 ]
