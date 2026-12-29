@@ -4417,5 +4417,418 @@
         "TheStreet 報導，以 6 月 22 日為修正起點，費城半導體指數 171 天內已下跌 40%，美銀警告還會有約 80 天的修正、再跌 10% 至 15% 至 8,000 至 8,500 點，2027 年第一季觸底時約為預估獲利的 12 倍。該行預期雲端支出成長將由 2027 年的 56% 放緩至 2028 年的 9%，並將 2028 年晶片銷售成長預測由 12% 下調至 8%。TheStreet 寫道：「對美光多頭而言，重點在於即使目標價大砍 600 美元，緊俏的供應與 350 億美元的買回火力仍讓其成長故事延續。」"
       ]
     }
+  },
+  {
+    "id": "justin-drake-tornado-cash-exit-days",
+    "cat": "Crypto",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/justin-drake-tornado-cash-exit-days.svg",
+    "alt": "A physical ethereum coin standing on gravel",
+    "cover": "Get out in days",
+    "sub": "Drake escalates the Tornado Cash warning",
+    "title": "Ethereum's Justin Drake tells Tornado Cash users to withdraw 'over the coming days'",
+    "sum": "Ethereum researcher Justin Drake urged Tornado Cash users to withdraw their funds 'over the coming days', escalating the Ethereum Foundation's December 6 warning to act within weeks. Drake said an attack on BN254, the curve Tornado Cash uses to verify withdrawals, is plausible — and an Ethereum Foundation team has found a 'much more devastating attack' it has not yet disclosed. More than $362 million remains in the protocol.",
+    "lede": "Ethereum researcher Justin Drake told Tornado Cash users to withdraw their funds \"over the coming days\", stepping up a warning the Ethereum Foundation first issued on December 6. Drake said it is \"plausible that we will have a very bad attack on BN254\", the elliptic curve the mixer relies on to verify withdrawals, and more than $362 million still sits in the protocol.",
+    "body": [
+      "## From weeks to days",
+      "Drake spoke at a webinar hosted by Ethereum Institutional on Wednesday, Cointelegraph reported. His warning escalates the Ethereum Foundation's December 6 notice — issued by Drake and fellow researcher Antonio Sanso — which urged users to withdraw \"in the coming weeks\". That notice said BN254 \"should now be treated as insecure, including against classical, non-quantum attackers\", meaning the curve can be broken with today's computers, not only with a future quantum machine.",
+      "## The attacks keep coming",
+      "A week earlier, IoTeX co-founder Raullen Chai said his team had developed a method that sharply cuts the computing effort needed to break BN254, though it was tested against a smaller curve. Drake also pointed to a paper published on Tuesday by Tsinghua cryptographer Kaiyi Zhang, built with OpenAI's Codex, which he called a \"massive breakthrough\" in elliptic-curve attacks, even though it remains impractical. An Ethereum Foundation team of seven experts has found a \"much more devastating attack\" that has not yet been disclosed publicly, Drake said.",
+      "## The exits have slowed",
+      "Tornado Cash's ether holdings fell by nearly 43,000 ETH in the three days to December 9, compared with just over 10,000 ETH in the following seven days, according to PriFi data cited by Cointelegraph. Net withdrawals reached $80.8 million by December 13, but the pace has faded since the first rush out.",
+      "## Who else is exposed",
+      "Drake also urged institutions holding more than $1 billion in addresses with exposed public keys to move their funds \"relatively soon\". Binance said on December 5 it would migrate cold-wallet holdings to fresh addresses. Ethereum's main network and ordinary wallets are unaffected by the BN254 warning. Tornado Cash still held more than $362 million on December 17, according to ETHBEAT data cited by Cointelegraph."
+    ],
+    "tags": [
+      "Ethereum",
+      "Tornado Cash",
+      "Justin Drake"
+    ],
+    "sources": [
+      [
+        "Cointelegraph",
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ],
+      [
+        "TradingView",
+        "https://www.tradingview.com/news/cointelegraph:8335677f4094b:0-justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days/"
+      ],
+      [
+        "PostQuantumize",
+        "http://postquantumize.com/guides/bn254-warning"
+      ]
+    ],
+    "zh": {
+      "title": "以太坊研究員 Justin Drake 呼籲 Tornado Cash 用戶「在未來幾天內」提款",
+      "sum": "以太坊研究員 Justin Drake 呼籲 Tornado Cash 用戶「在未來幾天內」提領資金，將以太坊基金會 12 月 6 日「數週內提款」的警告升級。Drake 表示，針對 Tornado Cash 驗證提款所用的 BN254 橢圓曲線發動攻擊「很有可能」；以太坊基金會團隊還發現一種「更具破壞性」的攻擊，尚未公開。該協議中仍有超過 3.62 億美元資金。",
+      "lede": "以太坊研究員 Justin Drake 呼籲 Tornado Cash 用戶「在未來幾天內」提領資金，將以太坊基金會 12 月 6 日首次發出的警告升級。Drake 表示，針對 BN254 橢圓曲線發動攻擊「很有可能」，而該曲線正是 Tornado Cash 驗證提款的基礎；該協議中仍有超過 3.62 億美元資金。",
+      "body": [
+        "## 從數週縮短為數天",
+        "Cointelegraph 報導，Drake 週三在 Ethereum Institutional 主辦的網路研討會上發表上述言論。他的警告升級了以太坊基金會 12 月 6 日的通知——由 Drake 與研究員 Antonio Sanso 共同發出，當時呼籲用戶「在未來幾週內」提款。該通知指出，BN254「應被視為不安全，包括面對傳統（非量子）攻擊者」，意味著這條曲線用今天的電腦就能破解，不必等到未來的量子電腦。",
+        "## 攻擊接連出現",
+        "一週前，IoTeX 共同創辦人 Raullen Chai 表示，他的團隊已開發出一種方法，大幅降低破解 BN254 所需的運算量，不過該方法是在較小的曲線上測試。Drake 還提到清華大學密碼學家 Kaiyi Zhang 週二發表的論文，該論文以 OpenAI 的 Codex 完成，他稱之為橢圓曲線攻擊的「重大突破」，儘管目前仍不實用。Drake 說，以太坊基金會七人專家團隊還發現一種「更具破壞性」的攻擊，尚未公開。",
+        "## 提款速度已經放緩",
+        "根據 Cointelegraph 引用的 PriFi 數據，Tornado Cash 的以太幣持有量在截至 12 月 9 日的三天內減少近 43,000 枚，而隨後七天僅減少略多於 10,000 枚。截至 12 月 13 日，淨提款達 8,080 萬美元，但首波提款潮過後速度已明顯放緩。",
+        "## 還有哪些人暴露在風險中",
+        "Drake 還呼籲持有超過 10 億美元、且公鑰已暴露的地址的機構「盡快」轉移資金。幣安 12 月 5 日表示將把冷錢包資產遷移至新地址。以太坊主網與一般錢包不受 BN254 警告影響。根據 Cointelegraph 引用的 ETHBEAT 數據，Tornado Cash 截至 12 月 17 日仍持有超過 3.62 億美元。"
+      ]
+    }
+  },
+  {
+    "id": "hormuz-tanker-attacks-lift-oil-gold-slides",
+    "cat": "Macro",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/hormuz-tanker-attacks-lift-oil-gold-slides.svg",
+    "alt": "An aerial view of a red oil tanker at sea",
+    "cover": "Fire on the water",
+    "sub": "Four tankers burn as oil jumps and gold slides",
+    "title": "Oil jumps 3% as four tankers burn near Hormuz; gold slides as the dollar hits a 21-month high",
+    "sum": "Oil jumped about 3% on December 16 after Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz, with Brent settling at $86.18 and WTI at $78.34. A surprise 2.1-million-barrel draw in US crude inventories added support. Gold fell 1.44% to $3,650.27 as the dollar index hit 106.59, its highest since March 2025.",
+    "lede": "Oil jumped about 3% on Wednesday after Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz, the world's most important oil chokepoint. Brent settled at $86.18 a barrel and WTI at $78.34, both rebounding from four-month lows, while gold slid as the dollar touched its highest since March 2025.",
+    "body": [
+      "## Four tankers, two attacks",
+      "Iran's Revolutionary Guards Navy said on Wednesday that four oil tankers were on fire in the strait — two hit during ship-to-ship transfers in the eastern strait and two more in the western sector — and declared a \"new phase of management\" of the waterway, Reuters reported. Reuters said it could not independently verify the report. Separately, drone attacks hit two tankers loading fuel near Iraq's port of Basra, setting one ablaze and forcing both crews to evacuate, and a third tanker carrying Iraqi crude was attacked more than 100 nautical miles from Basra's ports. Saudi air defences intercepted a cruise missile launched by the Iran-aligned Houthis towards the region around Riyadh, the Saudi-led coalition said.",
+      "## A surprise draw added fuel",
+      "Prices also drew support from a surprise drawdown in US crude inventories. The Energy Information Administration said stocks fell by 2.1 million barrels to 422.5 million barrels in the week ended December 11, against analysts' expectations for an increase of 860,000 barrels. WTI rebounded from a four-month closing low of $76.08 on Tuesday. \"With attacks on tankers in the Strait of Hormuz on the rise again, supply concerns have resurfaced, triggering short-covering,\" Chiyoki Chen, chief analyst at Sunward Securities, told Reuters.",
+      "## Gold paid for the dollar's rise",
+      "Spot gold fell 1.44% to $3,650.27 an ounce on Wednesday, CNBC-TV18 reported, while COMEX February gold futures settled down $99.30, or 2.66%, at $3,638.80. Spot silver fell 2.02% to $41.92. The dollar index rose to 106.59, its highest since March 2025, and the 10-year real yield rose 4 basis points to 2.81%. Gold recovered about 1% in early Asian trade on Thursday.",
+      "## The strait in context",
+      "Iran has warned ships about transiting the strait without its clearance since the US–Israel war against Iran began in February, Reuters reported. Brent extended its gains in early Asian trade on Thursday, up 0.6% to $86.68, with WTI up 0.7% to $78.91."
+    ],
+    "tags": [
+      "Oil",
+      "Strait of Hormuz",
+      "Gold"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+      ],
+      [
+        "Reuters",
+        "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+      ],
+      [
+        "CNBC-TV18",
+        "https://www.cnbctv18.com/market/commodities/gold-silver-prices-recover-after-2-pc-fall-global-cues-impact-bullion-rates-20056044.htm"
+      ]
+    ],
+    "zh": {
+      "title": "荷姆茲海峽四艘油輪起火，油價大漲 3%；美元創 21 個月新高，金價重挫",
+      "sum": "伊朗革命衛隊表示荷姆茲海峽四艘油輪起火後，油價 12 月 16 日大漲約 3%，布蘭特原油收於 86.18 美元，西德州原油收於 78.34 美元。美國原油庫存意外減少 210 萬桶，也為油價提供支撐。美元指數升至 106.59，創 2025 年 3 月以來最高，金價下跌 1.44% 至 3,650.27 美元。",
+      "lede": "伊朗革命衛隊表示荷姆茲海峽四艘油輪起火後，油價週三上漲約 3%。布蘭特原油收於每桶 86.18 美元，西德州原油收於 78.34 美元，雙雙自四個月低點反彈；金價則因美元觸及 2025 年 3 月以來最高而下跌。",
+      "body": [
+        "## 四艘油輪，兩起攻擊",
+        "路透報導，伊朗革命衛隊海軍週三表示，四艘油輪在海峽起火——其中兩艘在東部海峽進行船對船轉運時遇襲，另外兩艘在西部海域——並宣布對這條水道實施「管理新階段」。路透表示無法獨立核實該說法。另外，無人機襲擊了在伊拉克巴斯拉港附近裝載燃料的兩艘油輪，其中一艘起火，兩船船員均被迫撤離；第三艘載運伊拉克原油的油輪在距離巴斯拉港逾 100 海里處遇襲。沙烏地領導的聯軍表示，沙烏地防空系統攔截了一枚由伊朗支持的胡塞武裝向利雅德地區發射的巡弋飛彈。",
+        "## 意外減少的庫存為油價添柴",
+        "美國原油庫存意外減少也支撐了油價。美國能源資訊署表示，截至 12 月 11 日當週，原油庫存減少 210 萬桶至 4.225 億桶，而分析師預期為增加 86 萬桶。西德州原油自週二創下的四個月收盤低點 76.08 美元反彈。Sunward Securities 首席分析師 Chiyoki Chen 告訴路透：「隨著荷姆茲海峽油輪遇襲事件再度增加，供應擔憂重新浮現，引發空頭回補。」",
+        "## 金價為美元走強付出代價",
+        "CNBC-TV18 報導，現貨黃金週三下跌 1.44% 至每盎司 3,650.27 美元，紐約商品交易所 2 月黃金期貨收跌 99.30 美元（2.66%）至 3,638.80 美元。現貨白銀下跌 2.02% 至 41.92 美元。美元指數升至 106.59，創 2025 年 3 月以來最高；10 年期實質殖利率上升 4 個基點至 2.81%。黃金週四亞洲早盤回升約 1%。",
+        "## 海峽的背景",
+        "路透報導，自今年 2 月美以對伊朗開戰以來，伊朗一直警告船隻未經其許可不得通過海峽。布蘭特原油週四亞洲早盤延續漲勢，上漲 0.6% 至 86.68 美元，西德州原油上漲 0.7% 至 78.91 美元。"
+      ]
+    }
+  },
+  {
+    "id": "yen-slides-162-boj-hike-friday-31-year-high",
+    "cat": "Macro",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/yen-slides-162-boj-hike-friday-31-year-high.svg",
+    "alt": "Japanese yen banknotes and coins",
+    "cover": "The yen's breaking point",
+    "sub": "Japan's currency slides past 162 before Friday",
+    "title": "Yen slides past 162 as the Bank of Japan heads for a hike to a 31-year high",
+    "sum": "The yen slid past 162 per dollar, its weakest in nearly five months, ahead of the Bank of Japan's decision on Friday, when all 70 economists polled by Reuters expect a hike to 1.5% — the highest in 31 years. Japan spent ¥15.4 trillion defending the yen in July, but Washington is less likely to join an intervention now. The dollar index held near 106.65, its highest since March 2025.",
+    "lede": "The yen slid past 162 per dollar this week, its weakest in nearly five months, days before the Bank of Japan is expected to raise its benchmark rate to 1.5% — the highest in 31 years. All 70 economists polled by Reuters expect the hike on Friday, yet even that may offer little relief for the currency.",
+    "body": [
+      "## A familiar line in the sand",
+      "The yen breached 162 for the first time since Japan intervened to support it in late July, Reuters reported. That intervention cost ¥15.4 trillion ($95 billion) after the yen sank to 163.99 per dollar, a four-decade low — and Washington joined in, fearing a rout in Japanese assets was spilling into US markets and driving up Treasury yields. That support looks less likely now: with Treasury yields falling, Washington has little incentive to intervene again, even as the yen slips past 162.",
+      "## Warnings that failed to hold the line",
+      "Japan's top currency diplomat, Atsushi Mimura, stepped up verbal warnings as the yen weakened, telling markets in November it was \"too early to forget\" the summer intervention. When the yen slid near 162 last week, Mimura said excessive moves will \"naturally be corrected\", while Finance Minister Satsuki Katayama pledged to take \"decisive action\" if needed. The jawboning has failed to stem the slide, Reuters reported.",
+      "## Friday's test",
+      "The Bank of Japan has struck a hawkish tone, including strong hints of a December hike, on concern that a weak yen is lifting import costs and fuelling inflation. The yen may fall further if two doves dissent from a widely anticipated hike, as happened in September, and much will hinge on Governor Kazuo Ueda's post-meeting briefing. The chance of intervention may also rise when market liquidity thins over the Christmas and New Year holidays.",
+      "## The dollar's side of the trade",
+      "The dollar index climbed to around 106.65 overnight, its highest since March 2025, Reuters reported, and Fed funds futures imply an 80.4% probability of a 25-basis-point increase in January, according to CME Group's FedWatch tool. The 10-year Treasury yield added 4 basis points on Thursday to 4.93%, while Japan's 10-year yield rose 10 basis points to 2.655%. The Bank of Japan announces its decision on Friday, the third of three central banks to move this week."
+    ],
+    "tags": [
+      "Yen",
+      "Bank of Japan",
+      "Dollar"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/business/japans-yen-intervention-dilemma-when-act-will-it-work-2026-12-17/"
+      ],
+      [
+        "Reuters",
+        "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17/"
+      ],
+      [
+        "Reuters",
+        "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
+      ]
+    ],
+    "zh": {
+      "title": "日圓跌破 162，日本央行料將升息至 31 年來最高",
+      "sum": "日圓跌破 162 兌一美元，創近五個月新低；日本央行將於週五公布決議，路透調查的 70 位經濟學家全數預期升息至 1.5%，為 31 年來最高。日本 7 月曾耗資 15.4 兆日圓干預匯市，但華盛頓這次較不可能加入。美元指數維持在 106.65 附近，為 2025 年 3 月以來最高。",
+      "lede": "日圓本週跌破 162 兌一美元，創近五個月新低；日本央行預料將於週五把基準利率上調至 1.5%，為 31 年來最高。路透調查的 70 位經濟學家全數預期升息，但即便如此，日圓也未必能獲得多少喘息。",
+      "body": [
+        "## 熟悉的防線",
+        "路透報導，日圓自 7 月底日本干預匯市以來首次跌破 162。當時日圓跌至 163.99，創四十年新低，日本耗資 15.4 兆日圓（950 億美元）支撐匯率，華盛頓也加入干預，擔心日本資產暴跌外溢至美國市場並推高美債殖利率。但這次的支援看來較不可能出現：隨著美債殖利率回落，華盛頓即使面對日圓跌破 162，也缺乏再次干預的動機。",
+        "## 未能守住防線的警告",
+        "日本最高外匯官員三村淳（Atsushi Mimura）隨著日圓走弱加強口頭警告，11 月時告訴市場「現在忘記夏季的干預還太早」。上週日圓逼近 162 時，三村淳表示過度波動「自然會得到修正」，財務大臣片山皋月（Satsuki Katayama）則承諾必要時將採取「果斷行動」。路透報導，這些口頭警告未能阻止日圓下滑。",
+        "## 週五的考驗",
+        "日本央行已擺出鷹派姿態，包括強烈暗示 12 月升息，擔心弱勢日圓推高進口成本、助長通膨。若兩位鴿派委員如 9 月那樣投下反對票，日圓可能進一步下跌；關鍵將是總裁植田和男（Kazuo Ueda）會後的記者會。隨著聖誕與新年假期市場流動性變薄，干預的可能性也可能升高。",
+        "## 美元這一邊",
+        "路透報導，美元指數隔夜升至約 106.65，創 2025 年 3 月以來最高；芝商所 FedWatch 工具顯示，聯邦基金期貨隱含 1 月升息 25 個基點的機率為 80.4%。10 年期美債殖利率週四上升 4 個基點至 4.93%，日本 10 年期公債殖利率上升 10 個基點至 2.655%。日本央行將於週五公布決議，是本週第三家採取行動的央行。"
+      ]
+    }
+  },
+  {
+    "id": "cerebras-jumps-17-percent-susquehanna-150-target",
+    "cat": "US Stocks",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Maya Bennett",
+    "read": "2 min read",
+    "img": "assets/cerebras-jumps-17-percent-susquehanna-150-target.svg",
+    "alt": "A close-up of a semiconductor wafer covered in chips",
+    "cover": "The inference rush",
+    "sub": "Cerebras soars on a bullish first call",
+    "title": "Cerebras jumps 17% as Susquehanna starts coverage with a $150 target",
+    "sum": "Cerebras Systems closed up 17.11% at $127.61 on December 16 after Susquehanna initiated coverage with a Positive rating and a $150 price target, implying about 38% upside from the prior close. Analyst Christopher Rolland cited growing demand for the chipmaker's low-latency AI inference chips and three new hyperscaler customers — AWS, Oracle and Microsoft — alongside OpenAI. Analysts expect revenue to more than triple in fiscal 2027.",
+    "lede": "Cerebras Systems jumped 17.11% to close at $127.61 on Wednesday, its second straight day of gains, after Susquehanna started coverage of the AI chipmaker with a Positive rating and a $150 price target. The call implies about 38% upside from Tuesday's close of $108.97 — a level the stock last touched in October.",
+    "body": [
+      "## The call behind the jump",
+      "Susquehanna analyst Christopher Rolland set the $150 target, based on his view that demand for Cerebras' low-latency inference chips will grow as hyperscalers increasingly prioritise faster token generation, The Fly reported via the Motley Fool. Seeking Alpha's report of the note said Susquehanna sees the company as \"positioned for growth\". The target sits at about nine times estimated 2027 enterprise value to sales, Investing.com reported.",
+      "## Three new hyperscalers",
+      "Rolland's thesis rests on new customers: Amazon Web Services, Oracle and Microsoft have joined OpenAI as Cerebras customers, according to the note. The company holds $26.1 billion in contracted future revenue, Chip Dispatch reported. Analysts expect revenue to more than triple in fiscal 2027, from $950 million in fiscal 2026 to $2.98 billion, and then to $7.26 billion in 2028, TIKR data showed.",
+      "## The other side of the trade",
+      "Not everyone is convinced. Canaccord rated the stock a Hold last week with a $105 price target, a notable contrast to Susquehanna. Cerebras also reported negative $10.1 million in cash from operations for 2025, the Motley Fool noted, and the shares remain about 69% below their 52-week high of $386.34, set after the company's May debut.",
+      "## What comes next",
+      "Cerebras reports fourth-quarter 2026 results in February, when a return to positive operating cash flow would make the bull case much more compelling, the Motley Fool wrote. The last time Cerebras stock traded as high as $150 was October 13, when it touched that level intraday."
+    ],
+    "tags": [
+      "Cerebras",
+      "Susquehanna",
+      "AI chips"
+    ],
+    "sources": [
+      [
+        "Motley Fool",
+        "https://www.fool.com/investing/2026/12/16/why-cerebras-stock-is-soaring-today/"
+      ],
+      [
+        "TIKR",
+        "https://www.tikr.com/blog/cerebras-soars-12-as-susquehanna-starts-coverage-with-150-target-on-low-latency-demand"
+      ],
+      [
+        "TradingView",
+        "https://www.tradingview.com/news/gurufocus:5a4f713c5094b:0-cerebras-stocks-surge-12-1-after-susquehanna-starts-coverage-with-150-target/"
+      ]
+    ],
+    "zh": {
+      "title": "Cerebras 獲 Susquehanna 首予正面評級，股價大漲 17%",
+      "sum": "Cerebras 12 月 16 日收漲 17.11% 至 127.61 美元，此前 Susquehanna 首予正面評級，目標價 150 美元，較前一收盤價隱含約 38% 上漲空間。分析師 Christopher Rolland 指出，市場對該公司低延遲 AI 推論晶片的需求正在成長，新客戶包括 AWS、甲骨文與微軟，加上既有的 OpenAI。分析師預期其 2027 財年營收將成長逾兩倍。",
+      "lede": "Cerebras 週三收漲 17.11% 至 127.61 美元，連續第二天上漲；此前 Susquehanna 首予這家 AI 晶片製造商正面評級，目標價 150 美元。該目標價較週二收盤價 108.97 美元隱含約 38% 上漲空間——股價上次觸及 150 美元是在 10 月。",
+      "body": [
+        "## 推升股價的評級",
+        "Susquehanna 分析師 Christopher Rolland 設定 150 美元目標價；據 The Fly（經 Motley Fool 報導），他的依據是超大規模雲端業者愈來愈重視更快的 token 生成速度，市場對 Cerebras 低延遲推論晶片的需求將隨之成長。Seeking Alpha 對該報告的報導稱，Susquehanna 認為該公司「處於成長的有利位置」。Investing.com 報導，該目標價約為 2027 年預估企業價值營收比的九倍。",
+        "## 三家新的超大規模客戶",
+        "Rolland 的論點建立在新客戶之上：根據該報告，AWS、甲骨文與微軟已與 OpenAI 一同成為 Cerebras 的客戶。Chip Dispatch 報導，該公司手握 261 億美元的已簽約未來營收。TIKR 數據顯示，分析師預期其營收將在 2027 財年成長逾兩倍，由 2026 財年的 9.5 億美元增至 29.8 億美元，2028 年再增至 72.6 億美元。",
+        "## 交易的另一面",
+        "並非人人都信服。Canaccord 上週給予該股持有評級，目標價 105 美元，與 Susquehanna 形成鮮明對比。Motley Fool 指出，Cerebras 2025 年營運現金流為負 1,010 萬美元；股價仍較 5 月上市後創下的 52 週高點 386.34 美元低約 69%。",
+        "## 接下來看什麼",
+        "Cerebras 將於 2 月公布 2026 年第四季財報；Motley Fool 寫道，若營運現金流恢復正值，看漲理由將更有說服力。Cerebras 股價上次觸及 150 美元是在 10 月 13 日盤中。"
+      ]
+    }
+  },
+  {
+    "id": "goldman-upgrades-cleveland-cliffs-buy-16",
+    "cat": "Forecasts",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Jordan Hayes",
+    "read": "2 min read",
+    "img": "assets/goldman-upgrades-cleveland-cliffs-buy-16.svg",
+    "alt": "Rows of steel coils inside a steel mill",
+    "cover": "Steel's long winter ends",
+    "sub": "Goldman bets prices stay high through 2027",
+    "title": "Goldman Sachs upgrades Cleveland-Cliffs to Buy and lifts its target to $16",
+    "sum": "Goldman Sachs upgraded Cleveland-Cliffs to Buy from Neutral and raised its price target to $16 from $13, saying investors underestimate how long the steel pricing cycle will last. The bank expects US steel demand to grow 2.9% in 2027, driven by non-residential construction and data-centre investment. Shares rose 4.2% to about $10.62, with the new target implying roughly 57% upside.",
+    "lede": "Goldman Sachs upgraded Cleveland-Cliffs to Buy from Neutral and raised its price target to $16 from $13, saying investors underestimate how long the steel pricing cycle will last. The shares rose 4.2% to about $10.62 on Wednesday, and the new target implies roughly 57% upside.",
+    "body": [
+      "## Higher for longer",
+      "Goldman analyst Nick Cash upgraded the steel producer, Seeking Alpha reported, saying \"investors continue to underestimate the duration of the current steel pricing cycle and the earnings and free cash flow upside\". The bank expects the pricing strength to persist well beyond what the market is pricing in.",
+      "## What drives 2027 demand",
+      "Goldman expects US steel demand to grow 2.9% in 2027, driven by non-residential construction and data-centre investment, Seeking Alpha reported. Flat-rolled supply tightness should keep hot-rolled coil prices higher for longer. Goldman also lifted its 2027 hot-rolled coil price assumption to $1,382 a short ton from $1,103, according to a summary of the note.",
+      "## A stock still down for the year",
+      "Cliffs shares are down roughly 19% to 23% in 2026 even after Wednesday's gain. The company's third-quarter revenue was $5.6 billion, and adjusted EBITDA more than doubled from the prior quarter to $612 million, its best quarter in three years, MarketCatalyst reported, citing the company.",
+      "## The call in context",
+      "MarketBeat calculated that the $16 target implies about 57% upside from the roughly $10.17 close before the upgrade. Goldman's call rests on one judgement: that steel prices stay high through 2027, with its 2027 hot-rolled coil assumption now $1,382 a short ton, up from $1,103."
+    ],
+    "tags": [
+      "Cleveland-Cliffs",
+      "Goldman Sachs",
+      "Steel"
+    ],
+    "sources": [
+      [
+        "Seeking Alpha",
+        "https://seekingalpha.com/news/4683503-cleveland-cliffs-upgraded-at-goldman-sachs-on-outlook-for-higher-for-longer-steel-prices"
+      ],
+      [
+        "Barron's",
+        "https://www.barrons.com/articles/cleveland-cliffs-goldman-buy-steel-037876e5"
+      ],
+      [
+        "MarketBeat",
+        "https://www.marketbeat.com/instant-alerts/analyst-cleveland-cliffs-nyse-clf-raised-to-buy-at-the-goldman-sachs-group-2026-12-16/"
+      ]
+    ],
+    "zh": {
+      "title": "高盛將 Cleveland-Cliffs 上調至買進，目標價升至 16 美元",
+      "sum": "高盛將 Cleveland-Cliffs 由中性上調至買進，目標價由 13 美元升至 16 美元，理由是投資人低估了本輪鋼價週期的持續時間。高盛預期美國鋼鐵需求 2027 年將成長 2.9%，由非住宅建設與資料中心投資帶動。股價上漲 4.2% 至約 10.62 美元，新目標價隱含約 57% 上漲空間。",
+      "lede": "高盛將 Cleveland-Cliffs 由中性上調至買進，目標價由 13 美元升至 16 美元，理由是投資人低估了本輪鋼價週期的持續時間。該股週三上漲 4.2% 至約 10.62 美元，新目標價隱含約 57% 上漲空間。",
+      "body": [
+        "## 高位維持更久",
+        "Seeking Alpha 報導，高盛分析師 Nick Cash 上調這家鋼鐵生產商的評級，稱「投資人持續低估本輪鋼價週期的持續時間，以及獲利與自由現金流的上行空間」。該行認為價格強勢將比市場預期的持續更久。",
+        "## 2027 年需求的驅動力",
+        "Seeking Alpha 報導，高盛預期美國鋼鐵需求 2027 年將成長 2.9%，由非住宅建設與資料中心投資帶動。扁鋼供應緊張應可使熱軋捲價格維持高位更久。根據一份對該報告的摘要，高盛還將 2027 年熱軋捲價格假設由每短噸 1,103 美元上調至 1,382 美元。",
+        "## 今年仍下跌的股票",
+        "即使週三上漲，Cliffs 股價 2026 年以來仍下跌約 19% 至 23%。該公司第三季營收為 56 億美元，調整後 EBITDA 較上一季成長逾一倍至 6.12 億美元，創三年來最佳季度，MarketCatalyst 引用公司數據報導。",
+        "## 這次評級的背景",
+        "MarketBeat 計算，16 美元目標價較升級前約 10.17 美元的收盤價隱含約 57% 上漲空間。高盛的判斷只有一個：鋼價將在 2027 年維持高位，其 2027 年熱軋捲價格假設現為每短噸 1,382 美元，高於先前的 1,103 美元。"
+      ]
+    }
+  },
+  {
+    "id": "citi-lifts-apple-target-400",
+    "cat": "Forecasts",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/citi-lifts-apple-target-400.svg",
+    "alt": "iPhones on display inside an Apple store",
+    "cover": "Apple defies the slump",
+    "sub": "Citi lifts its target as iPhones hold the line",
+    "title": "Citigroup lifts its Apple target to $400, betting iPhone demand outlasts a shrinking market",
+    "sum": "Citigroup raised its Apple price target to $400 from $365, keeping its Buy rating, as analyst Atif Malik expects iPhone shipments to grow 6% to 257 million units in 2027 even as global smartphone shipments fall 6%. The $400 target, based on 35 times estimated 2028 earnings, implies about 18% upside from the December 11 close of $338.65. Apple expects its gross margin to fall to 45–46% in the December quarter as memory costs rise.",
+    "lede": "Citigroup raised its Apple price target to $400 from $365 and kept its Buy rating, betting iPhone sales keep growing while the global smartphone market shrinks. Analyst Atif Malik expects Apple to ship 257 million iPhones in 2027, up 6%, even as Counterpoint Research expects global smartphone shipments to fall 6%.",
+    "body": [
+      "## Why Apple holds up",
+      "Malik believes Apple's strength in premium phones gives it \"a degree of insulation from broader market weakness\", Barron's reported. Rising memory prices are forcing rival phone makers to raise prices, and older and entry-level iPhones could become more attractive to customers who previously considered them too expensive, CNBC reported via TipRanks. Apple's iPhone revenue grew 17.5% year over year to $57.6 billion in the September quarter despite an estimated 1% decline in shipments, as the average wholesale price rose 19% to more than $1,000 on strong demand for Pro models, Counterpoint estimated.",
+      "## The numbers behind $400",
+      "The $400 target is based on 35 times estimated 2028 earnings per share, up from a multiple of 33 times, TipRanks reported. It implies about 18% upside from the December 11 close of $338.65. Malik expects Apple to ship 242 million iPhones in 2026, 257 million in 2027 and 276 million in 2028, implying flat, 6% and 7% annual growth. Wall Street's consensus is a Moderate Buy, with an average target of $344.29.",
+      "## The cost squeeze",
+      "Apple is not immune to rising memory costs. Chip suppliers are prioritising the AI industry, cutting memory availability for phones, Counterpoint said. Apple expects its gross margin to fall from 47.9% in the September quarter to between 45% and 46% in the December quarter, Reuters reported.",
+      "## The market behind the call",
+      "Citi expects global smartphone shipments to fall 14% in 2026 and a further 9% in 2027, before rebounding 12% in 2028. The $400 target implies a market value of about $4.92 trillion for Apple."
+    ],
+    "tags": [
+      "Apple",
+      "Citigroup",
+      "iPhone"
+    ],
+    "sources": [
+      [
+        "TipRanks",
+        "https://www.tipranks.com/news/apple-stock-gets-a-400-target-as-citi-sees-growth-despite-a-shrinking-market"
+      ],
+      [
+        "Barron's",
+        "https://www.barrons.com/articles/apple-stock-iphone-ai-siri-3684544b"
+      ],
+      [
+        "TradingView",
+        "https://www.tradingview.com/news/tradingview:fc4824315b25e:0-citigroup-maintains-apple-at-buy-raises-price-target-to-400-from-365/"
+      ]
+    ],
+    "zh": {
+      "title": "花旗將蘋果目標價上調至 400 美元，押注 iPhone 需求跑贏萎縮的市場",
+      "sum": "花旗將蘋果目標價由 365 美元上調至 400 美元，維持買進評級；分析師 Atif Malik 預期 iPhone 出貨量 2027 年將成長 6% 至 2.57 億支，儘管全球智慧型手機出貨量將下滑 6%。400 美元目標價以 2028 年預估獲利的 35 倍計算，較 12 月 11 日收盤價 338.65 美元隱含約 18% 上漲空間。蘋果預期 12 月當季毛利率將因記憶體成本上升而降至 45% 至 46%。",
+      "lede": "花旗將蘋果目標價由 365 美元上調至 400 美元，維持買進評級，押注 iPhone 銷量在全球智慧型手機市場萎縮之際仍能成長。分析師 Atif Malik 預期蘋果 2027 年將出貨 2.57 億支 iPhone，成長 6%，儘管 Counterpoint Research 預期全球智慧型手機出貨量將下滑 6%。",
+      "body": [
+        "## 蘋果為何撐得住",
+        "Barron's 報導，Malik 認為蘋果在高階手機市場的實力，使其「在整體市場疲弱面前具有一定程度的隔絕」。記憶體價格上漲迫使競爭對手調漲售價，舊款與入門款 iPhone 可能因此對原本覺得太貴的消費者更具吸引力，CNBC（經 TipRanks 報導）指出。儘管出貨量預估下滑約 1%，蘋果 9 月當季 iPhone 營收仍年增 17.5% 至 576 億美元；Counterpoint 估計，受 Pro 機型強勁需求帶動，iPhone 平均批發價上漲 19% 至逾 1,000 美元。",
+        "## 400 美元背後的數字",
+        "TipRanks 報導，400 美元目標價以 2028 年預估每股盈餘的 35 倍計算，高於先前的 33 倍；較 12 月 11 日收盤價 338.65 美元隱含約 18% 上漲空間。Malik 預期蘋果 iPhone 出貨量為 2026 年 2.42 億支、2027 年 2.57 億支、2028 年 2.76 億支，年增率分別為持平、6% 與 7%。華爾街共識為「中度買進」，平均目標價 344.29 美元。",
+        "## 成本擠壓",
+        "蘋果並非不受記憶體成本上升影響。Counterpoint 表示，晶片供應商正優先供應 AI 產業，減少了手機用記憶體的供應。路透報導，蘋果預期毛利率將由 9 月當季的 47.9% 降至 12 月當季的 45% 至 46%。",
+        "## 這次評級背後的市場",
+        "花旗預期全球智慧型手機出貨量 2026 年將下滑 14%，2027 年再下滑 9%，2028 年反彈 12%。400 美元目標價意味著蘋果市值約 4.92 兆美元。"
+      ]
+    }
+  },
+  {
+    "id": "umc-silicon-box-panel-packaging-ai-chips",
+    "cat": "AI Tech",
+    "date": "Dec 17, 2026",
+    "time": "16:00",
+    "author": "Noah Patterson",
+    "read": "2 min read",
+    "img": "assets/umc-silicon-box-panel-packaging-ai-chips.svg",
+    "alt": "A cleanroom worker inspecting a silicon wafer",
+    "cover": "Packaging the AI boom",
+    "sub": "UMC and Silicon Box target the chip bottleneck",
+    "title": "UMC and Silicon Box team up on panel-level packaging to break the AI chip bottleneck",
+    "sum": "United Microelectronics and Silicon Box announced a collaboration to commercialise fan-out panel-level packaging for AI infrastructure and chiplet products. The pair demonstrated the integration of Silicon Box's SiPlet panel interposer with UMC's silicon bridge and deep trench capacitor technologies, enabling scalable 2.5D and 3D integration of processors, memory and other dies. Demand for advanced packaging is outpacing manufacturing capacity, the companies said.",
+    "lede": "United Microelectronics and Singapore-based Silicon Box will work together to commercialise fan-out panel-level packaging for AI infrastructure, the companies said on December 16. The collaboration targets the advanced-packaging bottleneck that has limited how fast AI chips combining processors and high-bandwidth memory can be built.",
+    "body": [
+      "## What the pair demonstrated",
+      "The companies demonstrated the integration of Silicon Box's SiPlet RDL interposer platform with UMC's silicon bridge and deep trench capacitor technologies, Business Wire reported. The combination enables scalable 2.5D and 3D integration of system-on-chips, high-bandwidth memory and other dies in a single package.",
+      "## The problem it solves",
+      "Demand for advanced packaging that enables high-density integration of compute, high-bandwidth memory and power management is outpacing available manufacturing capacity, UMC said. \"Our SiPlet RDL panel interposer solution is ready to ramp,\" Silicon Box co-founder and chief executive Dr. BJ Han said in the announcement.",
+      "## Why panel-level",
+      "Fan-out panel-level packaging builds chips on large rectangular panels rather than round wafers, letting factories process more units at once. The approach is aimed at chiplet-based products, which assemble several smaller dies into one package instead of relying on a single large chip.",
+      "## The wider packaging race",
+      "The announcement came on a day chip stocks rallied broadly, with the Philadelphia Semiconductor Index up about 6%. UMC and Silicon Box gave no commercial terms or revenue estimate for the collaboration."
+    ],
+    "tags": [
+      "UMC",
+      "Silicon Box",
+      "Advanced packaging"
+    ],
+    "sources": [
+      [
+        "Business Wire",
+        "https://www.businesswire.com/news/home/20261215202390/en/UMC-and-Silicon-Box-Collaborate-to-Advance-Panel-Level-Packaging-Solution-for-AI-Chip-Integration"
+      ],
+      [
+        "UMC",
+        "https://www.umc.com/en/News/press_release/Content/technology_related/20261216"
+      ],
+      [
+        "Silicon Box",
+        "https://www.silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration"
+      ]
+    ],
+    "zh": {
+      "title": "聯電與 Silicon Box 合作面板級封裝，突破 AI 晶片瓶頸",
+      "sum": "聯電與 Silicon Box 宣布合作，將扇出型面板級封裝商業化，用於 AI 基礎設施與小晶片產品。雙方已展示將 Silicon Box 的 SiPlet 面板中介層與聯電的矽橋接與深溝槽電容技術整合，可擴展 2.5D 與 3D 整合處理器、記憶體與其他晶片。兩家公司表示，先進封裝需求已超過製造產能。",
+      "lede": "聯電與新加坡 Silicon Box 宣布合作，將扇出型面板級封裝商業化，用於 AI 基礎設施，兩家公司 12 月 16 日表示。這項合作瞄準先進封裝瓶頸——該瓶頸限制了結合處理器與高頻寬記憶體的 AI 晶片的生產速度。",
+      "body": [
+        "## 雙方展示的成果",
+        "Business Wire 報導，雙方展示了將 Silicon Box 的 SiPlet RDL 中介層平台與聯電的矽橋接及深溝槽電容技術整合。這種組合可實現系統單晶片、高頻寬記憶體與其他晶片的 2.5D 與 3D 可擴展整合。",
+        "## 要解決的問題",
+        "聯電表示，能實現運算、高頻寬記憶體與電源管理高密度整合的先進封裝需求，已超過現有製造產能。Silicon Box 共同創辦人兼執行長 BJ Han 博士在公告中表示：「我們的 SiPlet RDL 面板中介層解決方案已準備好量產。」",
+        "## 為何是面板級",
+        "扇出型面板級封裝是在大型矩形面板而非圓形晶圓上製作晶片，讓工廠一次處理更多單元。這種做法瞄準小晶片產品——將多個較小的晶片組裝在一個封裝中，而非依賴單一大型晶片。",
+        "## 更廣泛的封裝競賽",
+        "這項消息公布當天，晶片股普遍上漲，費城半導體指數上漲約 6%。聯電與 Silicon Box 未公布合作的商業條款或營收預估。"
+      ]
+    }
   }
 ]
