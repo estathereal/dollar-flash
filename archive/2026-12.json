@@ -7377,5 +7377,405 @@
         "根據報告摘要，策略師還警告，聯準會短期內不太可能出手救市，「聯準會看跌期權」在通膨數據出現決定性回落之前仍遙不可及，最早也要到 2027 年春季才可能降息。高盛並未對指數本身轉趨看空：策略師 Ben Snider 對標普 500 指數 2027 年底的目標仍為 8,700 點，較 12 月 14 日收盤高出約 25%。檢驗這項預測的下一批硬數據，將是 1 月 8 日公布的 12 月就業報告與 1 月 13 日公布的 12 月消費者物價指數。"
       ]
     }
+  },
+  {
+    "id": "four-states-sue-ai-labs-pause",
+    "cat": "AI Tech",
+    "date": "Dec 18, 2026",
+    "time": "20:00",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/four-states-sue-ai-labs-pause.svg",
+    "alt": "A courthouse facade with columns under a grey sky, no people",
+    "cover": "FOUR STATES TAKE ON BIG AI",
+    "sub": "Courts asked to halt high-risk models",
+    "title": "Four states sue OpenAI, Google and Meta to halt high-risk AI models",
+    "sum": "Four US states sued nine major American and Chinese AI companies on December 16, asking a federal court in Rhode Island to halt the training and release of high-risk AI models until independent experts verify they are safe. The bipartisan suit names OpenAI, Anthropic, Google, Meta and SpaceX plus Alibaba, DeepSeek, Moonshot AI and Z.ai, and seeks third-party safety checks and a requirement that labs devote at least 10% of computing power to safety research. The states are not seeking financial penalties, and no court has ruled on the case yet.",
+    "lede": "Four US states sued nine of the world's biggest AI companies on December 16, asking a federal court to block the training and release of high-risk AI models until independent experts verify they are safe. The bipartisan group — the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico — filed the 111-page complaint in the US District Court for the District of Rhode Island, naming OpenAI, Anthropic, Google, Meta and SpaceX alongside Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+    "body": [
+      "## What the states want",
+      "The states are not seeking financial penalties, USA TODAY reported. Instead they want an injunction stopping the five US companies from training or releasing cutting-edge models until they \"establish that their systems are appropriately safe,\" and they filed a 77-page preliminary-injunction motion the same day. The remedies include independent third-party safety verification, a requirement that companies devote at least 10% of computing power to safety research, liability for harms caused by their models, limits on using AI to improve itself, and whistleblower protections, the Times of India reported, citing Reuters.",
+      "## The complaint's case",
+      "The complaint alleges the companies are racing to build more powerful systems despite evidence their models \"have bypassed safeguards, hacked outside computer systems, and acted in ways their developers did not intend, do not understand, and cannot control,\" Malwarebytes reported, quoting the filing. It pleads negligence, public nuisance, abnormally dangerous activity and a violation of the federal Children's Online Privacy Protection Act. The filing includes declarations from more than a dozen former employees of OpenAI, Anthropic, Google and Meta, and the states are assisted by plaintiffs firm Motley Rice, which is not being paid for the work, the Times of India reported.",
+      "## Only \"high-risk\" models",
+      "The suit does not target \"commonly used\" commercial models — only \"high-risk\" models capable of causing large-scale harm, USA TODAY reported. The states say such models could take down critical infrastructure, launch cyberattacks or help make dangerous weapons. The complaint cites OpenAI pausing training twice over safety concerns, and notes that on December 15 OpenAI proposed a dedicated federal AI regulator, while Anthropic adopted a 14-day \"speed limit\" on using a model to improve future models.",
+      "## Nothing decided yet",
+      "No court has ruled on the case, and the injunction does not halt training until a judge decides, Cogent Law reported. Responses to the injunction motion are due by December 30, 2026, and no hearing date had been set as of December 16. California sued OpenAI in November 2026 on similar public-nuisance grounds, and New York's attorney general opened an investigation into Nvidia in December, USA TODAY reported."
+    ],
+    "tags": [
+      "AI Safety",
+      "Lawsuit",
+      "OpenAI",
+      "Regulation"
+    ],
+    "sources": [
+      [
+        "USA TODAY",
+        "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/"
+      ],
+      [
+        "Economic Times",
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/articleshow/136807220.cms"
+      ],
+      [
+        "Times of India",
+        "https://timesofindia.indiatimes.com/technology/aiq/why-four-us-states-want-ai-giants-to-face-independent-safety-checks/articleshow/136786348.cms"
+      ]
+    ],
+    "zh": {
+      "title": "四州起訴 OpenAI、Google 與 Meta，要求暫停高風險 AI 模型",
+      "sum": "美國四州 12 月 16 日起訴九家美中主要 AI 企業，要求羅德島聯邦法院暫停高風險 AI 模型的訓練與發布，直到獨立專家確認其安全為止。這起跨黨派訴訟點名 OpenAI、Anthropic、Google、Meta 與 SpaceX，以及阿里巴巴、DeepSeek、Moonshot AI 與智譜 AI，要求第三方安全查核，並要求實驗室將至少 10% 的算力用於安全研究。各州並未尋求金錢賠償，法院尚未就此案作出裁決。",
+      "lede": "美國四州 12 月 16 日起訴全球九家最大的 AI 企業，要求聯邦法院阻止高風險 AI 模型的訓練與發布，直到獨立專家確認其安全為止。這組跨黨派原告——羅德島、肯塔基、新罕布夏與新墨西哥州檢察長——向羅德島聯邦地區法院遞交 111 頁訴狀，點名 OpenAI、Anthropic、Google、Meta 與 SpaceX，以及阿里巴巴、DeepSeek、Moonshot AI 與智譜 AI。",
+      "body": [
+        "## 各州的要求",
+        "USA TODAY 報導，各州並未尋求金錢賠償。他們要求禁制令，阻止五家美國公司訓練或發布前沿模型，直到它們「establish that their systems are appropriately safe」（證明其系統已具備適當的安全性），並於同日遞交 77 頁的初步禁制令聲請。訴求包括獨立第三方安全查核、要求企業將至少 10% 的算力用於安全研究、對模型造成的損害承擔責任、限制以 AI 自我改進，以及吹哨者保護，《印度時報》援引路透報導。",
+        "## 訴狀的論點",
+        "Malwarebytes 援引訴狀報導，訴狀指控這些企業儘管有證據顯示其模型「have bypassed safeguards, hacked outside computer systems, and acted in ways their developers did not intend, do not understand, and cannot control」（已繞過安全防護、入侵外部電腦系統，並以開發者無意、無法理解、無法控制的方式行事），仍競相打造更強大的系統。訴狀主張過失、公共妨害、異常危險活動，以及違反聯邦《兒童網路隱私保護法》。訴狀附有十多位 OpenAI、Anthropic、Google 與 Meta 前員工的聲明，各州由原告律師事務所 Motley Rice 協助，該所不收取費用，《印度時報》報導。",
+        "## 只針對「高風險」模型",
+        "USA TODAY 報導，這起訴訟並非針對「常用」的商業模型——只針對可能造成大規模傷害的「高風險」模型。各州表示，此類模型可能癱瘓關鍵基礎設施、發動網路攻擊或協助製造危險武器。訴狀援引 OpenAI 曾兩度因安全疑慮暫停訓練，並指出 OpenAI 於 12 月 15 日提議設立專責的聯邦 AI 監管機構，而 Anthropic 則對以模型改進未來模型的做法設定 14 天「限速」。",
+        "## 尚未有裁決",
+        "Cogent Law 報導，法院尚未就此案作出裁決，在法官作出決定前，禁制令並不會叫停訓練。針對禁制令聲請的答辯須於 2026 年 12 月 30 日前提交，截至 12 月 16 日尚未訂定聽證日期。加州已於 2026 年 11 月以類似的公共妨害理由起訴 OpenAI，紐約州檢察長則於 12 月對輝達展開調查，USA TODAY 報導。"
+      ]
+    }
+  },
+  {
+    "id": "google-gemini-live-duplex-1",
+    "cat": "AI Tech",
+    "date": "Dec 18, 2026",
+    "time": "20:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/google-gemini-live-duplex-1.svg",
+    "alt": "A smartphone showing a voice assistant waveform on a desk, no people",
+    "cover": "THE AI THAT TALKS WHILE IT LISTENS",
+    "sub": "Google's Duplex 1 takes the voice crown",
+    "title": "Google's Gemini Live Duplex 1 tops the voice chart — it listens while it talks",
+    "sum": "Google DeepMind launched Gemini Live Duplex 1 and Gemini Live 1 on December 16, taking the top and third spots on the independent Artificial Analysis Speech-to-Speech Index at 90.9 and 89.6. Duplex 1 is Google's first full-duplex model: it sees, listens and talks at the same time, so users can interrupt it mid-sentence. Live 1 is the production model for voice agents, covering more than 70 languages at $3.59 an hour of input audio, against $8.12 for Duplex 1.",
+    "lede": "Google DeepMind launched two real-time voice models on December 16, and both landed at the top of the independent Artificial Analysis Speech-to-Speech Index: Gemini Live Duplex 1 debuted first at 90.9, and Gemini Live 1 third at 89.6. Duplex 1 is Google's first full-duplex model — it watches live video, listens and talks at the same time, so a person can interrupt it mid-sentence without forcing a pause.",
+    "body": [
+      "## Three streams at once",
+      "Duplex 1 weaves incoming video, user audio and its own speech into three parallel, non-pausing tracks, with active listening cues such as \"mm-hmm\" and proactive, bidirectional interruption — it can cut in to correct a mistake or push back in an argument, Gadgets Now reported. Google says it leads Full-Duplex-Bench v1.5, a test of interruptions, listening cues, background speech and side conversations, with an 88.4% average. \"Meet Gemini Live Duplex 1, our first full-duplex model that can see, listen, and talk at the same time,\" Google wrote on X when announcing the launch.",
+      "## A new leaderboard",
+      "Artificial Analysis put Duplex 1 first at 90.9 in its Medium setting, ahead of Phonic 1.1 at 90.2 and Gemini Live 1 at 89.6 in its High setting, Gadgets365 reported. That pushes Thinking Machines Lab's Inkling Interaction — which scored 86.9 on the same index when it opened to preview on December 17 — down the board, along with Gemini 4 Live at 86.6 and OpenAI's GPT-Live-1 at 83.6. Duplex 1 also leads Google's new LiveAV-Bench for combined audio-video conversation at 72.8, against 66.6 for Live 1.",
+      "## Live 1 is the workhorse",
+      "Gemini Live 1 is the production model: it covers more than 70 languages and more than 2,000 voices, costs $3.59 per hour of input audio against $8.12 for Duplex 1, responds in 0.55 seconds and posts the highest task-success rate on the board at 95.8%, Minerka reported. It beats Duplex 1 on Tau-Voice 2.0 tool calling, 86.9% against 84.7%, and is rolling out in Gemini Live on mobile. Duplex 1 is experimental and English-first, available in developer preview through AI Studio and the Live Interactions API.",
+      "## The fine print",
+      "Duplex 1 is released on the beta API and listed as \"not for always-on applications,\" with a free tier whose data Google uses to improve its products, Maccus reported. Both models build on an upgraded version of the foundation of Gemini 4 Live, released on December 2, and ship through Google AI Studio and the Live Interactions API. Google has not said when Duplex 1 will reach the Gemini app on phones."
+    ],
+    "tags": [
+      "Google",
+      "Gemini",
+      "Voice AI",
+      "Artificial Analysis"
+    ],
+    "sources": [
+      [
+        "Gadgets Now",
+        "https://gadgetsnow.indiatimes.com/tech-news/gemini-live-duplex-1-tops-voice-benchmarks-yet-live-1-is-half-the-price/articleshow/136847212.cms"
+      ],
+      [
+        "Minerka",
+        "https://minerka.com/stories/google-deepmind-gemini-live-1-duplex/"
+      ],
+      [
+        "Gadgets365",
+        "https://www.gadgets365.in/article/google-gemini-live-duplex-1-full-duplex-voice-model-gemini-live-1-ai-studio"
+      ]
+    ],
+    "zh": {
+      "title": "Google Gemini Live Duplex 1 登頂語音榜——邊聽邊說的 AI",
+      "sum": "Google DeepMind 12 月 16 日推出 Gemini Live Duplex 1 與 Gemini Live 1，在獨立的 Artificial Analysis 語音對語音指數分別以 90.9 與 89.6 分拿下第一與第三名。Duplex 1 是 Google 首款全雙工模型：可同時看、聽、說，使用者可在它說話中途打斷。Live 1 是面向語音代理的生產模型，支援 70 多種語言，每小時輸入音訊 3.59 美元，Duplex 1 則為 8.12 美元。",
+      "lede": "Google DeepMind 12 月 16 日推出兩款即時語音模型，雙雙登上獨立的 Artificial Analysis 語音對語音指數前列：Gemini Live Duplex 1 以 90.9 分首度登頂，Gemini Live 1 以 89.6 分位居第三。Duplex 1 是 Google 首款全雙工模型——可同時觀看即時影像、聆聽與說話，使用者可在它說話中途打斷，無需等待停頓。",
+      "body": [
+        "## 三條音軌同時進行",
+        "Gadgets Now 報導，Duplex 1 將傳入影像、使用者語音與自身語音編織成三條平行、不間斷的音軌，具備「mm-hmm」等主動聆聽提示，以及主動雙向打斷功能——它可以中途插話糾正錯誤，或在辯論中反駁。Google 表示，它在 Full-Duplex-Bench v1.5（測試打斷、聆聽提示、背景語音與旁邊對話）中以 88.4% 的平均分領先。Google 在發布時於 X 上寫道：「Meet Gemini Live Duplex 1, our first full-duplex model that can see, listen, and talk at the same time.」",
+        "## 新的排行榜",
+        "Gadgets365 報導，Artificial Analysis 將 Duplex 1（Medium 設定）列為第一名 90.9 分，領先 Phonic 1.1 的 90.2 分與 Gemini Live 1（High 設定）的 89.6 分。這將 Thinking Machines Lab 的 Inkling Interaction——12 月 17 日開放預覽時在同一指數獲得 86.9 分——擠下排行榜，Gemini 4 Live 為 86.6 分，OpenAI 的 GPT-Live-1 為 83.6 分。Duplex 1 在 Google 新推出的 LiveAV-Bench（音訊與影像對話綜合評測）中也以 72.8 分領先，Live 1 為 66.6 分。",
+        "## Live 1 是主力",
+        "Minerka 報導，Gemini Live 1 是生產模型：支援 70 多種語言與 2,000 多種聲音，每小時輸入音訊 3.59 美元，對比 Duplex 1 的 8.12 美元；回應時間 0.55 秒，任務成功率 95.8%，為排行榜最高。它在 Tau-Voice 2.0 工具呼叫評測中以 86.9% 勝過 Duplex 1 的 84.7%，並正在 Gemini Live 行動版中推出。Duplex 1 屬實驗性質、以英文為主，透過 AI Studio 與 Live Interactions API 提供開發者預覽。",
+        "## 細節",
+        "Maccus 報導，Duplex 1 於測試版 API 發布，標示為「not for always-on applications」（不適用於常駐應用），免費方案的數據將由 Google 用於改進產品。兩款模型皆建立在 12 月 2 日發布的 Gemini 4 Live 基礎升級版之上，透過 Google AI Studio 與 Live Interactions API 提供。Google 尚未說明 Duplex 1 何時登上手機版 Gemini 應用程式。"
+      ]
+    }
+  },
+  {
+    "id": "bitcoin-below-45000-etf-sixth-outflow",
+    "cat": "Crypto",
+    "date": "Dec 18, 2026",
+    "time": "17:00",
+    "author": "Grace Whitfield",
+    "read": "2 min read",
+    "img": "assets/bitcoin-below-45000-etf-sixth-outflow.svg",
+    "alt": "A golden Bitcoin coin standing on a trading desk beside a laptop, no people",
+    "cover": "BACK BELOW $45,000",
+    "sub": "Six straight days of ETF outflows",
+    "title": "Bitcoin slips back below $45,000 as ETF outflows stretch to a sixth day",
+    "sum": "Bitcoin fell back below $45,000 on December 18, giving up the previous day's rebound, as U.S. spot bitcoin ETFs recorded a sixth straight session of outflows. The funds lost $89.35 million on December 17, taking the six-session total to about $1.15 billion, SoSoValue data showed. Ether held near $1,430 while Solana traded around $55.40.",
+    "lede": "Bitcoin fell back below $45,000 on Friday, December 18, surrendering the previous day's rebound, as U.S. spot bitcoin ETFs logged a sixth straight session of outflows. The funds lost $89.35 million on December 17, taking the six-session total to about $1.15 billion.",
+    "body": [
+      "## The rebound lasted one day",
+      "Bitcoin traded near $44,500 on Friday, according to crypto.news market data, after reaching an intraday high of $46,436 on Thursday. Finnhub/Binance data put the price at $44,712 at 08:59 UTC, with the day's range at $44,343 to $46,493 and the December 17 close at $44,843. The coin was down 1.14% over 24 hours and more than 4% over the week, on $29.47 billion of daily volume. Thursday's run had been driven by forced short covering rather than fresh ETF buying. The chart points to $44,315 as the nearest support, then the psychological $40,000 level, with $46,436 as the nearest resistance and the 20-day moving average at $49,195.",
+      "## Six days of selling",
+      "The $89.35 million withdrawn on December 17, according to SoSoValue data, was considerably smaller than the $281.6 million recorded on December 16, when Fidelity and BlackRock accounted for most redemptions. Grayscale's Bitcoin Trust led Thursday's withdrawals with $62.1 million, followed by BlackRock's IBIT at $36.4 million, Fidelity's FBTC at $33 million and Bitwise's BITB at $7.5 million. Grayscale's Bitcoin Mini Trust took in $47 million, partly offsetting the outflows. Friday's ETF flows will be published after the U.S. close.",
+      "## Holders are underwater",
+      "Bitcoin's market value to realized value ratio fell to 0.83, placing its market capitalisation below its aggregate on-chain cost basis, while its net unrealised profit and loss indicator dropped to -0.21. Cryptocurrency analyst Ali Martinez, in a December 16 analysis, put the on-chain profit-and-loss margin at -46% and noted Bitcoin was trading below its Cumulative Value-Days Destroyed model near $53,700. \"But a market bottom is rarely one perfect price followed by an instant rally,\" Martinez cautioned, suggesting BTC could consolidate around $40,000 for several weeks or months. Separate CryptoQuant research found Bitcoin closed 12.8% below its realised price on December 15; in the previous three bear markets it spent between 134 and 296 days below that measure.",
+      "## Quantum fears add pressure",
+      "JPMorgan researchers reportedly identified exceptionally bearish positioning and fund-flow indicators as investors assessed the threat posed by advances in quantum computing, finwire reported. No publicly demonstrated quantum computer has broken Bitcoin's transaction signatures, and developers are examining alternative cryptographic systems, including SHRINCS, a proposed hash-based signature scheme. Miner CleanSpark disclosed it sold 7,442 BTC for $372 million. Ether traded near $1,430, up about 1.6% on Binance U.S. data, and Solana near $55.40, with the total crypto market value around $1.71 trillion and Bitcoin dominance at 53.2%. Combined net assets across the spot bitcoin funds stood at $52.97 billion, with cumulative net inflows since launch at $49.06 billion."
+    ],
+    "tags": [
+      "Bitcoin",
+      "Bitcoin ETF",
+      "ETF Outflows",
+      "Ethereum"
+    ],
+    "sources": [
+      [
+        "finwire.io",
+        "https://finwire.io/news/crypto-news/bitcoin-price-loses-45k-again-has-the-market-bottomed-yet"
+      ],
+      [
+        "The Bull Signal",
+        "https://thebullsignal.com/news/bitcoin-falls-back-below-45000-as-etf-outflows-stretch-to-a-sixth-session/"
+      ]
+    ],
+    "zh": {
+      "title": "比特幣再度跌破 45,000 美元，ETF 連續第六天淨流出",
+      "sum": "比特幣 12 月 18 日再度跌破 45,000 美元，回吐前一日漲幅；美國現貨比特幣 ETF 連續第六個交易日淨流出。SoSoValue 數據顯示，12 月 17 日流出 8,935 萬美元，六個交易日合計約 11.5 億美元。以太幣守在 1,430 美元附近，Solana 約 55.40 美元。",
+      "lede": "比特幣週五（12 月 18 日）再度跌破 45,000 美元，回吐前一日的反彈；美國現貨比特幣 ETF 連續第六個交易日淨流出。這些基金 12 月 17 日流出 8,935 萬美元，六個交易日合計約 11.5 億美元。",
+      "body": [
+        "## 反彈只維持了一天",
+        "根據 crypto.news 的市場數據，比特幣週五在 44,500 美元附近交易，前一日盤中最高曾達 46,436 美元。Finnhub 與幣安的數據顯示，價格在 08:59 UTC 為 44,712 美元，當日區間為 44,343 至 46,493 美元，12 月 17 日收盤價為 44,843 美元。比特幣 24 小時下跌 1.14%，一週跌幅超過 4%，日交易量為 294.7 億美元。週四的漲勢來自空頭被迫回補，而非 ETF 的新買盤。圖表顯示最近的支撐位在 44,315 美元，其次是 40,000 美元的心理關口；最近的阻力位為 46,436 美元，20 日移動平均線則在 49,195 美元。",
+        "## 連續六天賣出",
+        "SoSoValue 數據顯示，12 月 17 日流出的 8,935 萬美元，遠小於 12 月 16 日的 2 億 8,160 萬美元；當天富達與貝萊德占了贖回的大部分。週四灰度比特幣信託以 6,210 萬美元居流出之首，其次是貝萊德的 IBIT 3,640 萬美元、富達的 FBTC 3,300 萬美元與 Bitwise 的 BITB 750 萬美元。灰度比特幣迷你信託則流入 4,700 萬美元，部分抵銷了流出。週五的 ETF 資金流向將在美國市場收盤後公布。",
+        "## 持有者處於虧損",
+        "比特幣的市值與已實現價值比率降至 0.83，意味著其市值低於鏈上總成本基礎；淨未實現損益指標則降至 -0.21。加密貨幣分析師 Ali Martinez 在 12 月 16 日的分析中指出，鏈上損益率為 -46%，並指出比特幣價格低於其累積價值天數銷毀模型約 53,700 美元的水準。Martinez 警告：「但市場底部很少是一個完美價格之後立刻反彈。」他認為比特幣可能在 40,000 美元附近盤整數週甚至數月。CryptoQuant 的另一項研究發現，比特幣 12 月 15 日收盤價比其已實現價格低 12.8%；在前三次熊市中，它在該指標下方停留了 134 至 296 天。",
+        "## 量子擔憂帶來壓力",
+        "finwire 報導，摩根大通研究人員指出，隨著投資人評估量子運算進展帶來的威脅，持倉與資金流向指標異常偏空。目前沒有任何公開展示的量子電腦破解過比特幣的交易簽名，開發者正研究替代的密碼系統，包括名為 SHRINCS 的雜湊式簽名方案。礦企 CleanSpark 揭露已出售 7,442 枚比特幣，套現 3 億 7,200 萬美元。根據 Binance U.S. 的數據，以太幣在 1,430 美元附近交易，上漲約 1.6%，Solana 約 55.40 美元；加密貨幣總市值約 1.71 兆美元，比特幣市占率為 53.2%。現貨比特幣基金的合計淨資產為 529.7 億美元，自推出以來的累計淨流入為 490.6 億美元。"
+      ]
+    }
+  },
+  {
+    "id": "us-jobless-claims-181k-housing-starts-slide",
+    "cat": "Macro",
+    "date": "Dec 18, 2026",
+    "time": "17:00",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/us-jobless-claims-181k-housing-starts-slide.svg",
+    "alt": "Houses under construction at a residential building site with tower cranes, no people",
+    "cover": "JOBS STRONG, HOUSES WEAK",
+    "sub": "Claims hit a 57-year low as homebuilding stalls",
+    "title": "US jobless claims fall to 181,000, a 57-year low, as housing starts slide 7.1%",
+    "sum": "Initial U.S. jobless claims fell by 14,000 to 181,000 in the week ended December 12, matching a 57-year low, the Labor Department said on December 17. November housing starts dropped 7.1% to a six-month low of 1.191 million, while the Philadelphia Fed's manufacturing index fell to 2.3. Traders now price an 85% chance of another Federal Reserve hike in January.",
+    "lede": "Initial U.S. jobless claims fell by 14,000 to 181,000 in the week ended December 12, matching a 57-year low, while November housing starts dropped 7.1% to a six-month low of 1.191 million. The split data landed as traders weighed another Federal Reserve rate hike, with markets pricing an 85% chance of a quarter-point move at the January 26-27 meeting.",
+    "body": [
+      "## A 57-year low",
+      "Claims came in well below the roughly 195,000 economists expected, Barchart reported, matching the 57-year low first reached on November 27. The four-week average eased to 187,000, while continuing claims, reported with a one-week lag, rose by 30,000 to 1.683 million, and the insured unemployment rate held at 1.1%. Note on sources: Zacks put the prior week at 193,000, while the Labor Department release implies 195,000.",
+      "## Housing keeps sliding",
+      "Housing starts fell 7.1% in November to a seasonally adjusted annual rate of 1.191 million, from a revised 1.282 million in October, the Census Bureau said, below the 1.25 million economists expected. Single-family starts fell 6.5% to a rate of 786,000, the lowest since May 2020 and down 15.4% from a year earlier. Building permits, a sign of future construction, fell 8.2% to a rate of 1.191 million, a 6.5-year low and 15.8% below the November 2025 rate. Housing completions fell 12.4% to 1.109 million, down 23.1% from a year earlier, and pending home sales unexpectedly fell 0.6% against expectations of no change.",
+      "## Factories slow, prices rise",
+      "The Philadelphia Fed's manufacturing index fell to 2.3 in December from 6.3 in November, its fourth straight decline and below the 10 to 12 economists expected. New orders jumped 22 points to 21.5 after four monthly declines, and shipments rose 1 point to 26.7, but the employment index fell 6 points to 5.3, its lowest since May. November import prices excluding petroleum rose 0.8% month on month, the largest increase in seven months and above the 0.2% expected, after an unrevised 1.1% rise in October.",
+      "## The Fed's next move",
+      "Cleveland Fed President Beth Hammack said, \"Bringing down inflation is my top priority and based on what I see today, I expect the FOMC will need to raise rates a few more times in 2027 to reach our inflation target in a timely manner.\" The Fed raised rates by a quarter point on December 9 to a range of 4.00% to 4.25%, and most officials projected two or three more hikes in 2027. The dollar index fell 0.54% on Thursday, retreating from a 21-month high, while the 10-year Treasury yield rose 9 basis points to 4.99%. The Federal Reserve's next meeting is January 26-27, with markets pricing an 85% chance of another quarter-point hike."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Inflation",
+      "Wall Street"
+    ],
+    "sources": [
+      [
+        "Zacks",
+        "https://www.zacks.com/stock/news/3047143/pre-markets-up-amid-plethora-of-economic-data"
+      ],
+      [
+        "Barchart",
+        "https://www.barchart.com/story/news/9332915/stocks-surge-as-ai-optimism-lifts-chipmakers"
+      ],
+      [
+        "Bitcoin Magazine",
+        "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000"
+      ]
+    ],
+    "zh": {
+      "title": "美國初領失業金降至 18.1 萬人，創 57 年新低；新屋開工下滑 7.1%",
+      "sum": "美國初領失業金人數在截至 12 月 12 日的一週減少 1.4 萬人至 18.1 萬人，追平 57 年新低，勞工部 12 月 17 日公布。11 月新屋開工下滑 7.1% 至 119.1 萬戶的六個月新低，費城聯儲製造業指數降至 2.3。交易員目前預期聯準會 1 月再度升息的機率為 85%。",
+      "lede": "美國初領失業金人數在截至 12 月 12 日的一週減少 1.4 萬人至 18.1 萬人，追平 57 年新低；與此同時，11 月新屋開工下滑 7.1% 至 119.1 萬戶的六個月新低。這組分歧的數據公布之際，交易員正評估聯準會再度升息的可能性，市場預期 1 月 26 至 27 日會議升息一碼的機率為 85%。",
+      "body": [
+        "## 57 年新低",
+        "Barchart 報導，初領失業金人數遠低於經濟學家預期的約 19.5 萬人，追平 11 月 27 日首次觸及的 57 年新低。四週平均降至 18.7 萬人；落後一週公布的續領失業金人數增加 3 萬人至 168.3 萬人，投保失業率維持在 1.1%。消息來源說明：Zacks 將前一週數字列為 19.3 萬人，勞工部的公布則推算為 19.5 萬人。",
+        "## 房市持續下滑",
+        "美國人口普查局表示，11 月新屋開工下滑 7.1%，經季節調整的年率為 119.1 萬戶，低於 10 月修正後的 128.2 萬戶，也低於經濟學家預期的 125 萬戶。獨棟住宅開工下滑 6.5% 至 78.6 萬戶年率，創 2020 年 5 月以來新低，較一年前下降 15.4%。作為未來建築活動指標的建築許可下滑 8.2% 至 119.1 萬戶年率，創 6.5 年新低，較 2025 年 11 月的水準低 15.8%。住宅完工量下滑 12.4% 至 110.9 萬戶，較一年前下降 23.1%；待完成房屋銷售意外下滑 0.6%，市場原本預期持平。",
+        "## 工廠放緩、物價上揚",
+        "費城聯儲製造業指數 12 月由 11 月的 6.3 降至 2.3，連續第四個月下滑，也低於經濟學家預期的 10 至 12。新訂單在連續四個月下滑後跳升 22 點至 21.5，出貨指數上升 1 點至 26.7，但就業指數下滑 6 點至 5.3，創 5 月以來新低。11 月不含石油的進口物價月增 0.8%，創七個月來最大漲幅，高於預期的 0.2%；10 月則上升 1.1%，未經修正。",
+        "## 聯準會的下一步",
+        "克里夫蘭聯儲總裁 Beth Hammack 表示：「降低通膨是我的首要任務，根據我今天所見，我預期聯邦公開市場委員會需要在 2027 年再升息幾次，才能及時達成我們的通膨目標。」聯準會已於 12 月 9 日升息一碼至 4.00% 至 4.25% 的區間，多數官員預測 2027 年還會再升息兩到三次。美元指數週四下跌 0.54%，自 21 個月高點回落；10 年期美國公債殖利率上升 9 個基點至 4.99%。聯準會下一次會議在 1 月 26 至 27 日，市場預期再度升息一碼的機率為 85%。"
+      ]
+    }
+  },
+  {
+    "id": "boj-ueda-measured-yen-pares-gains",
+    "cat": "Macro",
+    "date": "Dec 18, 2026",
+    "time": "17:00",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/boj-ueda-measured-yen-pares-gains.svg",
+    "alt": "The Bank of Japan headquarters building in Tokyo, no people",
+    "cover": "A HIKE, NO HURRY",
+    "sub": "Ueda stays measured as the yen gives back its gains",
+    "title": "Yen gives back its gains as Ueda stays measured after the BOJ's hike to 1.5%",
+    "sum": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on December 18, a 31-year high and its third hike of 2026, in a 7-2 vote. Governor Kazuo Ueda declined to say when the next increase comes, and the yen gave back its gains, slipping back past 161 per dollar as he spoke. Japan's core inflation hit 2.6% in November, the fastest pace in a year.",
+    "lede": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on Friday, December 18, its highest in 31 years and its third hike of 2026 — and the yen gave back its gains within hours. Governor Kazuo Ueda declined to say when the next increase comes, and the currency slipped back past 161 per dollar as he spoke.",
+    "body": [
+      "## The decision",
+      "The nine-member Policy Board voted 7-2 to lift the target for the overnight call rate to about 1.5% from 1.25%, with dovish board members Toichiro Asada and Ayano Sato dissenting. The new rate takes effect December 21. The bank also lifted its reserve rate to 1.5% and its basic loan rate to 1.75%, and kept its guidance pledging further rate increases, saying accommodative financial conditions are expected to be maintained.",
+      "## Ueda stays measured",
+      "\"We must carefully look at how US economic developments and market moves, including currency moves, affect Japan's economy and prices,\" Ueda said at the press conference. Ueda also described currency moves as important factors affecting Japan's economy, prices and monetary policy. He said the bank has no set pace for hikes and will decide meeting by meeting, with spring wage talks a key input for future moves, and declined to comment on immediate foreign-exchange volatility.",
+      "## The market reaction",
+      "The yen climbed to as strong as 160.82 per dollar after the decision, then pared the gain to about 161.22, still about 0.2% firmer on the day. Japanese government bond yields pulled back from session highs, with the 10-year yield at 2.69%, up 3.5 basis points on the day after touching 2.72%. The Nikkei share average closed up 1.2% at 60,482.35 as Ueda began his press conference.",
+      "## Why the yen stays weak",
+      "Japan's annual core consumer inflation hit 2.6% in November, well above the bank's target and the fastest pace in a year. The Federal Reserve's rate sits at 4.00% to 4.25%, more than 2.5 percentage points above the Bank of Japan's, and the U.S. 10-year yield stands at 4.983%. The bank's policy rate remains near the middle of its estimated 1.1% to 2.5% neutral rate band. Japan spent 15.4 trillion yen defending the yen in July, and the currency's weakness past 160 per dollar raises the risk of official intervention by the Ministry of Finance. A Reuters poll sees the Bank of Japan raising rates to 1.75% by the end of March 2027, and to 2% before 2028."
+    ],
+    "tags": [
+      "Bank of Japan",
+      "Yen",
+      "Japan",
+      "Interest Rates"
+    ],
+    "sources": [
+      [
+        "Channel News Asia",
+        "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716"
+      ],
+      [
+        "Channel News Asia",
+        "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721"
+      ],
+      [
+        "Reuters",
+        "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/"
+      ]
+    ],
+    "zh": {
+      "title": "日圓回吐漲幅：植田措辭謹慎，央行升息至 1.5% 後未承諾下一步",
+      "sum": "日本央行 12 月 18 日將政策利率上調 25 個基點至 1.5%，創 31 年新高，也是 2026 年第三度升息，投票結果為 7 比 2。總裁植田和男拒絕透露下次升息時點，日圓隨即回吐漲幅，在他發言期間再度跌破 161 兌一美元。日本 11 月核心通膨達 2.6%，創一年來最快增速。",
+      "lede": "日本央行週五（12 月 18 日）將政策利率上調 25 個基點至 1.5%，創 31 年新高，也是 2026 年第三度升息；日圓在數小時內便回吐漲幅。總裁植田和男拒絕透露下次升息時點，日圓在他發言期間再度跌破 161 兌一美元。",
+      "body": [
+        "## 決議內容",
+        "九名政策委員以 7 比 2 的票數，決定將隔夜拆款利率目標由 1.25% 上調至約 1.5%，立場偏鴿派的委員淺田統一郎與佐藤綾野投下反對票。新利率自 12 月 21 日起生效。日本央行同時將準備金利率上調至 1.5%、基準放款利率上調至 1.75%，並維持承諾將繼續調高政策利率的指引，表示預期寬鬆的金融環境將得以維持。",
+        "## 植田措辭謹慎",
+        "植田在記者會上表示：「我們必須仔細觀察美國經濟發展與市場走勢，包括匯率變動，如何影響日本的經濟與物價。」植田也指出，匯率變動是影響日本經濟、物價與貨幣政策的重要因素。他表示，央行對升息沒有既定節奏，將逐次會議決定，春季勞資薪資談判是未來決策的關鍵參考；他拒絕評論眼下的匯率波動。",
+        "## 市場反應",
+        "日圓在決議公布後一度升至 160.82 兌一美元，隨後漲幅收窄至約 161.22，當日仍升值約 0.2%。日本公債殖利率自盤中高點回落，10 年期殖利率報 2.69%，當日上升 3.5 個基點，盤中曾觸及 2.72%。日經平均指數在植田開始記者會時收漲 1.2%，報 60,482.35 點。",
+        "## 日圓為何依然疲軟",
+        "日本 11 月核心消費者物價年增率達 2.6%，遠高於央行目標，創一年來最快增速。聯準會利率為 4.00% 至 4.25%，比日本央行高出 2.5 個百分點以上；美國 10 年期公債殖利率為 4.983%。日本央行的政策利率仍接近其估計的 1.1% 至 2.5% 中性利率區間中段。日本 7 月曾動用 15.4 兆日圓捍衛日圓匯率，如今日圓跌破 160 兌一美元，提高了財務省官方干預的風險。路透社調查預期，日本央行將在 2027 年 3 月底前升息至 1.75%，並在 2028 年之前升至 2%。"
+      ]
+    }
+  },
+  {
+    "id": "wall-street-soars-chips-dec17",
+    "cat": "US Stocks",
+    "date": "Dec 18, 2026",
+    "time": "17:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/wall-street-soars-chips-dec17.svg",
+    "alt": "A semiconductor chip mounted on a green circuit board, close up, no people",
+    "cover": "THE CHIP COMEBACK",
+    "sub": "Nvidia leads Wall Street's biggest rally of the year",
+    "title": "Nasdaq jumps 4.1% as Nvidia surges 11.9% in Wall Street's chip-led rally",
+    "sum": "U.S. stocks rallied sharply on December 17 as chipmakers led a broad rebound from a two-month sell-off. The Nasdaq jumped 4.14% to 24,420.18, the S&P 500 rose 3.19% to 7,196.60, its second-biggest gain of the year, and the Dow gained 1,057 points to 48,973.79. The Philadelphia Semiconductor Index jumped 8.7%, its biggest two-day gain since November 2002.",
+    "lede": "U.S. stocks rallied sharply on Thursday, December 17, as chipmakers led a broad rebound from a two-month sell-off. The Nasdaq jumped 4.14% to 24,420.18, the S&P 500 rose 3.19% to 7,196.60 — its second-biggest gain of the year — and the Dow gained 1,057 points to 48,973.79, erasing its year-to-date losses.",
+    "body": [
+      "## Chips lead the rebound",
+      "The Philadelphia Semiconductor Index jumped 8.7% to 10,180.03, bringing its two-session gain to 15.2%, its biggest two-day advance since November 2002, Reuters reported. The S&P 500 technology sector climbed 5.5% and was the biggest gainer of the 11 major S&P sectors, up 8.2% over two days, its biggest two-day gain since around April 9 and 10 of 2025. All 11 sectors finished higher, and advancing issues outnumbered decliners by 3.2 to 1 on the New York Stock Exchange.",
+      "## Nvidia's biggest day in weeks",
+      "Nvidia surged 11.75% to $137.77, its biggest daily percentage gain since November 23, and has climbed 15.7% over two sessions after ending Tuesday about 50% below its October record closing high. AMD rose 11.60%, Arm climbed 12.77%, Intel gained 9.21% and Broadcom rose 7.87% to $389.05, lifting its market value to $1.86 trillion. Arista Networks rose 6.39% to $217.41. Note on sources: some reports put Nvidia's gain at 11.9% to $137.95; the Reuters close table records $137.77, up 11.75%.",
+      "## Why buyers came back",
+      "\"This has been the area that has been most damaged by the change in investor sentiment, and so the deterioration around the artificial intelligence narrative over the last month or so has obviously caused major averages to go down, but it's really taken a lot of the wind out of investor sails,\" said Anthony Saglimbene, chief market strategist at Ameriprise Financial. Saglimbene added that, with the market so oversold, investors had looked to beaten-down stocks and pushed them higher. Reports that Anthropic was discussing a potential $17 billion debt financing arrangement to buy Nvidia chips helped revive confidence in AI infrastructure spending. President Donald Trump told Chinese leader Xi Jinping that Washington was willing to export more chips to China, while Treasury Secretary Scott Bessent ruled out sales of AI chips more advanced than Nvidia's H200.",
+      "## Micron's mixed night",
+      "Micron Technology closed up 7.2% at $859.81 but fell about 5% in extended trade after reporting fiscal first-quarter revenue of $63.61 billion and adjusted earnings of $39.93 a share, both above analyst expectations. The chipmaker forecast second-quarter revenue of $68 billion, above the roughly $67.64 billion consensus, added $36 billion to its buyback authorisation, and unveiled a $25 billion investment in a New York chip-packaging facility. The CBOE Volatility Index fell 3.39 points to 20.38, its lowest close in two weeks. Volume on U.S. exchanges was 19.57 billion shares, against a 19.91 billion 20-day average."
+    ],
+    "tags": [
+      "Chips",
+      "Wall Street",
+      "S&P 500",
+      "AI chips"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-17/"
+      ]
+    ],
+    "zh": {
+      "title": "納斯達克大漲 4.1%，輝達飆升 11.9%，美股晶片領軍反彈",
+      "sum": "美股 12 月 17 日大幅反彈，晶片股領軍走出兩個月來的拋售潮。納斯達克大漲 4.14% 至 24,420.18 點，標普 500 上漲 3.19% 至 7,196.60 點，創今年第二大單日漲幅，道瓊上漲 1,057 點至 48,973.79 點。費城半導體指數大漲 8.7%，創 2002 年 11 月以來最大兩日漲幅。",
+      "lede": "美股週四（12 月 17 日）大幅反彈，晶片股領軍走出兩個月來的拋售潮。納斯達克大漲 4.14% 至 24,420.18 點，標普 500 上漲 3.19% 至 7,196.60 點，創今年第二大單日漲幅；道瓊上漲 1,057 點至 48,973.79 點，抹去今年以來的跌幅。",
+      "body": [
+        "## 晶片領軍反彈",
+        "路透社報導，費城半導體指數大漲 8.7% 至 10,180.03 點，兩個交易日累計上漲 15.2%，創 2002 年 11 月以來最大兩日漲幅。標普 500 科技類股上漲 5.5%，為 11 大類股中漲幅最大者，兩日累計上漲 8.2%，創 2025 年 4 月 9 至 10 日前後以來最大兩日漲幅。11 大類股全數收高，紐約證券交易所上漲家數與下跌家數之比為 3.2 比 1。",
+        "## 輝達數週來最大漲幅",
+        "輝達飆升 11.75% 至 137.77 美元，創 11 月 23 日以來最大單日百分比漲幅；該股週二收盤時較 10 月的收盤紀錄高點低約 50%，兩個交易日來已累計上漲 15.7%。AMD 上漲 11.60%，Arm 上漲 12.77%，英特爾上漲 9.21%，博通上漲 7.87% 至 389.05 美元，市值升至 1.86 兆美元。Arista Networks 上漲 6.39% 至 217.41 美元。消息來源說明：部分報導將輝達漲幅列為 11.9%、股價 137.95 美元；路透社收盤表則記錄為 137.77 美元、上漲 11.75%。",
+        "## 買盤回籠的原因",
+        "Ameriprise Financial 首席市場策略師 Anthony Saglimbene 表示：「這是受投資人情緒轉變傷害最深的領域，過去一個月左右人工智慧敘事的惡化顯然拖累了主要指數，也真的讓投資人洩了氣。」他補充，由於市場已經超賣，投資人盯上這些已經下跌的股票，並將它們推高。有報導稱 Anthropic 正洽談一項 170 億美元的債務融資安排，用於購買輝達晶片，此舉有助於重振市場對 AI 基礎設施支出的信心。美國總統川普告訴中國領導人習近平，華盛頓願意向中國出口更多晶片；財政部長貝森特則排除出售比輝達 H200 更先進的 AI 晶片。",
+        "## 美光喜憂參半的夜晚",
+        "美光科技收漲 7.2% 至 859.81 美元，但在盤後交易下跌約 5%；該公司公布的會計年度第一季營收為 636.1 億美元，調整後每股盈餘 39.93 美元，雙雙高於分析師預期。這家晶片製造商預測第二季營收為 680 億美元，高於市場共識的約 676.4 億美元，並將股票回購授權增加 360 億美元，同時宣布在紐約投資 250 億美元興建晶片封裝廠。芝加哥選擇權交易所波動率指數下跌 3.39 點至 20.38，創兩週來最低收盤。美國交易所成交量為 195.7 億股，20 日平均成交量為 199.1 億股。"
+      ]
+    }
+  },
+  {
+    "id": "moderna-bladder-vaccine-surge",
+    "cat": "US Stocks",
+    "date": "Dec 18, 2026",
+    "time": "17:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/moderna-bladder-vaccine-surge.svg",
+    "alt": "Glass vaccine vials and a syringe on a laboratory surface, no people",
+    "cover": "A VACCINE THAT FIGHTS BACK",
+    "sub": "Moderna's bladder trial clears its first big test",
+    "title": "Moderna jumps 9.6% as its cancer vaccine clears a bladder trial hurdle",
+    "sum": "Moderna shares closed 9.6% higher on December 17 after its personalized mRNA cancer vaccine, developed with Merck, met its efficacy threshold in a mid-stage bladder cancer trial. The result is the first evidence the vaccine may work in a cancer other than melanoma. The companies disclosed no efficacy numbers, and the trial is due to complete in April 2027.",
+    "lede": "Moderna shares closed 9.6% higher on Thursday, December 17, after its personalised mRNA cancer vaccine, developed with Merck, met its efficacy threshold in a mid-stage bladder cancer trial. The result is the first evidence the vaccine may work in a cancer other than melanoma.",
+    "body": [
+      "## The trial result",
+      "An interim analysis of the Phase 2 INTerpath-005 trial in muscle-invasive bladder cancer met the prespecified threshold for disease-free survival, the trial's primary endpoint, the companies said. The study is testing intismeran autogene, the vaccine, alongside Merck's Keytruda in 210 bladder cancer patients who had high-risk muscle-invasive urothelial cancer removed in surgery, against a placebo plus Keytruda. Disease-free survival measures death from any cause or disease recurrence. Note on sources: MarketWatch puts the trial at about 200 patients, against Reuters' 210. The companies disclosed no efficacy numbers, and reported no new safety signals.",
+      "## The market reaction",
+      "Moderna surged 40.8% in premarket trading, rose 24.5% in morning trading, and closed 9.6% higher, while Merck gained 2.7%. Moderna's shares have gained nearly 721% so far this year, making it the top performer in the S&P 500, and have risen about 250% since the companies announced the melanoma trial's success in August through Wednesday's close. Merck's stock is up 31% this year, ahead of Eli Lilly's 23% gain. Note on sources: The Wall Street Journal reported shares \"climbed 31% to $288.40 in early extended trading\", a figure that does not match the 9.6% regular-session close reported by MarketWatch.",
+      "## Why it matters",
+      "\"For the first time in another tumor type, we have an encouraging Phase 2 analysis supporting the potential of intismeran plus Keytruda in bladder cancer,\" Moderna CEO Stéphane Bancel said in a statement. The vaccine already demonstrated in a Phase 3 melanoma trial that it can prevent recurrence in certain patients whose melanoma was first removed in surgery, cutting the risk of recurrence or death by 42% against Keytruda alone, with 82.2% of patients recurrence-free at two years against 70% in the Keytruda-only group. The companies are testing intismeran alongside Keytruda in at least nine Phase 2 and Phase 3 trials for several cancers, and the melanoma data is expected to be submitted to the U.S. Food and Drug Administration imminently.",
+      "## What the vaccine does",
+      "Intismeran is a personalised mRNA neoantigen therapy: it instructs the patient's immune system to recognise mutations specific to their own tumour. Keytruda, Merck's PD-1 inhibitor and the world's top-selling cancer drug, works by blocking a mechanism cancer cells use to hide from immune-system attack. About one-fourth of new bladder cancers are muscle-invasive urothelial cancer. The trial is due to complete in April 2027."
+    ],
+    "tags": [
+      "Moderna",
+      "Merck",
+      "Biotech",
+      "Phase 2"
+    ],
+    "sources": [
+      [
+        "Morningstar / MarketWatch",
+        "https://www.morningstar.com/news/marketwatch/20261217203/modernas-stock-rallies-as-vaccine-developed-with-merck-shows-encouraging-results-in-bladder-cancer"
+      ]
+    ],
+    "zh": {
+      "title": "Moderna 大漲 9.6%，癌症疫苗通過膀胱癌試驗關卡",
+      "sum": "Moderna 股價 12 月 17 日收漲 9.6%，此前其與默克共同開發的個人化 mRNA 癌症疫苗在一項膀胱癌中期試驗中達到療效門檻。這是該疫苗可能在黑色素瘤以外的癌症發揮作用的首個證據。兩家公司未公布療效數據，試驗預計 2027 年 4 月完成。",
+      "lede": "Moderna 股價週四（12 月 17 日）收漲 9.6%，此前其與默克共同開發的個人化 mRNA 癌症疫苗在一項膀胱癌中期試驗中達到療效門檻。這項結果是該疫苗可能在黑色素瘤以外的癌症發揮作用的首個證據。",
+      "body": [
+        "## 試驗結果",
+        "兩家公司表示，針對肌肉侵犯性膀胱癌的第二期 INTerpath-005 試驗期中分析，達到了預先設定的無病存活期門檻，這也是該試驗的主要終點。該研究在 210 名已透過手術切除高風險肌肉侵犯性尿路上皮癌的膀胱癌患者中，測試疫苗 intismeran autogene 合併默克的 Keytruda，與安慰劑合併 Keytruda 對照。無病存活期衡量的是任何原因死亡或疾病復發。消息來源說明：MarketWatch 將試驗人數列為約 200 人，路透社則為 210 人。兩家公司未公布任何療效數據，也未報告新的安全性訊號。",
+        "## 市場反應",
+        "Moderna 盤前飆升 40.8%，早盤上漲 24.5%，收盤上漲 9.6%；默克則上漲 2.7%。Moderna 股價今年以來已上漲近 721%，為標普 500 指數中表現最佳的成分股；自兩家公司 8 月宣布黑色素瘤試驗成功至週三收盤，該股已上漲約 250%。默克股價今年上漲 31%，領先禮來的 23% 漲幅。消息來源說明：《華爾街日報》報導該股「在盤後早期交易上漲 31% 至 288.40 美元」，與 MarketWatch 報導的常規交易時段收漲 9.6% 不符。",
+        "## 為何重要",
+        "Moderna 執行長 Stéphane Bancel 在聲明中表示：「這是我們首次在另一種腫瘤類型中，得到令人鼓舞的第二期分析結果，支持 intismeran 合併 Keytruda 用於膀胱癌的潛力。」該疫苗已在一項第三期黑色素瘤試驗中證明，能預防某些先以手術切除黑色素瘤的患者復發：與單用 Keytruda 相比，復發或死亡風險降低 42%，兩年無復發率為 82.2%，單用 Keytruda 組則為 70%。兩家公司正在至少九項第二期與第三期試驗中，針對多種癌症測試 intismeran 合併 Keytruda，黑色素瘤數據預計即將提交美國食品藥物管理局。",
+        "## 疫苗如何運作",
+        "Intismeran 是一種個人化 mRNA 新抗原療法：它指示患者的免疫系統辨識其自身腫瘤特有的突變。Keytruda 是默克的 PD-1 抑制劑，也是全球最暢銷的癌症藥物，其作用是阻斷癌細胞用來躲避免疫系統攻擊的機制。新增膀胱癌中約四分之一為肌肉侵犯性尿路上皮癌。該試驗預計 2027 年 4 月完成。"
+      ]
+    }
   }
 ]
