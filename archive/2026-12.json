@@ -8631,5 +8631,435 @@
         "《Motley Fool》指出，納入指數並不會改變 Anthropic 的業務本身；而對手 OpenAI 未達內部成長目標的消息，則引出一個問題：AI 需求是否真如投資人所想的那般取之不盡——抑或 Anthropic 只是在一場零和競賽中搶走了客戶。ETF.net 報導，密西根大學 12 月消費者信心終值由 11 月的 51.5 升至 56.4，世界大型企業聯合會領先指標 11 月下降 0.5%。Anthropic 將於 12 月 21 日星期一開盤前納入納斯達克 100 指數。"
       ]
     }
+  },
+  {
+    "id": "anthropic-opus-blocks-pretraining",
+    "cat": "AI Tech",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/anthropic-opus-blocks-pretraining.svg",
+    "alt": "A laptop screen showing lines of code on a desk in a dim office, no people visible",
+    "cover": "CLAUDE REFUSES TO TEACH",
+    "sub": "Anthropic draws a line around the research that builds better models",
+    "title": "Anthropic's next Opus will refuse to help build better language models",
+    "sum": "Anthropic said on December 18 that its next Opus model will refuse requests about pretraining large language models, covering training data, tokenizers, architectures, optimizers and scaling at all model sizes. The company has also quietly trained its public models since Claude Fable 5.2 to improve more slowly at this kind of work, aiming to keep them from advancing far beyond Claude Opus 5.5.",
+    "lede": "Anthropic will block its next Opus model from helping anyone research how large language models are pretrained, the company said on December 18, in its most direct attempt yet to slow the spread of techniques that make AI models cheaper and faster to build. The refusal covers five areas — training data, tokenizers, model architectures, optimizers and scaling — and applies to every user by default, with blocked work falling back to an earlier Claude model. Anthropic says US labs are rarely more than six to 12 months ahead of the best Chinese models.",
+    "body": [
+      "## What gets blocked",
+      "Starting with the next Opus model, Claude will refuse work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes, according to Anthropic's December 18 post by co-founder and Responsible Scaling Officer Sam McCandlish. The blocks are visible to the user: in Anthropic's apps, blocked work falls back automatically to an earlier Claude model, while API developers can opt in to the same fallback. Anthropic says the blocks apply to everyone by default because it often cannot tell who is behind a request.",
+      "## What stays open",
+      "Most reinforcement-learning and GPU kernel work will not be blocked on the next Opus, though Anthropic says it expects to add more blocks to future models, possibly including reinforcement learning. Coding and machine-learning work on models other than LLMs — such as financial models, recommendation systems or fraud prevention tools — is not targeted, the company said. Anthropic also admits the filter will misfire, warning that some legitimate research and some unrelated work will be caught.",
+      "\"We expect this approach to be unpopular, and we know it's already frustrated some of our customers,\" McCandlish wrote in the December 18 post, \"Expanding our safeguards on AI research,\" published by Anthropic.",
+      "## The slower training already under way",
+      "Separately from the blocks, Anthropic says it has changed how it trains publicly released models since launching Claude Fable 5.2 in November, so each new model improves more slowly at developing pretraining methods, AI architectures and kernels. The company has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new frontier model on capabilities research.",
+      "## The scores barely moved",
+      "Its published comparison shows Fable 5.2 scoring 1,137 against 1,118 on an internal honesty rating and 86.7 against 87.3 on a hallucination test versus a version trained without the changes, Growth Engineer reported, citing Anthropic's figures, with coding and machine-learning task scores all within noise. No release date has been given for the next Opus model."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI Safety",
+      "Pretraining"
+    ],
+    "sources": [
+      [
+        "Channel News Asia",
+        "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
+      ],
+      [
+        "Growth Engineer",
+        "https://growthengineer.ai/news/anthropic-to-block-llm-pretraining-research-on-its-next-opus-model"
+      ]
+    ],
+    "zh": {
+      "title": "Anthropic 下一代 Opus 將拒絕協助訓練更好的語言模型",
+      "sum": "Anthropic 於 12 月 18 日表示，下一代 Opus 模型將拒絕回答關於大型語言模型預訓練的問題，範圍涵蓋訓練資料、分詞器、架構、優化器與擴展，適用於所有模型規模。該公司也透露，自 Claude Fable 5.2 起已調整公開模型的訓練方式，讓其在這類研究上的進步放慢，目標是不讓新模型在該領域大幅超越 Claude Opus 5.5。",
+      "lede": "Anthropic 於 12 月 18 日表示，下一代 Opus 模型將拒絕協助任何人研究大型語言模型的預訓練方法，這是該公司迄今最直接的一步，目的是減緩讓 AI 模型更便宜、更快打造的技術擴散。拒絕範圍涵蓋五個領域——訓練資料、分詞器、模型架構、優化器與擴展——預設適用於所有使用者，被拒的工作會自動退回較舊的 Claude 模型。Anthropic 表示，美國實驗室領先中國最佳模型的幅度很少超過 6 到 12 個月。",
+      "body": [
+        "## 哪些會被擋下",
+        "根據 Anthropic 共同創辦人暨 Responsible Scaling Officer Sam McCandlish 於 12 月 18 日發表的文章，從下一代 Opus 模型開始，Claude 將拒絕處理大型語言模型的預訓練資料、分詞器、模型架構、優化器與擴展相關工作，適用於所有模型規模。被擋下的工作對使用者是可見的：在 Anthropic 的應用程式中會自動退回較舊的 Claude 模型，API 開發者則可選擇加入同樣的退回機制。Anthropic 表示，由於經常無法判斷請求者身分，因此預設對所有人適用。",
+        "## 哪些不受影響",
+        "下一代 Opus 大多不會擋下強化學習與 GPU 核心相關工作，但 Anthropic 表示，未來模型預計會加入更多限制，可能包括強化學習。非大型語言模型的程式與機器學習工作——例如金融模型、推薦系統或詐騙防範工具——不在限制範圍內，該公司如此表示。Anthropic 也承認篩選機制會出錯，警告部分正當研究與無關工作會被誤擋。",
+        "「我們預期這種做法不會受歡迎，也知道它已經讓一些客戶感到不滿，」McCandlish 在 Anthropic 於 12 月 18 日發表的文章〈Expanding our safeguards on AI research〉中寫道。",
+        "## 已經在進行的放慢訓練",
+        "除了請求層級的限制之外，Anthropic 表示，自 11 月推出 Claude Fable 5.2 起，已改變公開模型的訓練方式，讓每個新模型在開發預訓練方法、AI 架構與核心方面的進步放慢。該公司也已將下一次大型預訓練延後至少六週，並正在測試新前沿模型用於能力研究前 14 天的等待期。",
+        "## 分數幾乎沒變",
+        "該公司公布的對照數據顯示，Fable 5.2 在內部誠實度評分上為 1,137 分，對照未採用新訓練方式的版本為 1,118 分；幻覺測試為 86.7 分對 87.3 分，Growth Engineer 引用 Anthropic 數據報導，程式與機器學習任務分數皆在誤差範圍內。下一代 Opus 模型尚未公布發表日期。"
+      ]
+    }
+  },
+  {
+    "id": "nvidia-neocloud-vetting",
+    "cat": "AI Tech",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/nvidia-neocloud-vetting.svg",
+    "alt": "Rows of server racks with blinking green status lights inside a data center, no people visible",
+    "cover": "KNOW YOUR CUSTOMER'S CUSTOMER",
+    "sub": "Nvidia pushes export-control checks down the cloud supply chain",
+    "title": "Nvidia tells AI cloud providers to vet their customers' customers",
+    "sum": "Nvidia is asking AI cloud providers known as neoclouds to vet the companies that use its chips through their own customers, and to report known or suspected export-control violations directly to the company, according to compliance documents seen by CNBC on December 18. The move follows a US rule that took effect on November 19 curbing Chinese firms' remote access to advanced AI chips, and neoclouds expect the extra checks to delay some chip shipments.",
+    "lede": "Nvidia has told the AI cloud providers that rent out its chips to start vetting their customers' customers, turning a one-time screening before delivery into an ongoing obligation for as long as capacity is rented, according to compliance documents reviewed by CNBC on December 18. Providers must also hand Nvidia records of those checks on request and report any known or suspected breach of US export controls directly to the company. Two people familiar with the matter told CNBC the extra checks are expected to delay some Nvidia chip shipments.",
+    "body": [
+      "## Three new duties",
+      "The documents ask neoclouds to do three things, as reported by CNBC: vet the companies that access computing power downstream of their direct customers, keep vetting for as long as the capacity is in use rather than only at signup, and give Nvidia records of the checks when asked. Before this, Nvidia usually screened the companies renting compute before the chips were delivered, a neocloud operator and a data center developer told CNBC on condition of anonymity. Nvidia declined to comment on the requirements, and the Commerce Department's Bureau of Industry and Security did not respond to CNBC.",
+      "## The rule behind it",
+      "The documents went out after the Bureau of Industry and Security released an interim final rule on remote access to advanced AI chips and servers, announced on November 16 and effective November 19. The rule counts computing power supplied for a covered company through another business, including when a renter trains a model for that company, and an exporter needs a license if a data center supplies more than 12 million aggregate TPP of processing performance to covered companies. Data centers already providing covered access above the threshold on November 19 have until February 17, 2027 to obtain authorization to continue.",
+      "\"It was 'nearly impossible' for a chipmaker to know who uses its chips several layers down the supply chain,\" Nvidia CEO Jensen Huang told the Senate Banking Committee on December 3, as reported by CNBC via Dealroom — placing the problem, in his words, \"somewhere down the road from our customer's customer's customer.\"",
+      "## Part of a wider crackdown",
+      "On November 30, Nvidia announced an expanded export control program making Fleet Intelligence, its GPU-tracking software, mandatory for neoclouds operating outside the United States; the tool already covers more than 100,000 data center GPUs, according to Quantumrun. Days earlier, Nvidia had said it would keep ownership of the AI systems it leases to regional cloud providers, which also requires providers to name their end users.",
+      "## Small deals feel it too",
+      "The compliance burden reaches small deals too: Wei Fei, a salesperson at Singapore reseller SourceIT, said buying a small cluster of server racks now takes 12 months instead of eight, Winbuzzer reported."
+    ],
+    "tags": [
+      "Nvidia",
+      "Export Controls",
+      "Neoclouds",
+      "AI Chips"
+    ],
+    "sources": [
+      [
+        "Winbuzzer",
+        "https://winbuzzer.com/2026/12/18/nvidia-asks-ai-cloud-providers-to-vet-their-customers-customers-xcxwbn/"
+      ],
+      [
+        "Quantumrun",
+        "https://www.quantumrun.com/nvidia-orders-ai-cloud-providers-to-vet-their-customers-customers/"
+      ],
+      [
+        "Dealroom",
+        "https://dealroom.co/news/183457-nvidia-makes-gpu-renters-police-chip-use-after-nov-19-china-rule/"
+      ]
+    ],
+    "zh": {
+      "title": "輝達要求 AI 雲端業者審查客戶的客戶",
+      "sum": "根據 CNBC 於 12 月 18 日取得的合規文件，輝達要求被稱為 neocloud 的 AI 雲端業者，審查透過其客戶使用輝達晶片的公司，並將已知或疑似違反出口管制的情況直接通報輝達。此舉源於美國一項 11 月 19 日生效的規定，限制中國企業遠端使用先進 AI 晶片；neocloud 業者預期，額外審查將延遲部分晶片出貨。",
+      "lede": "根據 CNBC 於 12 月 18 日取得的合規文件，輝達已要求出租其晶片的 AI 雲端業者開始審查客戶的客戶，將原本出貨前的一次性篩查，變成租用期間持續進行的義務。業者還必須應輝達要求提供審查紀錄，並將任何已知或疑似違反美國出口管制的情況直接通報輝達。兩名知情人士告訴 CNBC，額外審查預計將延遲部分輝達晶片出貨。",
+      "body": [
+        "## 三項新義務",
+        "根據 CNBC 的報導，文件要求 neocloud 業者做到三件事：審查透過其直接客戶使用算力的公司、在租用期間持續審查而非僅在簽約時檢查一次，以及在輝達要求時提供審查紀錄。在此之前，輝達通常在晶片出貨前篩查租用算力的公司，一名 neocloud 營運商與一名資料中心開發商匿名向 CNBC 表示。輝達拒絕就這些要求置評，美國商務部產業安全局也未回應 CNBC。",
+        "## 背後的規定",
+        "這些文件是在美國商務部產業安全局發布關於先進 AI 晶片與伺服器遠端存取的臨時最終規定後發出的，該規定於 11 月 16 日公布、11 月 19 日生效。規定將透過另一家企業為受管制公司提供的算力計入在內，包括租戶為該公司訓練模型的情況；若資料中心向受管制公司提供的算力超過 1,200 萬 TPP（總處理效能），出口商須取得許可。11 月 19 日當天已提供超門檻受管制存取的資料中心，須在 2027 年 2 月 17 日前取得授權才能繼續。",
+        "輝達執行長黃仁勳於 12 月 3 日在參議院銀行委員會上表示，晶片製造商要知道數層供應鏈之外的晶片使用者是「幾乎不可能的」（據 CNBC 經 Dealroom 報導），他將問題定位在「我們客戶的客戶的客戶那條路的下游」。",
+        "## 更廣泛收緊的一部分",
+        "11 月 30 日，輝達宣布擴大出口管制計畫，要求美國境外的 neocloud 業者強制使用其 GPU 追蹤軟體 Fleet Intelligence；據 Quantumrun 報導，該工具已覆蓋超過 10 萬顆資料中心 GPU。幾天前，輝達還表示將保留其出租給區域雲端業者的 AI 系統所有權，這同樣要求業者指明最終使用者。",
+        "## 小額交易也感受到壓力",
+        "合規負擔也波及小額交易：新加坡晶片經銷商 SourceIT 的業務員 Wei Fei 表示，購買一小批伺服器機櫃現在需要 12 個月，而非過去的 8 個月，Winbuzzer 報導。"
+      ]
+    }
+  },
+  {
+    "id": "coinbase-australia-retail-perps-15m-loans",
+    "cat": "Crypto",
+    "date": "Dec 19, 2026",
+    "time": "11:00",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/coinbase-australia-retail-perps-15m-loans.svg",
+    "alt": "Coinbase app on a smartphone",
+    "cover": "CRYPTO MEETS WALL STREET",
+    "sub": "Coinbase opens futures to Australian retail",
+    "title": "Coinbase Opens Retail Perpetual Futures in Australia as Loan Caps Triple to $15 Million",
+    "sum": "Coinbase Australia opened perpetual and dated futures to eligible retail customers on December 17, extending a service previously limited to wholesale clients, with leverage capped at 2:1 on crypto, 5:1 on equities and 20:1 on commodities. The launch follows Coinbase's December 10 decision to triple its bitcoin-backed borrowing limit to $15 million. Rival OKX opened similar retail perpetuals in Australia in November.",
+    "lede": "Coinbase opened perpetual and dated futures to Australian retail customers on December 17, bringing crypto, stock and commodity contracts to ordinary investors under a licence it secured in April, with crypto leverage capped at 2:1. The launch extends a futures service that had been open only to wholesale clients since August and lands a week after Coinbase tripled the ceiling on its bitcoin-backed loans to $15 million. The two moves show the largest US-listed crypto exchange pushing deeper into traditional finance as spot trading revenue falls.",
+    "body": [
+      "## Retail futures arrive in Australia",
+      "Coinbase Australia said on December 17 that eligible retail customers can now trade perpetual and dated futures linked to selected cryptoassets, equities and commodities, Cointelegraph reported on December 18. The contracts cover Bitcoin and Ether, Tesla and SpaceX shares, and commodities including oil and gold. Access requires identity checks plus suitability and knowledge tests, and is limited to Australian residents aged 18 or over who earn at least A$75,000 a year or hold at least A$20,000 in cash and investments, according to DexSheet's reading of the product disclosure statement dated December 4.",
+      "## Leverage capped, Coinbase as counterparty",
+      "Retail leverage follows Australia's limits for contracts for difference: 2:1 on digital assets, 5:1 on equities, 10:1 on commodities other than gold and 20:1 on gold or a major stock index, DexSheet reported. The contracts are over-the-counter derivatives issued by Coinbase Australia, not exchange-traded futures, and Coinbase Australia acts as principal and counterparty on every trade, hedging client positions one-for-one with an affiliated offshore liquidity provider. Fiat is not accepted as collateral, and Coinbase Australia does not pursue negative balances, so the most a customer can lose is the amount funded into the derivatives portfolio.",
+      "\"The distinction between crypto exchanges and traditional financial platforms is increasingly disappearing. Investors don't necessarily think in terms of asset classes or the platforms that have historically provided access to them,\" — Adam Judd, chief operating officer of Coinbase Australia, in the Cointelegraph report published December 18, 2026",
+      "## A week after the loan caps tripled",
+      "On December 10, Coinbase raised the ceiling on its crypto-backed Borrow product to $15 million against bitcoin, $5 million against ether or staked ether, and $200,000 against solana or staked solana, AInvest reported. The bitcoin cap was roughly triple the previous $5 million limit and the ether cap about five times the old $1 million. The loans run through Morpho, an onchain lending market on Base, Coinbase's blockchain: pledged bitcoin is converted into Coinbase Wrapped BTC and held in a Morpho smart contract, and Coinbase charges a one-time fee rather than lending its own balance sheet. At the product's 80% starting loan-to-value, a borrower seeking the full $15 million must pledge about $18.75 million of bitcoin.",
+      "## Exchanges race into traditional finance",
+      "Coinbase secured its Australian financial services licence in April, and in August launched its first product under it, offering wholesale investors up to 50x leverage across 150 perpetual contracts, Cointelegraph reported. Rival OKX opened perpetual contracts tied to more than 200 stocks, indices and commodities to Australian retail investors in November, and on December 16 expanded its own Australian licence toward tokenized products, stablecoin payments and custody. Coinbase Australia said it plans to offer more assets in the near term, including US equities, subject to approval of a licence variation filed in September."
+    ],
+    "tags": [
+      "Coinbase",
+      "Australia",
+      "Perpetual Futures",
+      "Crypto Lending"
+    ],
+    "sources": [
+      [
+        "Cointelegraph",
+        "https://www.tradingview.com/news/cointelegraph:a176a89ca094b:0-coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia/"
+      ],
+      [
+        "DexSheet",
+        "https://dexsheet.com/changes/2026-12-17-coinbase-australia-opens-perps-and-dated-futures-to-retail/"
+      ],
+      [
+        "AInvest",
+        "https://www.ainvest.com/news/coinbase-tripled-its-bitcoin-loan-cap-it-is-not-lending-the-money-2612/"
+      ]
+    ],
+    "zh": {
+      "title": "Coinbase 向澳洲散戶開放永續期貨，比特幣貸款上限同步提高至 1,500 萬美元",
+      "sum": "Coinbase 澳洲分公司於 12 月 17 日向符合資格的散戶開放永續與定期期貨交易，將原本僅限機構客戶的服務擴大至散戶，加密貨幣槓桿上限為 2 倍、股票 5 倍、大宗商品 20 倍。此舉接續 Coinbase 在 12 月 10 日將比特幣抵押貸款上限提高兩倍至 1,500 萬美元的決定。競爭對手 OKX 已於 11 月在澳洲推出類似的散戶永續合約。",
+      "lede": "Coinbase 於 12 月 17 日向澳洲散戶開放永續與定期期貨交易，讓一般投資人也能交易加密貨幣、股票與大宗商品合約，加密貨幣槓桿上限為 2 倍。這項服務自 8 月以來僅限機構客戶使用，而 Coinbase 一週前才剛將比特幣抵押貸款上限提高兩倍至 1,500 萬美元。兩項舉措顯示這家美國上市交易所正加速跨入傳統金融市場。",
+      "body": [
+        "## 散戶期貨登陸澳洲",
+        "Coinbase 澳洲分公司於 12 月 17 日宣布，符合資格的散戶現可交易連結特定加密貨幣、股票與大宗商品的永續與定期期貨合約，Cointelegraph 於 12 月 18 日報導。合約涵蓋比特幣與以太幣、特斯拉與 SpaceX 股票，以及原油與黃金等大宗商品。根據 DexSheet 整理的 12 月 4 日產品揭露文件，開戶須通過身分驗證與適性及知識測驗，僅限年滿 18 歲、年收入至少 7.5 萬澳元或持有至少 2 萬澳元現金與投資的澳洲居民。",
+        "## 槓桿設限，Coinbase 擔任交易對手",
+        "散戶槓桿依澳洲差價合約上限設定：數位資產 2 倍、股票 5 倍、除黃金外的大宗商品 10 倍、黃金或主要股指 20 倍，DexSheet 報導。這些合約是 Coinbase 澳洲發行的場外衍生品，並非交易所交易期貨，Coinbase 澳洲在每筆交易中擔任主體與交易對手，並透過境外關聯流動性提供者一比一對沖客戶部位。不接受法幣作為抵押品，且 Coinbase 澳洲不追討負餘額，客戶最多損失存入衍生品帳戶的金額。",
+        "「加密交易所與傳統金融平台之間的區別正日益消失。投資人不一定會以資產類別或過去提供這些資產的平台來思考問題。」——Coinbase 澳洲營運長 Adam Judd，Cointelegraph 報導，2026 年 12 月 18 日",
+        "## 貸款上限提高一週後",
+        "AInvest 報導，Coinbase 於 12 月 10 日將加密抵押貸款 Borrow 產品的上限提高至：比特幣抵押 1,500 萬美元、以太幣或質押以太幣 500 萬美元、Solana 或質押 Solana 20 萬美元。比特幣上限約為先前 500 萬美元的三倍，以太幣上限約為舊上限 100 萬美元的五倍。貸款透過 Morpho 運作，這是 Base 鏈上的借貸市場：抵押的比特幣會轉換為 Coinbase Wrapped BTC 並存入 Morpho 智慧合約，Coinbase 收取一次性手續費，而非動用自身資產負債表。以產品 80% 的初始貸款成數計算，借滿 1,500 萬美元須抵押約 1,875 萬美元的比特幣。",
+        "## 交易所競逐傳統金融",
+        "Cointelegraph 報導，Coinbase 於 4 月取得澳洲金融服務牌照，8 月推出首項相關產品，向機構客戶提供最高 50 倍槓桿、涵蓋 150 種永續合約。競爭對手 OKX 已於 11 月向澳洲散戶推出連結 200 多種股票、指數與大宗商品的永續合約，並於 12 月 16 日擴大其澳洲牌照，朝代幣化產品、穩定幣支付與託管服務發展。Coinbase 澳洲表示，計畫近期提供更多資產，包括美國股票，尚待 9 月提交的牌照變更申請獲准。"
+      ]
+    }
+  },
+  {
+    "id": "fed-hammack-goolsbee-more-hikes-2027",
+    "cat": "Macro",
+    "date": "Dec 19, 2026",
+    "time": "11:00",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/fed-hammack-goolsbee-more-hikes-2027.svg",
+    "alt": "Federal Reserve building in Washington",
+    "cover": "HIGHER FOR LONGER, AGAIN",
+    "sub": "Fed officials signal more hikes in 2027",
+    "title": "Fed's Hammack Sees Several More Rate Hikes in 2027 as Goolsbee Warns AI Is Fueling Inflation",
+    "sum": "Cleveland Fed President Beth Hammack said on December 17 that the Federal Reserve will need to raise interest rates several more times in 2027 to bring inflation back to 2% in a timely manner. Chicago Fed President Austan Goolsbee warned the same day that price pressures from the AI data-center buildout are spreading beyond data centers into the wider economy. The remarks lifted the market-implied probability of a January hike to 87.3%, up from 75.8% just after the December meeting.",
+    "lede": "Two Federal Reserve officials said on December 17 that the fight against inflation is not over, with Cleveland Fed President Beth Hammack expecting rates to rise several more times in 2027 and Chicago Fed President Austan Goolsbee warning that the artificial intelligence building boom is becoming a new source of price pressure. Their remarks came eight days after the Fed raised its benchmark rate to 4%–4.25% in a unanimous vote, and they pushed the market-implied probability of another hike at the January 26–27 meeting to 87.3%. The split inside the Fed is now over how many more hikes, not whether to hike at all.",
+    "body": [
+      "## Hammack: inflation is her top priority",
+      "Hammack wrote on LinkedIn on December 17 that bringing inflation down is her top priority and the reason she supported the December hike, Moneycontrol reported, citing Bloomberg. She said she expects the committee will need to raise rates a few more times in 2027 to reach the 2% target in a timely manner. Hammack has warned for months that a prolonged period of elevated prices could lead households and businesses to adopt an \"inflationary mindset\" that would make the target harder to reach; she said on December 17 that the mindset has not yet taken hold but the risk grows every day inflation stays elevated, Moneycontrol reported. Her call goes further than the median of the Fed's own projections, which pencilled in two more quarter-point increases in 2027.",
+      "## Goolsbee: the source of inflation is changing",
+      "Goolsbee told CNBC the same day that price pressures from energy and tariffs are easing, but the buildout of artificial intelligence infrastructure is spreading price pressure from data centers into other parts of the economy, FXBus reported. He said the effects of supply shocks such as tariffs and oil prices could fade quickly, Goodman Macro reported, but he worried that investment in AI data centers could overheat demand and become a persistent source of inflation. Unlike Hammack, Goolsbee declined to say how many additional hikes he thinks will be necessary, saying only that the pace of future tightening depends on whether inflation gets back on its path to 2%. Goolsbee becomes a voting member of the rate-setting committee in 2027.",
+      "\"Bringing inflation down is my top priority. Based on what I see today, I expect the Committee will need to raise rates a few more times in 2027 to reach our target in a timely manner,\" — Beth Hammack, President, Federal Reserve Bank of Cleveland, LinkedIn post, December 17, 2026 (via Moneycontrol / Bloomberg)",
+      "## The dot plot points higher",
+      "The December 9 meeting raised the federal funds target range by 25 basis points to 4.00%–4.25%, the second hike this year, by a vote of 12 to 0, FXBus reported. The post-meeting dot plot showed that 17 of the 18 officials who submitted forecasts expected further hikes in 2027: nine predicted two hikes totalling 50 basis points, eight predicted three hikes totalling 75 basis points, and only one predicted two rate cuts. The median forecast for the year-end 2027 rate rose from 4.1% to 4.6%, and the long-run neutral rate rose from 3.2% to 3.4%. Market pricing is more divided than the dot plot: investors currently expect about three hikes in 2027, while a Bloomberg survey of economists shows the mainstream expectation is only one 25-basis-point hike before the cycle ends, FXBus reported.",
+      "## Markets price in a January move",
+      "Following the series of tightening signals from Fed officials, the federal funds futures market raised the probability of a 0.25-percentage-point increase at the January 26–27 meeting to 87.3% from 80.4% a day earlier, the Seoul Economic Daily reported on December 18. As recently as December 10, just after the December meeting, that probability stood at only 75.8%. The next test comes on January 13, when the US December consumer price index is released; November headline CPI rose 3.7% year over year, with core CPI up 2.9%. New York Fed President John Williams said on December 18 that AI-related investment creates a persistent demand shock requiring somewhat higher rates, and that he sees inflation returning to the Fed's 2% goal only in 2029, after 2.5% in 2027 and 2.25% in 2028."
+    ],
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Inflation",
+      "AI"
+    ],
+    "sources": [
+      [
+        "Moneycontrol",
+        "https://www.moneycontrol.com/news/markets/global-markets/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027-14106468.html"
+      ],
+      [
+        "FXBus",
+        "https://www.fxbus.com/en/news/20261218020819046560.html"
+      ],
+      [
+        "Goodman Macro",
+        "https://www.goodman-macro.com/en/articles/20261218-fed/"
+      ]
+    ],
+    "zh": {
+      "title": "聯準會哈瑪克預期 2027 年再升息數次，古爾斯比警告 AI 推升通膨",
+      "sum": "克里夫蘭聯邦準備銀行總裁哈瑪克於 12 月 17 日表示，聯準會 2027 年需要再升息數次，才能及時將通膨壓回 2%。芝加哥聯邦準備銀行總裁古爾斯比同日警告，AI 資料中心建設帶來的價格壓力正從資料中心擴散至整體經濟。兩人的發言使市場預期的 1 月升息機率升至 87.3%，高於 12 月會議剛結束時的 75.8%。",
+      "lede": "兩位聯邦準備銀行總裁於 12 月 17 日表示，對抗通膨的戰役尚未結束：克里夫蘭聯邦準備銀行總裁哈瑪克預期 2027 年將再升息數次，芝加哥聯邦準備銀行總裁古爾斯比則警告人工智慧建設熱潮正成為新的通膨來源。兩人發言距聯準會以全票通過將基準利率上調至 4% 至 4.25% 僅八天，市場預期的 1 月 26 至 27 日會議升息機率升至 87.3%。聯準會內部的分歧已不在於是否升息，而在於還要升幾次。",
+      "body": [
+        "## 哈瑪克：壓低通膨是首要任務",
+        "Moneycontrol 引用彭博報導，哈瑪克於 12 月 17 日在 LinkedIn 寫道，壓低通膨是她的首要任務，也是她支持 12 月升息的原因。她表示，依目前所見，委員會 2027 年需要再升息數次，才能及時達成目標。哈瑪克數月來一直警告，物價長期偏高可能使家庭與企業形成「通膨心態」，讓目標更難達成；她 12 月 17 日表示，這種心態尚未成形，但通膨每多維持一天，風險就增加一分。她的預期比聯準會自身預測中位數更鷹派，後者預計 2027 年再升息兩次、每次一碼。",
+        "## 古爾斯比：通膨來源正在改變",
+        "FXBus 報導，古爾斯比同日在 CNBC 表示，能源與關稅帶來的價格壓力正在緩解，但人工智慧基礎設施建設正把價格壓力從資料中心擴散至經濟其他領域。Goodman Macro 報導，他認為關稅與油價等供給衝擊的影響可能很快消退，但擔心 AI 資料中心投資會使需求過熱，成為持續的通膨來源。與哈瑪克不同，古爾斯比未說明他認為還需要升息幾次，僅表示未來緊縮的速度取決於通膨能否回到邁向 2% 的路徑。古爾斯比將於 2027 年成為利率決策委員會的投票成員。",
+        "「壓低通膨是我的首要任務。根據我目前所見，我預期委員會 2027 年需要再升息數次，才能及時達成目標。」——克里夫蘭聯邦準備銀行總裁 Beth Hammack，LinkedIn 貼文，2026 年 12 月 17 日（經 Moneycontrol／彭博報導）",
+        "## 點陣圖指向更高利率",
+        "FXBus 報導，12 月 9 日的會議以 12 票對 0 票將聯邦基金利率目標區間上調 25 個基點至 4.00% 至 4.25%，為今年第二次升息。會後公布的點陣圖顯示，提交預測的 18 位官員中有 17 位預期 2027 年進一步升息：9 位預期升息兩次、共 50 個基點，8 位預期升息三次、共 75 個基點，僅 1 位預期降息兩次。2027 年底利率預測中位數從 4.1% 升至 4.6%，長期中性利率從 3.2% 升至 3.4%。市場定價比點陣圖更分歧：投資人目前預期 2027 年升息約三次，而彭博對經濟學家的調查顯示，主流預期僅升息一次、25 個基點後本輪週期即告結束。",
+        "## 市場押注 1 月升息",
+        "首爾經濟日報 12 月 18 日報導，在一連串聯準會官員的鷹派訊號後，聯邦基金期貨市場將 1 月 26 至 27 日會議升息一碼的機率從前一日的 80.4% 上調至 87.3%。就在 12 月 10 日、12 月會議剛結束時，該機率僅為 75.8%。下一項考驗將在 1 月 13 日到來，屆時美國將公布 12 月消費者物價指數；11 月整體 CPI 年增 3.7%，核心 CPI 年增 2.9%。紐約聯邦準備銀行總裁威廉斯 12 月 18 日表示，AI 相關投資造成持續的需求衝擊，需要略高的利率，他預期通膨要到 2029 年才會回到聯準會 2% 的目標，2027 年為 2.5%、2028 年為 2.25%。"
+      ]
+    }
+  },
+  {
+    "id": "us-stocks-best-three-day-rally-since-april-2025",
+    "cat": "US Stocks",
+    "date": "Dec 19, 2026",
+    "time": "11:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/us-stocks-best-three-day-rally-since-april-2025.svg",
+    "alt": "Stock market trading floor with rising index boards",
+    "cover": "THE COMEBACK WEEK",
+    "sub": "Wall Street's three-day surge erases weeks of losses",
+    "title": "S&P 500 Gains 3.3% for the Week in Best Three-Day Rally Since April 2025",
+    "sum": "Wall Street closed out the week with a third straight gain of more than 1% on Friday, December 18, as the S&P 500 rose 1.46% to 7,301.33, the Nasdaq Composite gained 1.92% to 24,888.18, and the Dow added 1.23% to 49,574.63. For the week, the S&P 500 rose 3.33%, the Nasdaq 5.51%, and the Dow 1.19%, with the three-day surge of 5.9% for the S&P 500 and 7.7% for the Nasdaq marking the biggest since late April 2025.",
+    "lede": "Wall Street finished its best week in months on Friday, December 18, with the S&P 500 closing at 7,301.33, the Nasdaq Composite at 24,888.18, and the Dow Jones Industrial Average at 49,574.63. The S&P 500 gained 3.33% for the week and the Nasdaq 5.51%, while the three-day rally of 5.9% for the S&P 500 and 7.7% for the Nasdaq was the biggest since late April 2025. All 11 S&P 500 sectors rose on Friday, and the Nasdaq has now climbed 10% from its November 20 low, exiting correction territory.",
+    "body": [
+      "## A broad rally, not just chips",
+      "All 11 S&P 500 sectors closed higher on Friday, Reuters reported, with consumer discretionary up 2.1% as one of the biggest gainers and information technology up more than 1%, buoyed by Microsoft and Apple. Advancing stocks outnumbered decliners by 2.62 to 1 on the New York Stock Exchange and by 1.69 to 1 on the Nasdaq, Reuters reported. The rally spread well beyond the chip names that led the week: the Philadelphia Semiconductor Index eked out only a 0.1% gain on Friday even as the wider market rose, after surging 15.2% over the prior two sessions, its largest two-day gain since November 2002, Reuters reported.",
+      "## The three-day repair",
+      "The S&P 500 jumped 5.9% over the past three sessions while the Nasdaq rallied 7.7%, the biggest three-day percentage gains for each since late April 2025, Reuters reported. The index at the heart of many 401(k) accounts is back within 6.6% of its all-time high of 7,818.93, set on October 6, after falling nearly 12% below that mark earlier in the week, the Associated Press reported. For the year, the S&P 500 is up 6.7%, the Nasdaq 7.1%, and the Dow 3.1%, the Associated Press reported.",
+      "\"It's all oversold ... other things, sort of the non-AI things, a lot of these things have absolutely collapsed.\" — Stephen Massocca, senior vice president at Wedbush Securities, San Francisco, quoted by Reuters, December 18, 2026",
+      "## Megacaps join in",
+      "Tesla led the megacaps on Friday, closing at $393.33, up 4.60%, while Microsoft rose 2.95% to $452.15 and Apple gained 2.75% to $337.76, according to closing data compiled by Ticker Brief. Nvidia erased early declines and closed higher at $141.22, up 2.50%, a day after its biggest one-day percentage gain since November 23, Reuters reported. Amazon rose 1.91% to $264.38, Meta added 1.23% to $712.46, and Alphabet gained 0.92% to $282.49, Ticker Brief reported. Micron was the exception, falling 6.2% after flagging demand headwinds from US export controls, weakness in China, and stricter data-centre regulations, Reuters reported.",
+      "## Triple witching and calmer fear",
+      "Friday was the year's largest options expiration on record, with contracts tied to roughly $8.3 trillion in equities expiring, according to Asym Research data cited by Reuters, and volume on US exchanges reached 26.99 billion shares, against a 20-day average of 20.23 billion. The CBOE Volatility Index fell for a third straight day to 17.39, its lowest close since November 4, Reuters reported. The 10-year Treasury yield ended at 4.978%, the Wall Street Journal reported, while Brent crude settled at $90.02 a barrel, up more than 6% for the week, and gold retreated to $3,659.10 an ounce, the Journal reported. Markets are closed for the weekend and reopen Monday, December 21."
+    ],
+    "tags": [
+      "US Stocks",
+      "S&P 500",
+      "Nasdaq",
+      "Wall Street"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531"
+      ],
+      [
+        "Associated Press",
+        "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php"
+      ],
+      [
+        "The Wall Street Journal",
+        "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
+      ]
+    ],
+    "zh": {
+      "title": "標普500週漲3.3%，創2025年4月以來最佳三日反彈",
+      "sum": "美股週五（12月18日）連續第三天漲逾1%，標普500指數上漲1.46%至7,301.33點，納斯達克綜合指數上漲1.92%至24,888.18點，道瓊工業指數上漲1.23%至49,574.63點。全週來看，標普500上漲3.33%，納斯達克上漲5.51%，道瓊上漲1.19%；三日漲幅標普500為5.9%、納斯達克為7.7%，創2025年4月底以來最大。",
+      "lede": "美股週五（12月18日）以數月來最佳單週作收，標普500指數收於7,301.33點，納斯達克綜合指數收於24,888.18點，道瓊工業指數收於49,574.63點。標普500全週上漲3.33%，納斯達克上漲5.51%；三日漲幅標普500為5.9%、納斯達克為7.7%，創2025年4月底以來最大。週五標普500全部11個板塊全數上漲，納斯達克自11月20日低點已反彈10%，脫離修正區間。",
+      "body": [
+        "## 不只是晶片的全面反彈",
+        "路透報導，週五標普500全部11個板塊全數上漲，其中非必需消費品板塊上漲2.1%，為漲幅最大的板塊之一，資訊科技板塊在微軟與蘋果帶動下上漲逾1%。紐約證交所上漲家數對下跌家數為2.62比1，納斯達克為1.69比1，路透報導。反彈已擴散至本週領漲的晶片股之外：費城半導體指數週五僅微漲0.1%，此前兩個交易日曾大漲15.2%，創2002年11月以來最大兩日漲幅，路透報導。",
+        "## 三日修復行情",
+        "路透報導，標普500過去三個交易日上漲5.9%，納斯達克上漲7.7%，為各自2025年4月底以來最大三日漲幅。美聯社報導，標普500目前距離10月6日創下的歷史高點7,818.93點僅差6.6%，本週稍早一度較高點低近12%。美聯社報導，今年以來標普500上漲6.7%，納斯達克上漲7.1%，道瓊上漲3.1%。",
+        "「一切都超賣了……其他東西，那些非 AI 的東西，很多都徹底崩跌了。」——Wedbush Securities 舊金山高級副總裁 Stephen Massocca，路透報導，2026 年 12 月 18 日",
+        "## 大型科技股跟進",
+        "Ticker Brief 彙整的收盤數據顯示，特斯拉週五領漲大型股，收於393.33美元，上漲4.60%；微軟上漲2.95%至452.15美元，蘋果上漲2.75%至337.76美元。路透報導，輝達抹去早盤跌幅收高，報141.22美元，上漲2.50%，前一日才創下11月23日以來最大單日漲幅。Ticker Brief 報導，亞馬遜上漲1.91%至264.38美元，Meta 上漲1.23%至712.46美元，Alphabet 上漲0.92%至282.49美元。美光為例外，路透報導，該公司示警美國出口管制、中國需求疲軟及資料中心監管趨嚴帶來的需求逆風後下跌6.2%。",
+        "## 三巫日與恐慌降溫",
+        "路透引述 Asym Research 數據報導，週五為今年規模最大的選擇權到期日，約8.3兆美元股票相關選擇權到期，美股交易所成交量達269.9億股，高於過去20個交易日平均的202.3億股。路透報導，CBOE 波動率指數連續第三天下跌，收於17.39點，為11月4日以來最低收盤價。《華爾街日報》報導，10年期美債殖利率收於4.978%，布蘭特原油收於每桶90.02美元，全週上漲逾6%，黃金回落至每盎司3,659.10美元。美股週末休市，週一12月21日重新開盤。"
+      ]
+    }
+  },
+  {
+    "id": "carnival-record-27-7-billion-year-dividend-33-percent",
+    "cat": "US Stocks",
+    "date": "Dec 19, 2026",
+    "time": "11:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/carnival-record-27-7-billion-year-dividend-33-percent.svg",
+    "alt": "Large cruise ship sailing on open water at sunset",
+    "cover": "SAILING INTO RECORD WATERS",
+    "sub": "Cruise demand fills ships at record prices into 2027 and 2028",
+    "title": "Carnival Posts Record $27.7 Billion Year and Raises Dividend 33%",
+    "sum": "Carnival Corporation shares rose 6.5% to $31.25 on Friday, December 18, after the cruise operator reported record full-year revenue of $27.7 billion and record adjusted net income of $3.1 billion for fiscal 2026. Fourth-quarter revenue reached a record $6.46 billion and adjusted earnings per share of $0.24 beat its September guidance by 20%, and the company raised its quarterly dividend 33%, to $0.20 a share.",
+    "lede": "Carnival Corporation closed fiscal 2026 with the best year in its history, reporting record revenue of $27.7 billion and record adjusted net income of $3.1 billion. Shares rose 6.5% to $31.25 on Friday, December 18, after the company also raised its quarterly dividend 33%, to $0.20 a share, and said bookings for 2027 and 2028 stand at records at historically high prices. Nearly two-thirds of 2027 is already booked, Carnival said.",
+    "body": [
+      "## A record quarter caps a record year",
+      "Fourth-quarter revenue reached a record $6.46 billion, up 2.1% from $6.33 billion a year earlier, according to Zacks, and up more than $130 million from a year earlier, Carnival said in its earnings release. Adjusted net income was $320 million, or $0.24 a share, which Carnival said outperformed its September guidance by 20%, driven by strong close-in demand and effective cost management. Net income was $257 million, or $0.19 a share, down from $422 million, or $0.31 a share, a year earlier, the Wall Street Journal reported, as higher fuel costs cut into profit. For the full year, net income was $3.0 billion and adjusted net income reached an all-time high of $3.1 billion, Carnival said.",
+      "## Bookings stretch into 2028",
+      "Customer deposits reached a fourth-quarter record of $7.7 billion, surpassing the prior-year record by more than $400 million, Carnival said. Bookings from Black Friday through Travel Tuesday ran ahead of last year, Carnival said, and the company reported record booking volumes over the past three months for 2028 sailings.",
+      "\"Our record booked position at historically high prices (in constant currency) for both 2027 and 2028 is a testament to the enduring demand for our geographically diversified portfolio of world-class cruise lines.\" — Josh Weinstein, Chief Executive Officer, Carnival Corporation, earnings release, December 18, 2026",
+      "## More cash back to shareholders",
+      "Carnival returned $2.2 billion to shareholders in 2026 through share repurchases and dividends, the company said, and cut debt by $3.6 billion to $23 billion, lowering its net debt to adjusted EBITDA ratio to 3.1 times from 3.4 times a year ago. The quarterly dividend rises 33%, from $0.15 to $0.20 a share, payable February 26, 2027, to shareholders of record on February 5, 2027, Carnival said. The new payout equals $0.80 a year, an annual yield of about 2.7% based on Thursday's closing price of $29.34, the Wall Street Journal reported. The company also announced a leadership transition: Christine Duffy retires as president of Carnival Cruise Line on February 2, 2027, and Gus Antorcha, currently president of Princess Cruises, succeeds her, Carnival said.",
+      "## The 2027 outlook",
+      "For full-year 2027, Carnival guided for adjusted earnings per share of about $2.50, with adjusted net income of about $3.37 billion and adjusted EBITDA of about $7.43 billion, according to Zacks, up from adjusted earnings per share of $2.28 in 2026. Net yields are expected to rise about 2.8% in constant currency, outpacing adjusted cruise costs excluding fuel, expected up about 1.8%, Carnival said. The first quarter is softer: Carnival guided first-quarter adjusted earnings per share of about $0.07, with net yields down about 0.9% in constant currency, the company said. Rival cruise stocks rose 6% to 7% on Friday alongside Carnival, which led the S&P 500 consumer discretionary sector's 2.1% gain, Reuters reported."
+    ],
+    "tags": [
+      "US Stocks",
+      "Carnival",
+      "Cruise",
+      "Earnings"
+    ],
+    "sources": [
+      [
+        "Carnival Corporation",
+        "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
+      ],
+      [
+        "The Wall Street Journal",
+        "https://www.wsj.com/business/earnings/carnival-sales-rise-on-cruise-demand-df7226da"
+      ],
+      [
+        "Zacks",
+        "https://www.zacks.com/stock/news/3047947/carnival-q4-earnings-beat-estimates-on-demand-and-cost-control"
+      ]
+    ],
+    "zh": {
+      "title": "嘉年華全年營收創紀錄277億美元，股息提高33%",
+      "sum": "嘉年華郵輪（Carnival）股價週五（12月18日）上漲6.5%至31.25美元，此前該郵輪公司公布2026財年全年營收創紀錄277億美元，調整後淨利亦創紀錄31億美元。第四季營收創紀錄64.6億美元，調整後每股盈餘0.24美元，較9月財測高出20%，公司並將季度股息提高33%至每股0.20美元。",
+      "lede": "嘉年華郵輪以公司史上最佳成績結束2026財年，全年營收創紀錄277億美元，調整後淨利亦創紀錄31億美元。股價週五（12月18日）上漲6.5%至31.25美元，因公司同時將季度股息提高33%至每股0.20美元，並表示2027年與2028年的預訂量均創紀錄，價格處於歷史高位。嘉年華表示，2027年已有近三分之二的艙位完成預訂。",
+      "body": [
+        "## 創紀錄的一季為創紀錄的一年收尾",
+        "Zacks 報導，第四季營收創紀錄64.6億美元，較去年同期的63.3億美元成長2.1%；嘉年華在財報中表示，較去年同期增加逾1.3億美元。調整後淨利為3.2億美元，即每股0.24美元，嘉年華表示，較9月財測高出20%，主因臨近出發的強勁需求與有效的成本管理。《華爾街日報》報導，淨利為2.57億美元，即每股0.19美元，低於去年同期的4.22億美元（每股0.31美元），因燃油成本上升侵蝕獲利。嘉年華表示，全年淨利為30億美元，調整後淨利創歷史新高31億美元。",
+        "## 預訂延伸至2028年",
+        "嘉年華表示，客戶訂金達到第四季紀錄77億美元，較去年同期紀錄高出逾4億美元。嘉年華表示，黑色星期五至旅遊星期二期間的預訂量高於去年，過去三個月2028年航次的預訂量亦創紀錄。",
+        "「我們在 2027 年與 2028 年以歷史高價（固定匯率計）創下的預訂紀錄，證明了我們地理分布多元的世界級郵輪品牌組合擁有持久的需求。」——嘉年華郵輪執行長 Josh Weinstein，財報，2026 年 12 月 18 日",
+        "## 回饋股東的現金增加",
+        "嘉年華表示，2026年透過股票回購與股息向股東返還22億美元，並將債務削減36億美元至230億美元，淨債務對調整後EBITDA比率由一年前的3.4倍降至3.1倍。嘉年華表示，季度股息提高33%，由每股0.15美元增至0.20美元，將於2027年2月26日支付給2月5日登記在冊的股東。《華爾街日報》報導，新股息相當於每年0.80美元，以週四收盤價29.34美元計算，年殖利率約2.7%。嘉年華亦宣布領導層交接：嘉年華郵輪總裁 Christine Duffy 將於2027年2月2日退休，由現任公主郵輪總裁 Gus Antorcha 接任。",
+        "## 2027年展望",
+        "Zacks 報導，嘉年華預計2027全年調整後每股盈餘約2.50美元，調整後淨利約33.7億美元，調整後EBITDA約74.3億美元，高於2026年的調整後每股盈餘2.28美元。嘉年華表示，淨收益率預計以固定匯率計算成長約2.8%，高於不含燃油的調整後郵輪單位成本預計增幅約1.8%。第一季較為疲軟：嘉年華預計第一季調整後每股盈餘約0.07美元，淨收益率以固定匯率計算下降約0.9%。路透報導，週五競爭對手郵輪股亦上漲6%至7%，嘉年華領漲標普500非必需消費品板塊，該板塊當日上漲2.1%。"
+      ]
+    }
+  },
+  {
+    "id": "citi-upgrades-ppg-buy-140-target",
+    "cat": "Forecasts",
+    "date": "Dec 19, 2026",
+    "time": "11:00",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/citi-upgrades-ppg-buy-140-target.svg",
+    "alt": "Paint cans and coated metal panels in a factory",
+    "cover": "COATINGS, PRICED FOR A REBOUND",
+    "sub": "Citi sees PPG's 2027 earnings setup turning attractive",
+    "title": "Citi Upgrades PPG to Buy and Lifts Target to $140 on 2027 Earnings Setup",
+    "sum": "Citigroup upgraded PPG Industries to Buy from Neutral on December 18 and raised its price target to $140 from $130, pointing to an increasingly attractive earnings setup for 2027. PPG shares closed at $113.99 on Thursday, so the new target implies about 23% upside. The stock closed Friday at $115.92.",
+    "lede": "PPG Industries won a Buy rating from Citigroup on Friday, December 18, with its price target raised to $140 from $130. The call rests on a 2027 earnings setup that Citi sees as increasingly attractive, even without a strong recovery in underlying demand. The shares closed Thursday at $113.99 and finished Friday at $115.92.",
+    "body": [
+      "## A Buy rating built on 2027 earnings",
+      "Citigroup analyst Patrick Cunningham upgraded PPG to Buy from Neutral and lifted the target to $140 from $130, TipRanks reported on December 18, calling the 2027 earnings setup \"increasingly attractive.\"",
+      "## Pricing discipline carries the call",
+      "Cunningham remains constructive on the coatings sector, where pricing discipline, self-help initiatives and company-specific growth opportunities should support earnings even without a meaningful recovery in underlying demand, Seeking Alpha reported, citing the Citi note.",
+      "\"an increasingly attractive earnings setup for 2027\" — Citigroup, quoted by Seeking Alpha, December 18, 2026",
+      "## The market's reaction was modest but positive",
+      "PPG shares rose in Friday trading after the upgrade, Seeking Alpha reported, and MarketWatch recorded a Friday close of $115.92, up 1.69% on the day, with the S&P 500 up 1.46% to 7,301.33.",
+      "## Celanese stays Citi's top pick",
+      "Citi named Celanese its top pick in the chemicals sector in the same note, Seeking Alpha reported, while PPG's new $140 target implies about 22.8% upside from the December 17 close of $113.99, according to TradingView."
+    ],
+    "tags": [
+      "PPG",
+      "Citigroup",
+      "price target",
+      "coatings"
+    ],
+    "sources": [
+      [
+        "Benzinga",
+        "https://www.defi.com/news/article/ppg-industries-to-rally-over-22-here-are-10-top-analyst-fore-du24a/"
+      ],
+      [
+        "Seeking Alpha",
+        "https://www.tradingview.com/news/seekingalpha:ce9853650094b:0-ppg-raised-to-buy-at-citi-on-attractive-earnings-setup-for-2027-celanese-top-sector-pick/"
+      ],
+      [
+        "TipRanks",
+        "https://www.tipranks.com/news/the-fly/ppg-upgraded-to-buy-from-neutral-at-citi-thefly-news"
+      ]
+    ],
+    "zh": {
+      "title": "花旗將 PPG 升評至買進，目標價上調至 140 美元",
+      "sum": "花旗於 12 月 18 日將 PPG 工業評級由中性上調至買進，目標價由 130 美元升至 140 美元，理由是 2027 年獲利前景愈發吸引人。PPG 週四收盤價為 113.99 美元，新目標價隱含約 23% 上漲空間。該股週五收於 115.92 美元。",
+      "lede": "PPG 工業於 12 月 18 日星期五獲得花旗買進評級，目標價由 130 美元上調至 140 美元。花旗認為，即使基礎需求未明顯復甦，PPG 在 2027 年的獲利前景仍愈發吸引人。該股週四收於 113.99 美元，週五收於 115.92 美元。",
+      "body": [
+        "## 以 2027 年獲利為基礎的買進評級",
+        "花旗分析師 Patrick Cunningham 將 PPG 由中性上調至買進，目標價由 130 美元升至 140 美元，TipRanks 於 12 月 18 日報導，花旗稱 PPG 在 2027 年的獲利前景「愈發吸引人」。",
+        "## 定價紀律支撐這項判斷",
+        "Seeking Alpha 引用花旗報告指出，Cunningham 持續看好塗料產業，定價紀律、自助改善措施與公司個別的成長機會，即使基礎需求未明顯復甦，仍可支撐獲利。",
+        "「2027 年獲利前景愈發吸引人」——花旗，Seeking Alpha 引用，2026 年 12 月 18 日",
+        "## 市場反應溫和但正面",
+        "Seeking Alpha 報導，PPG 股價在升級消息後於週五交易中上漲；MarketWatch 記錄該股週五收於 115.92 美元，當日上漲 1.69%，標普 500 指數則上漲 1.46% 至 7,301.33 點。",
+        "## Celanese 仍是花旗首選",
+        "Seeking Alpha 報導，花旗在同一份報告中將 Celanese 列為化學品產業首選；根據 TradingView，PPG 新的 140 美元目標價較 12 月 17 日收盤價 113.99 美元隱含約 22.8% 上漲空間。"
+      ]
+    }
   }
 ]
