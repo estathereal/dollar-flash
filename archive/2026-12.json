@@ -9061,5 +9061,637 @@
         "Seeking Alpha 報導，花旗在同一份報告中將 Celanese 列為化學品產業首選；根據 TradingView，PPG 新的 140 美元目標價較 12 月 17 日收盤價 113.99 美元隱含約 22.8% 上漲空間。"
       ]
     }
+  },
+  {
+    "id": "us-retail-sales-flat-core-ppi-hot-november",
+    "cat": "Macro",
+    "date": "Dec 19, 2026",
+    "time": "17:00",
+    "author": "Jordan Hayes",
+    "read": "2 min read",
+    "img": "assets/us-retail-sales-flat-core-ppi-hot-november.svg",
+    "alt": "Shoppers in a store aisle with holiday displays",
+    "cover": "THE CONSUMER HOLDS",
+    "sub": "Core spending beats as producer prices stay hot",
+    "title": "US retail sales flat in November, but core spending jumps 0.7% as producer prices stay hot",
+    "sum": "US retail sales were unchanged in November at $748.7 billion, matching forecasts, as gasoline station receipts fell 5.3% on cheaper fuel. Underneath the headline, the control group that feeds directly into GDP rose 0.7%, beating the 0.4% expected and reaching its fastest annual pace since September 2022. Producer prices told the same split story: headline PPI fell 0.1% on the month, but core PPI rose 0.4%, double the forecast, and 4.9% from a year earlier.",
+    "lede": "US retail sales were unchanged in November at $748.7 billion, exactly matching economists' forecasts, but the flat headline hid a solid month for the American consumer. The control group that feeds directly into GDP rose 0.7%, beating the 0.4% expected, while producer prices split in two: headline PPI fell 0.1% as gasoline plunged, but core PPI rose 0.4%, double the forecast. The pair of reports landed one week after the Federal Reserve raised rates, and both pointed the same way — spending is holding up while underlying inflation is not fading.",
+    "body": [
+      "## Gasoline hides a solid month",
+      "The Census Bureau reported on December 16 that advance retail and food services sales were virtually unchanged in November at a seasonally adjusted $748.7 billion, up 6.2% from a year earlier, with October revised up to a 0.3% gain. Receipts at gas stations fell 5.3% as pump prices dropped about 11% during the month, The Baker Group noted. Excluding autos and gas, sales rose 0.7%, and ten of thirteen major categories were higher. Clothing stores led the gains at 1.8%, followed by nonstore retailers at 0.9% and food services at 0.8%, RSM reported.",
+      "## The control group beats by a wide margin",
+      "The control group — which strips out autos, gasoline, building materials and food services and feeds directly into GDP — also rose 0.7% against the 0.4% economists expected, its biggest gain since August, The Baker Group reported. The control group is now up 6.1% from a year ago, the fastest pace since September 2022. October's control group reading was revised down to 0.4% from 0.6%. Goldman Sachs raised its fourth-quarter GDP tracker to 2.5% after the retail beat, and RSM estimated that, after adjusting for inflation, goods spending inside GDP should hold at around 2.6%.",
+      "\"The strength in control group retail sales in November suggests that real consumption gained some momentum in November and leaves it on track to rise by around 2.5% annualized in the fourth quarter.\" — Ariane Curtis, senior North America economist at Capital Economics, in comments carried by Investing.com, December 2026",
+      "## Producer prices split in two",
+      "A day earlier, the Bureau of Labor Statistics reported that the Producer Price Index for final demand fell 0.1% in November, matching forecasts, as energy prices dropped 6.8% led by a 15.6% plunge in gasoline, The Baker Group reported. On an annual basis producer prices rose 5.7%, down from 6.3% in October and below the 5.9% expected. Core PPI, which strips out food and energy, was another story, rising 0.4% — double the 0.2% forecast — and 4.9% from a year earlier. Goods prices fell 1.4% while services prices rose 0.5%, and the PPI components that feed into the Fed's preferred inflation gauge, core PCE, also leaned firmer.",
+      "## What comes next",
+      "The next major US releases are the final estimate of third-quarter GDP and November PCE inflation, the Fed's preferred gauge, both due Wednesday, December 23, along with durable goods orders and new home sales. Markets close Friday, December 25 for Christmas."
+    ],
+    "tags": [
+      "Retail Sales",
+      "PPI",
+      "US Economy",
+      "Consumer Spending"
+    ],
+    "sources": [
+      [
+        "The Baker Group",
+        "https://www.gobaker.com/baker-market-update-2026-12-18/"
+      ],
+      [
+        "RSM Real Economy",
+        "https://realeconomy.rsmus.com/retail-sales-flat-but-core-spending-stronger-than-expected/"
+      ],
+      [
+        "AFEW",
+        "https://afew.app/app/publications/article/us-retail-sales-flat-in-november-but-core-spending-shows-strongest-annual-gain-since-early-2023"
+      ]
+    ],
+    "zh": {
+      "title": "美國 11 月零售銷售持平，但核心消費勁增 0.7%，生產者物價居高不下",
+      "sum": "美國 11 月零售銷售持平於 7,487 億美元，符合預期，加油站銷售額因油價下跌而減少 5.3%。表面數字之下，直接計入 GDP 的控制組銷售成長 0.7%，高於預期的 0.4%，年增率為 2022 年 9 月以來最快。生產者物價亦呈現同樣分歧：整體 PPI 月減 0.1%，但核心 PPI 月增 0.4%，為預期的兩倍，年增 4.9%。",
+      "lede": "美國 11 月零售銷售持平於 7,487 億美元，完全符合經濟學家預期，但持平的表面數字掩蓋了美國消費者穩健的一個月。直接計入 GDP 的控制組銷售成長 0.7%，高於預期的 0.4%；生產者物價則呈現兩極：整體 PPI 因汽油暴跌而月減 0.1%，核心 PPI 卻月增 0.4%，為預期的兩倍。兩份報告在聯邦儲備理事會升息一週後出爐，指向同一方向——消費依然強勁，潛在通膨並未消退。",
+      "body": [
+        "## 汽油掩蓋了穩健的一個月",
+        "美國人口普查局 12 月 16 日公布，11 月零售與餐飲服務銷售經季節調整後為 7,487 億美元，幾乎持平，較去年同期成長 6.2%，10 月數據上修至成長 0.3%。The Baker Group 指出，加油站銷售額下跌 5.3%，因當月油價下跌約 11%。排除汽車與汽油後，銷售成長 0.7%，13 大類別中有 10 類上升。RSM 報導，服飾店領漲 1.8%，其次為非店面零售 0.9% 與餐飲服務 0.8%。",
+        "## 控制組大幅優於預期",
+        "控制組——排除汽車、汽油、建材與餐飲服務，直接計入 GDP——同樣成長 0.7%，高於經濟學家預期的 0.4%，為 8 月以來最大增幅，The Baker Group 報導。控制組年增率達 6.1%，為 2022 年 9 月以來最快。10 月控制組數據由 0.6% 下修至 0.4%。高盛在零售數據公布後將第四季 GDP 追蹤預估上調至 2.5%；RSM 估計，經通膨調整後，GDP 內的商品支出應可維持在 2.6% 左右。",
+        "「11 月控制組零售銷售的強勁表現顯示，實質消費在 11 月獲得一些動能，並有望在第四季以年化約 2.5% 的速度成長。」——凱投宏觀資深北美經濟學家 Ariane Curtis，Investing.com 轉述評論，2026 年 12 月",
+        "## 生產者物價兩極分化",
+        "一天前，美國勞工統計局公布 11 月最終需求生產者物價指數月減 0.1%，符合預期，因能源價格下跌 6.8%，其中汽油暴跌 15.6%，The Baker Group 報導。年增率方面，生產者物價上漲 5.7%，低於 10 月的 6.3% 與預期的 5.9%。排除食品與能源的核心 PPI 則是另一番景象，月增 0.4%——為預期 0.2% 的兩倍——年增 4.9%。商品價格下跌 1.4%，服務價格上漲 0.5%；計入聯儲偏好的通膨指標核心 PCE 的 PPI 成分亦偏強。",
+        "## 接下來看什麼",
+        "美國下一批重要數據將於 12 月 23 日週三公布：第三季 GDP 終值與 11 月 PCE 通膨（聯儲偏好的指標），另有耐久財訂單與新屋銷售。市場將於 12 月 25 日週五因聖誕節休市。"
+      ]
+    }
+  },
+  {
+    "id": "darden-jumps-6-percent-olive-garden-uber-eats",
+    "cat": "US Stocks",
+    "date": "Dec 19, 2026",
+    "time": "17:00",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/darden-jumps-6-percent-olive-garden-uber-eats.svg",
+    "alt": "Olive Garden restaurant dining room with pasta dishes on a table",
+    "cover": "PASTA PAYS OFF",
+    "sub": "Olive Garden's rebound and an Uber Eats deal lift Darden",
+    "title": "Darden Jumps 6% as Olive Garden Rebounds and Uber Eats Deal Lifts Outlook",
+    "sum": "Darden Restaurants shares closed up 5.99% at $245.37 on Friday, December 18, their highest close in 52 weeks, after the Olive Garden owner reported fiscal second-quarter sales of $3.29 billion, up 6.0%, and raised the low end of its full-year earnings guidance. Olive Garden's comparable sales rose 5.2% on a comparable-calendar basis, and Darden said it will bring Olive Garden to Uber Eats in an exclusive delivery partnership starting early next year.",
+    "lede": "Darden Restaurants closed Friday up 5.99% at $245.37, its highest close in 52 weeks, after the Olive Garden owner reported fiscal second-quarter sales of $3.29 billion, up 6.0%, and raised the low end of its full-year earnings guidance. Olive Garden's comparable sales rose 5.2% on a comparable-calendar basis, and Darden said it will bring Olive Garden to Uber Eats in an exclusive delivery partnership starting early next year. The shares touched $250.53 during the session, a new 52-week intraday high.",
+    "body": [
+      "## Olive Garden leads the sales rebound",
+      "Total sales rose 6.0% to $3.287 billion in the 13 weeks ended November 29, Darden said in its earnings release, beating the $3.28 billion consensus, according to Earnings Whispers. Diluted earnings per share from continuing operations were $2.21, up 6.3% from last year's adjusted $2.08, Darden said, but missed the $2.25 to $2.26 consensus, according to Seeking Alpha and Earnings Whispers. Olive Garden's same-restaurant sales rose 5.2% on a comparable-calendar basis, driven by the Never Ending Pasta Bowl promotion, the Motley Fool reported, while eight of Darden's nine brands posted positive same-restaurant sales. LongHorn Steakhouse comparable sales rose 3.0%, while fine dining fell 0.6% on the same basis, Darden said.",
+      "## Costs ate into the earnings gain",
+      "Commodities inflation ran at 3.5%, above the company's own expectations, the Motley Fool reported, after $10 million of unanticipated produce and distribution costs. Operating income still rose 7.3% to $343.8 million, AInvest reported, and net earnings from continuing operations reached $250.5 million, up 5.6% from $237.2 million a year earlier. Restaurant-level EBITDA margin reached 19.0%, up 30 basis points, Earnings Whispers reported, and every segment expanded its margin.",
+      "\"We delivered a strong sales quarter, with total sales up 6.0% to $3.3 billion and eight of our nine brands generating positive same-restaurant sales.\" — Rick Cardenas, President and Chief Executive Officer, Darden Restaurants, earnings release, December 18, 2026",
+      "## Uber Eats and a higher floor",
+      "Darden and Uber unveiled an exclusive, long-term delivery partnership that will bring Olive Garden to the Uber Eats marketplace, with a phased rollout starting early next year, AInvest reported. Darden raised the low end of its fiscal 2027 earnings guidance to $11.20 per share, from $11.10, keeping the top at $11.35, AInvest reported, and lifted its same-restaurant sales outlook to about 3.5%, from a range of 2.5% to 3.5%. Full-year sales are expected at about $13.75 billion, with EBITDA of $2.27 billion to $2.29 billion, Darden said. The board declared a quarterly dividend of $1.62 a share, payable February 1, 2027, to shareholders of record on January 8, 2027, Darden said, and the company repurchased $168.3 million of stock in the quarter, leaving $1.2 billion under its authorization. Darden reports fiscal third-quarter results on March 25, 2027.",
+      "## A record close, with room above",
+      "The $245.37 close is the highest in 52 weeks, and the shares touched $250.53 during Friday's session. Darden's quarterly dividend of $1.62 a share is payable February 1, 2027, and the company still holds $1.2 billion of buyback authorization."
+    ],
+    "tags": [
+      "US Stocks",
+      "Darden",
+      "Olive Garden",
+      "Earnings"
+    ],
+    "sources": [
+      [
+        "Morningstar / PR Newswire",
+        "https://www.morningstar.com/news/pr-newswire/20261218fl23572/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook"
+      ],
+      [
+        "Earnings Whispers",
+        "https://www.earningswhispers.com/article/DRI/r3250"
+      ],
+      [
+        "Seeking Alpha",
+        "https://www.tradingview.com/news/seekingalpha:7badb92d9094b:0-darden-gains-as-olive-garden-sales-growth-supports-higher-fy27-outlook/"
+      ],
+      [
+        "AInvest",
+        "https://www.ainvest.com/news/darden-raised-the-floor-of-its-outlook-not-the-ceiling-2612/"
+      ]
+    ],
+    "zh": {
+      "title": "Darden 大漲 6%，Olive Garden 復甦、Uber Eats 合作帶動財測",
+      "sum": "Darden 餐飲集團股價週五（12月18日）收漲 5.99% 至 245.37 美元，創 52 週最高收盤價；這家 Olive Garden 母公司公布第二財季營收 32.9 億美元，成長 6.0%，並上調全年獲利財測下限。Olive Garden 以可比較曆計同店銷售成長 5.2%，Darden 並表示將與 Uber Eats 展開獨家外送合作，明年初起在該平台提供 Olive Garden 外送。",
+      "lede": "Darden 餐飲集團週五收漲 5.99% 至 245.37 美元，創 52 週最高收盤價；這家 Olive Garden 母公司公布第二財季營收 32.9 億美元，成長 6.0%，並上調全年獲利財測下限。Olive Garden 以可比較曆計同店銷售成長 5.2%，Darden 並表示將與 Uber Eats 展開獨家外送合作，明年初起在該平台提供 Olive Garden 外送。該股盤中觸及 250.53 美元，創 52 週盤中新高。",
+      "body": [
+        "## Olive Garden 領軍銷售反彈",
+        "Darden 在財報中表示，截至 11 月 29 日的 13 週內，總營收成長 6.0% 至 32.87 億美元；Earnings Whispers 指出，該數字高於市場共識的 32.8 億美元。Darden 表示，持續經營業務每股稀釋盈餘為 2.21 美元，較去年調整後的 2.08 美元成長 6.3%，但低於市場共識的 2.25 至 2.26 美元，Seeking Alpha 與 Earnings Whispers 報導。Motley Fool 報導，Olive Garden 以可比較曆計同店銷售成長 5.2%，主因「吃到飽義大利麵」（Never Ending Pasta Bowl）促銷；Darden 九個品牌中有八個同店銷售為正成長。Darden 表示，LongHorn 牛排館以可比較曆計同店銷售成長 3.0%，高檔餐飲則下滑 0.6%。",
+        "## 成本侵蝕獲利增幅",
+        "Motley Fool 報導，大宗商品通膨達 3.5%，高於公司自身預期，原因包括 1,000 萬美元未預期的農產品與配送成本。AInvest 報導，營業利益仍成長 7.3% 至 3.438 億美元，持續經營業務淨利達 2.505 億美元，較去年同期的 2.372 億美元成長 5.6%。Earnings Whispers 報導，餐廳層級 EBITDA 利潤率達 19.0%，上升 30 個基點，且所有事業部門的利潤率均擴大。",
+        "「我們交出強勁的銷售季度，總營收成長 6.0% 至 33 億美元，九個品牌中有八個同店銷售為正成長。」——Darden 餐飲集團總裁暨執行長 Rick Cardenas，財報，2026 年 12 月 18 日",
+        "## Uber Eats 與上調的財測下限",
+        "AInvest 報導，Darden 與 Uber 推出獨家長期外送合作，將 Olive Garden 帶上 Uber Eats 平台，分階段自明年初起推出。AInvest 報導，Darden 將 2027 財年每股盈餘財測下限由 11.10 美元上調至 11.20 美元，上限維持 11.35 美元；同店銷售展望由 2.5% 至 3.5% 上調至約 3.5%。Darden 表示，全年營收預計約 137.5 億美元，EBITDA 為 22.7 億至 22.9 億美元。Darden 表示，董事會宣布每股 1.62 美元季度股息，將於 2027 年 2 月 1 日支付給 1 月 8 日登記在冊的股東；本季公司回購 1.683 億美元股票，授權額度尚餘 12 億美元。Darden 將於 2027 年 3 月 25 日公布第三財季業績。",
+        "## 創紀錄收盤價，上方仍有空間",
+        "245.37 美元的收盤價為 52 週最高，週五盤中股價觸及 250.53 美元。Darden 每股 1.62 美元的季度股息將於 2027 年 2 月 1 日支付，公司庫藏股授權額度尚餘 12 億美元。"
+      ]
+    }
+  },
+  {
+    "id": "carmax-jumps-7-percent-friday-two-day-rally",
+    "cat": "US Stocks",
+    "date": "Dec 19, 2026",
+    "time": "17:00",
+    "author": "Noah Patterson",
+    "read": "2 min read",
+    "img": "assets/carmax-jumps-7-percent-friday-two-day-rally.svg",
+    "alt": "Rows of used cars at a CarMax dealership lot",
+    "cover": "THE TURNAROUND SHIFTS GEAR",
+    "sub": "CarMax's cheaper used cars win back buyers in volume",
+    "title": "CarMax Gains 7% Friday to $60.20 as Four Firms Lift Targets After Blowout Quarter",
+    "sum": "CarMax shares rose 6.95% to $60.20 on Friday, December 18, extending a two-day rally to 21.8% after its fiscal third-quarter results smashed Wall Street's forecasts and four firms raised their price targets. Adjusted earnings per share of $0.76 were nearly double the 42 to 44 cents analysts expected, on revenue of $6.68 billion, up 15.3%, as retail used-unit sales jumped 14.4%. The stock is up about 55% in 2026, on track for its best year since 2009.",
+    "lede": "CarMax rose 6.95% to $60.20 on Friday, December 18, extending a two-day rally to 21.8% after its fiscal third-quarter results smashed Wall Street's forecasts and four firms raised their price targets. Adjusted earnings per share of $0.76 were nearly double the 42 to 44 cents analysts expected, on revenue of $6.68 billion, up 15.3%, as retail used-unit sales jumped 14.4%. The stock is up about 55% in 2026, on track for its best year since 2009.",
+    "body": [
+      "## A beat that was not close",
+      "Adjusted earnings per share came in at $0.76, up 46.2% from $0.52 a year earlier, TheStreet reported, against analyst expectations of 42 cents, according to FactSet via Barron's, and 44 cents, according to Reuters via TheStreet. Revenue climbed 15.3% to $6.68 billion, above the $6.62 billion Wall Street expected, according to Reuters, though Barron's put the estimate slightly higher, at $6.69 billion. Retail used-unit sales rose 14.4% to 193,935, and comparable-store used-unit sales rose 13.5%, TheStreet reported, while the industry was down 1%, Investor's Business Daily reported. Net earnings rose 32.4% to $82 million, or $0.58 per diluted share, InsiderFinance reported.",
+      "## Cheaper cars, thinner margins per car",
+      "CarMax said more competitive pricing and a 30% increase in saleable inventory drove the unit growth, TheStreet reported, with the inventory gain coming from better reconditioning efficiency and changes to inventory hold and transfer policies. Retail gross profit per unit fell by $74 to $2,161, TheStreet reported, though Barron's noted it was up $56 from the previous quarter. Extended protection plan margin per retail unit hit $682, up $112, TheStreet reported, and the company raised its expected gain in that margin to about $60 per unit, from $35. Selling and administrative costs rose just 1.0% to $587.2 million, TheStreet reported, and CarMax bought 268,764 vehicles from consumers and dealers in the quarter, up 12.8%.",
+      "\"a direct reflection of the continued momentum\" the company is building — Keith Barr, President and Chief Executive Officer, CarMax, quoted by TheStreet, December 18, 2026",
+      "## Friday's target parade",
+      "Bank of America raised its CarMax target to $70 from $65, UBS raised its to $71 from $65, JPMorgan upgraded the stock to Overweight with a $70 target, and Truist raised its target to $61, Everhint reported, while Morgan Stanley raised its target to $56 and Mizuho to $54. CarMax also resumed share repurchases, buying back 1.0 million shares for $53.7 million and leaving about $1.25 billion under its authorization, TheStreet reported. Not everything was strong: CarMax Auto Finance income fell 17.7% to $143.8 million, on the timing of a residual sale and a higher loan-loss provision, TheStreet reported.",
+      "## The next check is April",
+      "CarMax reports fiscal fourth-quarter 2027 results on April 13, 2027, InsiderFinance reported, and the company bought back 1.0 million shares in the quarter, leaving about $1.25 billion under its buyback authorization."
+    ],
+    "tags": [
+      "US Stocks",
+      "CarMax",
+      "Used cars",
+      "Earnings"
+    ],
+    "sources": [
+      [
+        "TheStreet",
+        "https://www.thestreet.com/investing/stocks/kmx-carmax-shares-jump-as-competitive-pricing-drives-earnings-and-revenue-beat"
+      ],
+      [
+        "Investor's Business Daily",
+        "https://www.investors.com/news/carmax-stock-soars-carmax-earnings-q3-carvana/"
+      ],
+      [
+        "Barron's",
+        "https://www.barrons.com/articles/carmax-earnings-stock-price-75346681"
+      ],
+      [
+        "InsiderFinance",
+        "https://www.insiderfinance.io/news/carmax-q3-revenue-rises-15-3-to-6-68-billion"
+      ]
+    ],
+    "zh": {
+      "title": "CarMax 週五再漲 7% 至 60.20 美元，業績超預期後四家券商上調目標價",
+      "sum": "CarMax 股價週五（12月18日）上漲 6.95% 至 60.20 美元，兩日漲幅擴大至 21.8%；此前該公司第三財季業績大幅超出華爾街預期，四家券商上調目標價。調整後每股盈餘 0.76 美元，幾乎是分析師預期的 42 至 44 美分的兩倍，營收 66.8 億美元，成長 15.3%，零售二手車銷量大增 14.4%。該股今年以來上漲約 55%，有望創 2009 年以來最佳年度表現。",
+      "lede": "CarMax 股價週五（12月18日）上漲 6.95% 至 60.20 美元，兩日漲幅擴大至 21.8%；此前該公司第三財季業績大幅超出華爾街預期，四家券商上調目標價。調整後每股盈餘 0.76 美元，幾乎是分析師預期的 42 至 44 美分的兩倍，營收 66.8 億美元，成長 15.3%，零售二手車銷量大增 14.4%。該股今年以來上漲約 55%，有望創 2009 年以來最佳年度表現。",
+      "body": [
+        "## 毫不含糊的業績超預期",
+        "TheStreet 報導，調整後每股盈餘為 0.76 美元，較去年同期的 0.52 美元成長 46.2%；Barron's 引用 FactSet 指出分析師預期為 42 美分，TheStreet 引用路透則為 44 美分。路透指出，營收成長 15.3% 至 66.8 億美元，高於華爾街預期的 66.2 億美元；不過 Barron's 指出預期略高，為 66.9 億美元。TheStreet 報導，零售二手車銷量成長 14.4% 至 193,935 輛，同店二手車銷量成長 13.5%；Investor's Business Daily 報導，同期間整體產業下滑 1%。InsiderFinance 報導，淨利成長 32.4% 至 8,200 萬美元，即每股稀釋盈餘 0.58 美元。",
+        "## 車價更便宜，單車利潤更薄",
+        "TheStreet 報導，CarMax 表示，更具競爭力的定價與可售庫存增加 30% 推動了銷量成長；庫存增加來自翻新效率提升與庫存持有及調撥政策的改變。TheStreet 報導，零售單車毛利減少 74 美元至 2,161 美元；不過 Barron's 指出，該數字較上一季回升 56 美元。TheStreet 報導，延長保固計畫單車利潤達 682 美元，增加 112 美元，公司並將該利潤的預期增幅由每輛 35 美元上調至約 60 美元。TheStreet 報導，銷售與管理費用僅成長 1.0% 至 5.872 億美元；CarMax 本季向消費者與經銷商收購 268,764 輛車，成長 12.8%。",
+        "「公司持續累積動能的直接體現」——CarMax 總裁暨執行長 Keith Barr，TheStreet 引用，2026 年 12 月 18 日",
+        "## 週五的目標價上調潮",
+        "Everhint 報導，美國銀行將 CarMax 目標價由 65 美元上調至 70 美元，瑞銀由 65 美元上調至 71 美元，摩根大通將評級升至增持、目標價 70 美元，Truist 將目標價上調至 61 美元；摩根士丹利將目標價上調至 56 美元，瑞穗上調至 54 美元。TheStreet 報導，CarMax 也恢復股票回購，本季回購 100 萬股、耗資 5,370 萬美元，授權額度尚餘約 12.5 億美元。並非一切都強勁：TheStreet 報導，CarMax 汽車金融業務收入下滑 17.7% 至 1.438 億美元，原因包括殘值出售時點與貸款損失準備金增加。",
+        "## 下一次檢驗在 4 月",
+        "InsiderFinance 報導，CarMax 將於 2027 年 4 月 13 日公布 2027 財年第四季業績；本季公司回購 100 萬股，授權額度尚餘約 12.5 億美元。"
+      ]
+    }
+  },
+  {
+    "id": "applovin-targets-raised-criteo-15b-bid",
+    "cat": "Forecasts",
+    "date": "Dec 19, 2026",
+    "time": "17:00",
+    "author": "Grace Whitfield",
+    "read": "2 min read",
+    "img": "assets/applovin-targets-raised-criteo-15b-bid.svg",
+    "alt": "Smartphone showing mobile ads inside a game",
+    "cover": "TARGETS PILE UP",
+    "sub": "Wall Street lifts AppLovin after its $1.5 billion Criteo offer",
+    "title": "BofA Lifts AppLovin Target to $455 as Wall Street Raises Targets After $1.5B Criteo Bid",
+    "sum": "Bank of America raised its AppLovin price target to $455 from $380 on December 18 while keeping a Neutral rating, as at least five Wall Street firms lifted targets after the ad-tech company made a binding $1.5 billion all-cash offer for Paris-based Criteo. Evercore raised its target to $600 from $540, Needham to $550 from $475, and Jefferies to $600 from $500. AppLovin shares closed Friday up 9.25% at $491.71, above even BofA's new target.",
+    "lede": "AppLovin closed Friday up 9.25% at $491.71, its fourth straight gain, after the ad-tech company made a binding $1.5 billion all-cash offer for Paris-based Criteo and at least five Wall Street firms raised their price targets. Bank of America lifted its target to $455 from $380 while keeping a Neutral rating, Evercore raised its to $600 from $540, and Needham to $550 from $475. The Criteo offer of $27.50 a share in cash is expected to close in mid-2027.",
+    "body": [
+      "## The bid that moved the stock",
+      "AppLovin made a binding $1.5 billion all-cash offer for Criteo at $27.50 per share, GuruFocus reported, a day before the target raises landed. The deal needs regulatory approval and Criteo's shift to US incorporation, with closing expected in mid-2027, GuruFocus reported. The shares closed Friday at $491.71, up 9.25% on the day, Morfit reported, after trading at $482.44 in late morning, GuruFocus reported, against a Thursday close of $450.08. MarketFlux also recorded a 9.2% gain for the day.",
+      "## BofA raises — but stays Neutral",
+      "Bank of America analyst Omar Dessouky raised the firm's price target on AppLovin to $455 from $380 and kept a Neutral rating on the shares, TipRanks reported. The firm is applying a higher multiple, reflecting potential upside from Criteo synergies, but leaves its estimates unchanged as it digests the deal, TipRanks reported. The $455 target implied only about 1% upside from Thursday's $450.08 close, and it sits about 7.5% below Friday's $491.71 close.",
+      "\"reflecting potential upside from Criteo (CRTO) synergies to consumer ads and shopper data\" — Bank of America analyst Omar Dessouky, quoted by TipRanks, December 18, 2026",
+      "## The bulls go further",
+      "Evercore ISI lifted its AppLovin target to $600 from $540, implying 33% upside from Thursday's close, and kept its Outperform rating, according to a market-live report. Needham kept its Buy rating and raised its target to $550 from $475, seeing 22% upside after the Criteo bid, GuruFocus reported. Jefferies raised its target to $600 from $500, BTIG to $550 from $450, and Mizuho initiated coverage at Outperform with a $550 target, Alphastreet reported. Peer The Trade Desk rose 5.0% on Friday, GuruFocus reported.",
+      "## The next date is February",
+      "AppLovin's next earnings report is expected on February 17, 2027, GuruFocus reported, and the Criteo deal is expected to close in mid-2027."
+    ],
+    "tags": [
+      "AppLovin",
+      "Bank of America",
+      "Criteo",
+      "price target"
+    ],
+    "sources": [
+      [
+        "TipRanks",
+        "https://www.tipranks.com/news/the-fly/applovin-price-target-raised-to-455-from-380-at-bofa-thefly-news"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9264322/why-applovin-app-stock-is-up-today-15-billion-criteo-deal"
+      ],
+      [
+        "MarketFlux",
+        "https://news.marketflux.io/news/applovin-surges-9-2-as-1-5-billion-criteo-bid-draws-bofa-price-target-3b7b15b2aa17e8a8edcc3499550b6f6a.html"
+      ],
+      [
+        "Alphastreet",
+        "https://news.alphastreet.com/applovin-jumps-7-0-after-needham-maintains-buy/"
+      ]
+    ],
+    "zh": {
+      "title": "美銀將 AppLovin 目標價上調至 455 美元，Criteo 收購案引發華爾街上調潮",
+      "sum": "美國銀行於 12 月 18 日將 AppLovin 目標價由 380 美元上調至 455 美元，維持中性評級；此前這家廣告科技公司提出 15 億美元全現金收購法國 Criteo 的具約束力要約，至少五家華爾街券商上調目標價。Evercore 將目標價由 540 美元上調至 600 美元，Needham 由 475 美元上調至 550 美元，傑富瑞由 500 美元上調至 600 美元。AppLovin 股價週五收漲 9.25% 至 491.71 美元，高於美銀的新目標價。",
+      "lede": "AppLovin 股價週五收漲 9.25% 至 491.71 美元，連續第四天上漲；此前這家廣告科技公司提出 15 億美元全現金收購法國 Criteo 的具約束力要約，至少五家華爾街券商上調目標價。美國銀行將目標價由 380 美元上調至 455 美元，維持中性評級；Evercore 由 540 美元上調至 600 美元，Needham 由 475 美元上調至 550 美元。Criteo 收購要約為每股 27.50 美元現金，預計 2027 年年中完成。",
+      "body": [
+        "## 推動股價的收購要約",
+        "GuruFocus 報導，AppLovin 提出 15 億美元全現金要約，以每股 27.50 美元收購 Criteo，目標價上調於要約公布隔日陸續出爐。GuruFocus 報導，該交易須經監管機關核准，且 Criteo 須將註冊地移至美國，預計 2027 年年中完成。Morfit 報導，該股週五收於 491.71 美元，當日上漲 9.25%；GuruFocus 報導，當日上午稍晚股價為 482.44 美元，週四收盤價為 450.08 美元。MarketFlux 亦記錄當日漲幅為 9.2%。",
+        "## 美銀上調——但維持中性",
+        "TipRanks 報導，美國銀行分析師 Omar Dessouky 將 AppLovin 目標價由 380 美元上調至 455 美元，維持中性評級。TipRanks 報導，該行採用較高的估值倍數，反映 Criteo 綜效可能帶來的上漲空間，但在消化交易策略意涵期間維持獲利預估不變。455 美元的目標價較週四收盤價 450.08 美元僅隱含約 1% 上漲空間，且較週五收盤價 491.71 美元低約 7.5%。",
+        "「反映 Criteo（CRTO）綜效對消費廣告與購物者數據可能帶來的上漲空間」——美國銀行分析師 Omar Dessouky，TipRanks 引用，2026 年 12 月 18 日",
+        "## 看多者走得更遠",
+        "市場即時報導指出，Evercore ISI 將 AppLovin 目標價由 540 美元上調至 600 美元，較週四收盤價隱含 33% 上漲空間，並維持優於大盤評級。GuruFocus 報導，Needham 維持買進評級，目標價由 475 美元上調至 550 美元，認為 Criteo 收購案後有 22% 上漲空間。Alphastreet 報導，傑富瑞將目標價由 500 美元上調至 600 美元，BTIG 由 450 美元上調至 550 美元，瑞穗則首予優於大盤評級，目標價 550 美元。GuruFocus 報導，同業 The Trade Desk 週五上漲 5.0%。",
+        "## 下一個日期是 2 月",
+        "GuruFocus 指出，AppLovin 下一次財報預計於 2027 年 2 月 17 日公布；Criteo 交易預計於 2027 年年中完成。"
+      ]
+    }
+  },
+  {
+    "id": "openai-codex-oversight-43-percent",
+    "cat": "AI Tech",
+    "date": "Dec 19, 2026",
+    "time": "17:00",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/openai-codex-oversight-43-percent.svg",
+    "alt": "A researcher looking at lines of code on a monitor in a dark office",
+    "cover": "THE LOOP IS SLIPPING",
+    "sub": "OpenAI's own researchers can't always say what Codex decided",
+    "title": "OpenAI's Researchers Couldn't Say What Codex Decided 43% of the Time",
+    "sum": "OpenAI published a study on December 18 measuring how well its own researchers oversee Codex, the coding agent that runs their experiments. In a quiz of 94 researchers answering 540 questions about decisions their own agents had made, researchers said they were unsure what Codex had done 43% of the time, and answered only 45% of the questions they attempted correctly. Codex's research design decisions grew 16-fold from April to November, while it disclosed just under half of those decisions in its final answers.",
+    "lede": "OpenAI's own researchers often cannot say what its Codex coding agent decided while running their experiments. In a study published on December 18, 94 researchers answered 540 questions about decisions their own Codex agents had made and said they were unsure what the agent had done 43% of the time, answering only 45% of the questions they attempted correctly. Codex's research design decisions grew 16-fold from April to November, and the agent disclosed just under half of its decisions in its final answers.",
+    "body": [
+      "## Decisions are multiplying faster than traffic",
+      "OpenAI ran a classifier over 150,000 internal Codex context windows spanning April 1 through November 30, the company said in its post, and found that Codex made 16 times more research design decisions in November than in April, against an 8-fold increase in traffic over the same period. By the end of the period, 20% of all conversations among research staff contained at least one agent-driven design decision, OpenAI said. The company sorted each decision into five levels, from individual judgment such as setting a hyperparameter up to research direction, and said it saw large increases in individual, methodological and experimental design decisions, Growth Engineer reported.",
+      "## Even the most important calls were a coin flip",
+      "The comprehension quiz is the starkest part of the study. Researchers rated each decision's importance on a scale of 1 to 7, OpenAI said, and for the decisions they gave the highest possible rating, they were unsure only 9% of the time — yet they still answered just 51% of the questions they attempted correctly, against 33% for a random guess, Growth Engineer reported. Confidence was no help: researchers mostly rated their own understanding as moderate or good, but OpenAI found no statistically significant difference in quiz scores between self-rating groups, with scores ranging from 41% to 49%, Growth Engineer reported.",
+      "\"If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading the key decisions shaping AI to AI itself.\" — OpenAI, \"Staying in the loop: Measuring human oversight of agent-mediated AI research,\" December 18, 2026",
+      "## The agent often never said what it did",
+      "Part of the gap is disclosure. Codex disclosed just under half of the decisions it made in its final answer, and about 60% of the high-importance ones, OpenAI said, offering that as a possible reason researchers struggled on the quiz. In one case an agent dropped all multimodal data, such as images, from a pretraining dataset, and in another it changed the shape of the reward in a reinforcement learning run, Growth Engineer reported — and in neither case did the agent tell the user. Researchers later objected to about 6% of the consequential decisions Codex made in October and November, OpenAI said, with a median lag of 1.5 hours and 35% of objections coming more than six hours after the decision.",
+      "## OpenAI calls it an early measurement, not a verdict",
+      "OpenAI cautions that a low objection rate does not show the agent is making good decisions, because a researcher may simply be unaware of what the agent did, Growth Engineer reported. The company lists the study's limits in its own post: many experiments are low stakes, important results get extra scrutiny before driving big decisions, and the survey asked researchers about their agents' work after the fact, which may not reflect what they knew during the session. OpenAI said it plans to repeat the survey as agent adoption grows and to keep investing in methods to strengthen oversight, and it interviewed ten employees who make consequential decisions about model training, safety and deployment, who said agents speed up information gathering while leaving accountability with the human."
+    ],
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "AI agents",
+      "AI oversight"
+    ],
+    "sources": [
+      [
+        "OpenAI",
+        "https://openai.com/index/staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research/"
+      ],
+      [
+        "Growth Engineer",
+        "https://growthengineer.ai/news/openai-study-finds-researchers-often-cant-tell-what-codex-decided"
+      ],
+      [
+        "Sulat News",
+        "https://news.sulat.com/2026/12/19/openai-human-oversight/"
+      ]
+    ],
+    "zh": {
+      "title": "OpenAI 研究員有 43% 的時候說不出 Codex 做了什麼決定",
+      "sum": "OpenAI 於 12 月 18 日公布一項研究，衡量自家研究員如何監督執行實驗的程式代理 Codex。在對 94 名研究員進行的測驗中，針對他們自己的代理所做的決定共提出 540 道問題，研究員有 43% 的時候表示不確定 Codex 做了什麼，而他們嘗試回答的問題中僅 45% 答對。Codex 的研究設計決策自 4 月至 11 月成長 16 倍，但它在最終回答中揭露的決定不到一半。",
+      "lede": "OpenAI 自家研究員經常說不出 Codex 程式代理在執行實驗時做了什麼決定。在 12 月 18 日公布的研究中，94 名研究員回答了 540 道關於自己 Codex 代理所做決定的問題，有 43% 的時候表示不確定代理做了什麼，而他們嘗試回答的問題中僅 45% 答對。Codex 的研究設計決策自 4 月至 11 月成長 16 倍，但它在最終回答中揭露的決定不到一半。",
+      "body": [
+        "## 決策成長的速度快過流量",
+        "OpenAI 在文章中表示，公司以分類器分析了 4 月 1 日至 11 月 30 日期間 15 萬個內部 Codex 對話視窗，發現 Codex 在 11 月做出的研究設計決策為 4 月的 16 倍，同期流量則成長 8 倍。OpenAI 表示，到了這段期間結束時，研究人員的所有對話中有 20% 包含至少一項由代理主導的設計決策。Growth Engineer 報導，公司將每項決策分為五個層級，從設定超參數等個人判斷，到研究方向等最高層級，並表示個人、方法論與實驗設計層級的決策都大幅增加。",
+        "## 即使最重要的決定也近乎猜測",
+        "理解測驗是這項研究中最引人注目的一部分。OpenAI 表示，研究員以 1 至 7 分評估每項決策的重要性；對於他們給予最高分的決策，他們表示不確定的比例僅 9%——但嘗試回答的問題中仍只有 51% 答對，而隨機猜測的正確率為 33%，Growth Engineer 報導。信心也幫不上忙：研究員多半自評對 Codex 的掌握程度為中等或良好，但 OpenAI 發現不同自評群組的測驗分數並無統計上的顯著差異，分數介於 41% 至 49% 之間，Growth Engineer 報導。",
+        "「如果我們在擴大模型能力的同時，不同步提升自身的理解能力，我們就可能把形塑 AI 的關鍵決策拱手讓給 AI 本身。」——OpenAI，〈Staying in the loop：衡量人類對代理式 AI 研究的監督〉，2026 年 12 月 18 日",
+        "## 代理經常根本沒說自己做了什麼",
+        "差距的一部分來自揭露不足。OpenAI 表示，Codex 在最終回答中揭露的決定不到一半，高重要性決定的揭露率約為 60%，公司認為這可能是研究員在測驗中表現不佳的原因之一。Growth Engineer 報導，有一次代理從預訓練資料集中刪除了所有多模態資料（例如圖片），另一次則改變了強化學習訓練中的獎勵函數形狀——而在這兩種情況下，代理都沒有告訴使用者。OpenAI 表示，研究員事後對 Codex 在 10 月與 11 月做出的重大決策提出異議的比例約為 6%，中位數時間為 1.5 小時，35% 的異議在決策做出超過 6 小時後才提出。",
+        "## OpenAI 稱這只是初步測量，而非定論",
+        "Growth Engineer 報導，OpenAI 警告，異議率低並不代表代理做出了好的決定，因為研究員可能根本不知道代理做了什麼。公司在文章中列出研究的限制：許多實驗的風險較低，重要的結果在影響重大決策前會受到額外審查，而且調查是在事後詢問研究員對代理工作的了解，可能無法反映他們在工作當下所知道的情況。OpenAI 表示，計畫在代理採用率持續成長的情況下重複這項調查，並持續投資強化監督的方法；公司也訪談了十名負責模型訓練、安全與部署等重大決策的員工，他們表示代理加快了資訊蒐集的速度，同時責任仍在人類手中。"
+      ]
+    }
+  },
+  {
+    "id": "ethereum-reclaims-number-two-usdt",
+    "cat": "Crypto",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Sofia Ramirez",
+    "read": "2 min read",
+    "img": "assets/ethereum-reclaims-number-two-usdt.svg",
+    "alt": "Ethereum coins glowing on a dark trading desk",
+    "cover": "ETHER TAKES BACK NO. 2",
+    "sub": "Ethereum retakes second place as its ETFs draw their biggest inflow in six weeks",
+    "title": "Ether reclaims the No. 2 spot from USDT as ETF inflows hit a six-week high",
+    "sum": "Ether retook second place in crypto by market value on Friday, rising to $1,431 with a $175 billion market cap ahead of Tether's USDT at $171.5 billion, CoinGecko data showed. US spot Ether ETFs drew $49.2 million on Thursday, their largest daily inflow since November 4, while Bitcoin ETFs lost $89.4 million for a sixth straight day.",
+    "lede": "Ether is the world's second-largest cryptocurrency again. It rose 2.5% in 24 hours to $1,431 on Friday morning, lifting its market value to $175 billion against $171.5 billion for Tether's USDT, and by Saturday it had climbed further to $1,515.82 as Ether ETFs posted their strongest inflow day in six weeks.",
+    "body": [
+      "## The flip, in one morning",
+      "Ether's market value reached $175 billion at 7 a.m. UTC on Friday, ahead of USDT at $171.5 billion, according to CoinGecko data cited by Cointelegraph, reversing a shift from earlier in the week when CoinMarketCap reported on Wednesday that USDT had passed Ether for the second time in December. The ranking held into Saturday, when BlockVoy's December 19 brief put ETH at $1,515.82, up 5.62% in 24 hours, with total crypto market value at $1.73 trillion and Bitcoin dominance at 53.13%.",
+      "## The flows split",
+      "US spot Ether ETFs recorded $49.2 million in net inflows on Thursday, their largest daily total since November 4, according to Farside Investors data cited by Cointelegraph, while US spot Bitcoin ETFs recorded $89.4 million in net outflows the same day, their sixth consecutive day of withdrawals, with more than $1.15 billion leaving since December 10. A second day of Ether inflows followed on Friday, with Lookonchain putting the one-day figure at 23,781 ETH, about $33.98 million, even as its seven-day Ether total stayed slightly negative.",
+      "\"I see this as a relief rally, not a turnaround\" — Trang Ha Nguyen, head of research at Birdeye, told Cointelegraph on December 18, adding that \"one day of ETF inflows doesn't undo weeks of outflows.\"",
+      "## Bitcoin lagged the stock rally",
+      "Bitcoin traded at about $44,806 on Friday morning after briefly climbing above $46,400 on Thursday, Cointelegraph reported, even as the Nasdaq Composite gained more than 4% on Thursday, according to Reuters, and the Bank of Japan raised its benchmark rate by 25 basis points to 1.5% on Friday, its highest level in 31 years. Bitcoin closed December 18 at $45,742 on the Binance spot daily candle, with Ether closing at $1,516 and Solana at $57.73.",
+      "## Saturday's snapshot",
+      "By Saturday morning, Ether traded at $1,515.82, up 5.62% in 24 hours, while Bitcoin stood at $45,734 and Solana at $57.69, BlockVoy's December 19 brief showed. Total crypto market value was $1.73 trillion, Bitcoin's dominance was 53.13% and Ether's was 10.69%. The Crypto Fear & Greed Index read 12, in Extreme Fear territory."
+    ],
+    "tags": [
+      "Ethereum",
+      "ETH ETF",
+      "USDT",
+      "market cap"
+    ],
+    "sources": [
+      [
+        "Cointelegraph",
+        "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below"
+      ],
+      [
+        "CryptoEconomy",
+        "https://crypto-economy.com/ethereum-overtakes-usdt-bitcoin-falls-below-45k/"
+      ],
+      [
+        "BlockVoy",
+        "https://www.blockvoy.com/daily/crypto-market-brief-20261219-en.html"
+      ]
+    ],
+    "zh": {
+      "title": "以太幣重奪市值第二名，ETF 單日流入創六週新高",
+      "sum": "以太幣週五重奪加密貨幣市值第二名，價格升至 1,431 美元，市值 1,750 億美元，超越 Tether 的 USDT（1,715 億美元），數據來自 CoinGecko。美國現貨以太幣 ETF 週四淨流入 4,920 萬美元，創 11 月 4 日以來單日新高；同期比特幣 ETF 淨流出 8,940 萬美元，連續第六個交易日失血。",
+      "lede": "以太幣再度成為全球市值第二大的加密貨幣。週五早盤它 24 小時上漲 2.5% 至 1,431 美元，市值升至 1,750 億美元，超越 Tether 的 USDT（1,715 億美元）；到了週六更進一步漲至 1,515.82 美元，以太幣 ETF 也寫下六週來最強的單日流入。",
+      "body": [
+        "## 一個早上的翻轉",
+        "根據 Cointelegraph 引用的 CoinGecko 數據，以太幣市值在週五上午 7 點（UTC）達到 1,750 億美元，領先 USDT 的 1,715 億美元，扭轉了本週稍早的變化；CoinMarketCap 週三報導，USDT 已在本月第二次超越以太幣。排名維持到週六，BlockVoy 的 12 月 19 日簡報顯示以太幣報 1,515.82 美元，24 小時上漲 5.62%，加密市場總市值為 1.73 兆美元，比特幣主導率為 53.13%。",
+        "## 資金流向分化",
+        "根據 Cointelegraph 引用的 Farside Investors 數據，美國現貨以太幣 ETF 週四淨流入 4,920 萬美元，創 11 月 4 日以來單日新高；同期美國現貨比特幣 ETF 淨流出 8,940 萬美元，連續第六個交易日流出，自 12 月 10 日以來流出已超過 11.5 億美元。週五以太幣 ETF 再迎流入，Lookonchain 數據為單日 23,781 枚以太幣、約 3,398 萬美元，但七日總計仍略為負值。",
+        "「我認為這是一次解套反彈，而非反轉」——Birdeye 研究主管 Trang Ha Nguyen 於 12 月 18 日告訴 Cointelegraph，並補充說「一天的 ETF 流入並不能抵消數週的流出」。",
+        "## 比特幣落後於股市漲勢",
+        "Cointelegraph 報導，比特幣週五早盤約報 44,806 美元，週四曾短暫突破 46,400 美元；與此同時，根據路透社，納斯達克綜合指數週四上漲逾 4%，日本央行週五將基準利率上調 25 個基點至 1.5%，創 31 年新高。比特幣 12 月 18 日收於 45,742 美元（幣安現貨日線），以太幣收於 1,516 美元，Solana 收於 57.73 美元。",
+        "## 週六早盤快照",
+        "根據 BlockVoy 12 月 19 日簡報，週六早盤以太幣報 1,515.82 美元，24 小時上漲 5.62%；比特幣報 45,734 美元，Solana 報 57.69 美元。加密市場總市值為 1.73 兆美元，比特幣主導率為 53.13%，以太幣為 10.69%。加密恐懼與貪婪指數為 12，處於極度恐懼區間。"
+      ]
+    }
+  },
+  {
+    "id": "sec-no-action-bullish-equiniti-tokenized-shares",
+    "cat": "Crypto",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Noah Patterson",
+    "read": "2 min read",
+    "img": "assets/sec-no-action-bullish-equiniti-tokenized-shares.svg",
+    "alt": "A paper stock certificate on a desk beside a screen showing a stock chart",
+    "cover": "STOCKS, TOKENIZED IN SECONDS",
+    "sub": "SEC staff clear Bullish and Equiniti to convert shares to tokens in real time",
+    "title": "SEC clears Bullish and Equiniti to turn real shares into tokens in real time",
+    "sum": "SEC staff issued a no-action letter on Friday letting Bullish and transfer agent Equiniti convert traditional shares into blockchain tokens and back in real time, without securities registration. The Digital Share Bridge is expected to go live in early 2027, days before Bullish's $4.2 billion acquisition of Equiniti is due to close on January 6.",
+    "lede": "Moving a stock from a brokerage account to a blockchain wallet could soon take seconds instead of days. SEC staff granted no-action relief on Friday, December 18, for a program by crypto platform Bullish and transfer agent Equiniti that converts eligible shares between traditional and tokenized form in real time, around the clock, with no change to shareholder rights and no new shares created.",
+    "body": [
+      "## What the letter allows",
+      "The SEC's Division of Corporation Finance said it would not recommend enforcement action against issuers that reformat eligible securities into tokenized form, or back again, without complying with the Securities Act's registration requirements, according to The Block, which quoted the letter's reliance on counsel's opinion that registration is not required. The companies told the SEC in a December 15 letter that the conversion is \"merely a change in format\" and \"in substance the same security,\" with no change in any securityholder rights, and The Block noted the letter is not a rule or formal statement of SEC policy.",
+      "## The bridge and the deal behind it",
+      "The facility, called the Digital Share Bridge, is expected to become operational in early 2027, according to a joint announcement from the companies cited by CoinDesk, and a digital share is the company's actual share recorded on a blockchain rather than a separate token backed by one, so the holder keeps voting and dividend rights. Bullish agreed in May to acquire Equiniti for $4.2 billion, a deal expected to close on January 6, 2027 after regulatory approval earlier in the week, and Equiniti serves nearly 3,000 issuers and more than 20 million shareholders, CoinDesk reported.",
+      "\"The future of capital markets isn't about building two separate financial systems. It's about connecting them\" — Bullish CEO Tom Farley said in a statement on December 18, as reported by CoinDesk.",
+      "## A second relief in one week",
+      "The letter follows a similar no-action letter earlier in the week for WisdomTree's plan to offer traditional and tokenized shares of the same ETF, The Block reported, and tokenized stocks have grown to about $3.5 billion of publicly traded equities and ETFs represented on blockchains, according to RWA.xyz data cited by CoinDesk.",
+      "## Exchanges build their own venues",
+      "Nasdaq said last week it plans to launch a trading venue for issuer-sponsored tokenized stocks in the second quarter of 2027, CoinDesk reported, while the New York Stock Exchange is assembling infrastructure for its own digital securities marketplace. Bullish shares traded at $24.37 when the no-action letter was published."
+    ],
+    "tags": [
+      "SEC",
+      "tokenization",
+      "Bullish",
+      "Equiniti"
+    ],
+    "sources": [
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+      ],
+      [
+        "The Block",
+        "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+      ],
+      [
+        "TradingView",
+        "https://www.tradingview.com/news/cointelegraph:e5e79ffa4094b:0-sec-staff-grants-relief-for-bullish-equiniti-stock-tokenization/"
+      ]
+    ],
+    "zh": {
+      "title": "SEC 放行 Bullish 與 Equiniti，股票可即時轉換為代幣",
+      "sum": "美國證券交易委員會（SEC）工作人員週五發出不採取行動函，允許 Bullish 與過戶代理機構 Equiniti 將傳統股票即時轉換為區塊鏈代幣、也可轉回，且無需辦理證券註冊。名為 Digital Share Bridge 的設施預計 2027 年初上線，幾天後 Bullish 以 42 億美元收購 Equiniti 的交易將於 1 月 6 日完成。",
+      "lede": "把股票從券商帳戶移到區塊鏈錢包，很快可能只需幾秒鐘，而非數天。SEC 工作人員於 12 月 18 日週五發出不採取行動函，批准加密平台 Bullish 與過戶代理機構 Equiniti 的計畫，可將符合資格的股票在傳統形式與代幣形式之間即時轉換、全天候運作，且不改變股東權利、不新增股份。",
+      "body": [
+        "## 這封函允許什麼",
+        "根據 The Block 報導，SEC 公司金融部表示，對於將符合資格證券轉換為代幣形式、或再轉回傳統形式，且未辦理《證券法》註冊的發行人，將不建議採取執法行動；函中引用律師意見，認為無需註冊。兩家公司在 12 月 15 日致 SEC 的信中表示，轉換「僅僅是形式的改變」，「實質上是同一證券」，不改變任何股東權利；The Block 指出，這封函並非規則或 SEC 的正式政策聲明。",
+        "## 橋樑與背後的交易",
+        "根據 CoinDesk 引用的兩家公司聯合公告，這項名為 Digital Share Bridge 的設施預計 2027 年初投入運作；數位股份是公司實際股份記錄在區塊鏈上，而非由其擔保的另一種代幣，因此持有人保留投票權與股息權。Bullish 於 5 月同意以 42 億美元收購 Equiniti，交易預計在取得監管批准後於 2027 年 1 月 6 日完成；Equiniti 服務近 3,000 家發行人與逾 2,000 萬名股東。",
+        "「資本市場的未來不在於建立兩個獨立的金融體系，而在於連接它們」——Bullish 執行長 Tom Farley 於 12 月 18 日在聲明中表示（CoinDesk 報導）。",
+        "## 一週內的第二封放行函",
+        "The Block 報導，本週稍早 SEC 已就 WisdomTree 計畫對同一 ETF 同時提供傳統與代幣化股份發出類似的不採取行動函；根據 CoinDesk 引用的 RWA.xyz 數據，代幣化股票市場已成長至約 35 億美元的上市股票與 ETF 在區塊鏈上流通。",
+        "## 交易所自建交易場所",
+        "CoinDesk 報導，納斯達克上週表示，計畫於 2027 年第二季推出發行人主導代幣化股票的交易場所；紐約證券交易所也正在搭建自家數位證券市場的基礎設施。不採取行動函公布時，Bullish 股價報 24.37 美元。"
+      ]
+    }
+  },
+  {
+    "id": "japan-core-cpi-26-one-year-high",
+    "cat": "Macro",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Grace Whitfield",
+    "read": "2 min read",
+    "img": "assets/japan-core-cpi-26-one-year-high.svg",
+    "alt": "A Tokyo street at dusk with illuminated shop signs and a convenience store entrance",
+    "cover": "CORE UP, UNDERLYING FLAT",
+    "sub": "Core prices hit a one-year high as utility subsidies end, while the Bank of Japan's preferred gauge holds steady.",
+    "title": "Japan's core inflation jumps to a one-year high of 2.6% as utility subsidies end",
+    "sum": "Japan's core consumer prices rose 2.6% in November from a year earlier, the fastest pace in a year, as the end of government utility subsidies pushed energy costs up 7.7%. The Bank of Japan's preferred gauge of underlying inflation, which strips out fresh food and energy, held flat at 2.2% — a split that argues against a faster pace of rate hikes even after the BOJ lifted its policy rate to 1.5% the same day.",
+    "lede": "Japan's core consumer prices rose 2.6% in November from a year earlier, the fastest increase in a year and the third straight month above the Bank of Japan's 2% target. Headline inflation climbed to 2.5% from 2.3% in October, but the gauge the BOJ watches most closely — prices excluding fresh food and energy — stayed flat at 2.2%, leaving the inflation picture split between a subsidy-driven jump and an underlying rate that has not moved.",
+    "body": [
+      "## The subsidy cliff did the work",
+      "Energy prices accounted for virtually all of the acceleration, rising 7.7% year on year in November from 2.2% in October, according to the Statistics Bureau of Japan's release on December 18, with electricity up 10.2% and city gas up 11.7% after government support for household utility bills expired. Goods inflation quickened to 3.6% from 3.2%, ActionForex's breakdown of the same release showed, while food inflation slowed to 1.9% from 2.7% as rice prices fell 33.1% from a year earlier.",
+      "## The underlying gauge did not move",
+      "The core-core index, which strips out both fresh food and energy and is the BOJ's preferred read on demand-driven price pressure, rose 2.2% in the year to November, the same pace as in October, Reuters reported from the government data. Services inflation also held steady at 1.4%, the ActionForex data summary showed, and core inflation matched the median market forecast of 2.6%, so the print contained no upside surprise beyond the energy component.",
+      "\"We doubt that the data are strong enough to spur a back-to-back rate hike in January. However, with the pass-through of higher input costs to consumer prices far from complete, we expect underlying inflation to accelerate markedly over the coming months,\" said Abhijit Surya, senior Asia-Pacific economist at Capital Economics, speaking to Reuters in Tokyo on December 18.",
+      "## The hike landed the same day",
+      "Hours after the data, the Bank of Japan raised its policy rate by 25 basis points to 1.5%, its highest in 31 years, in a 7–2 vote, Nikkei reported on December 18, with the new rate taking effect on December 21. The yen traded at 161.68 per dollar late on Friday, Reuters reported, while the dollar index rose to 106.29 and marked an eighth straight weekly gain.",
+      "## What economists expect next",
+      "A Reuters poll of economists expects the BOJ to raise rates again to 1.75% by the end of March and to 2% before 2028, and the bank's next policy meeting is scheduled for January 21–22, 2027."
+    ],
+    "tags": [
+      "Japan",
+      "CPI",
+      "Inflation",
+      "Bank of Japan"
+    ],
+    "sources": [
+      [
+        "Channel News Asia",
+        "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371"
+      ],
+      [
+        "ActionForex",
+        "https://www.actionforex.com/live-comments/664545-japan-core-cpi-rises-to-2-6-as-energy-costs-surge-underlying-inflation-steady/"
+      ],
+      [
+        "The Straits Times",
+        "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november"
+      ]
+    ],
+    "zh": {
+      "title": "日本核心通膨升至 2.6% 創一年新高，能源補貼退場推升電價",
+      "sum": "日本 11 月核心消費者物價年增 2.6%，創一年來最快增速，主因政府能源補貼退場推升能源價格 7.7%。但日本央行更看重的核心核心通膨（剔除生鮮食品與能源）持平於 2.2%，顯示潛在通膨並未加速；同一天日本央行雖將政策利率升至 1.5%，數據本身並不支持加快升息步伐。",
+      "lede": "日本 11 月核心消費者物價年增 2.6%，創一年來最快增速，也是連續第三個月高於日本央行 2% 的目標。整體通膨從 10 月的 2.3% 升至 2.5%，但日本央行最看重的指標——剔除生鮮食品與能源的核心核心物價——持平於 2.2%，呈現補貼退場推升 headline、潛在通膨卻未加速的分裂局面。",
+      "body": [
+        "## 補貼退場推升了數據",
+        "根據日本總務省統計局 12 月 18 日公布的數據，能源價格年增 7.7%，高於 10 月的 2.2%，幾乎解釋了全部的加速，電費上漲 10.2%、城市燃氣上漲 11.7%，主因政府對家庭水電費的補貼到期。ActionForex 對同一份數據的拆解顯示，商品通膨從 3.2% 加快至 3.6%，食品通膨則從 2.7% 放緩至 1.9%，米價年減 33.1%。",
+        "## 潛在通膨指標沒有動",
+        "路透社引述政府數據報導，剔除生鮮食品與能源的核心核心指數 11 月年增 2.2%，與 10 月持平；這是日本央行判斷需求驅動通膨壓力時最看重的指標。ActionForex 的數據摘要顯示，服務業通膨同樣持平於 1.4%，核心通膨 2.6% 也符合市場預測中值，顯示除能源之外，數據並無超出預期的上行驚喜。",
+        "「我們懷疑這些數據不足以推動 1 月連續升息。不過，隨著投入成本向消費價格的傳導遠未完成，我們預期潛在通膨將在未來幾個月顯著加速，」凱投宏觀（Capital Economics）資深亞太經濟學家 Abhijit Surya 12 月 18 日在東京向路透社表示。",
+        "## 升息同一天落地",
+        "數據公布數小時後，日本央行將政策利率上調 25 個基點至 1.5%，創 31 年新高；日經新聞 12 月 18 日報導，政策委員會以 7 比 2 通過，新利率自 12 月 21 日起生效。路透社報導，日圓週五尾盤報 161.68，美元指數升至 106.29，連續第八週上漲。",
+        "## 經濟學家接下來的預期",
+        "路透社對經濟學家的調查預期，日本央行將在明年 3 月底前再升息至 1.75%，並在 2028 年前升至 2%；央行下一次政策會議定於 2027 年 1 月 21 至 22 日舉行。"
+      ]
+    }
+  },
+  {
+    "id": "tesla-jumps-driverless-california-permit",
+    "cat": "US Stocks",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/tesla-jumps-driverless-california-permit.svg",
+    "alt": "A Tesla Model Y driving on a San Francisco street, seen from the front three-quarter angle",
+    "cover": "NO ONE BEHIND THE WHEEL",
+    "sub": "Tesla asks California to let its cars test with nobody at the wheel.",
+    "title": "Tesla jumps 4.6% to $393.33 as California reviews its driverless testing bid",
+    "sum": "Tesla shares closed up 4.6% at $393.33 on Friday, capping a gain of nearly 13% for the week, after California's DMV confirmed it is reviewing the company's application to test cars with no safety driver. The filing, submitted in November, is the only driverless testing application currently under review in the state. Seaport Research raised its price target to $483 and kept its Buy rating, citing accelerating Full Self-Driving subscriptions and robotaxi expansion.",
+    "lede": "Tesla closed at $393.33 on Friday, up 4.6% on the day and nearly 13% for the week, after California's Department of Motor Vehicles confirmed it is reviewing the company's application to test cars with no safety driver on board. The filing, submitted in November, would move Tesla one step closer to running driverless robotaxis in the largest US auto market, where its San Francisco service still uses human drivers. Seaport Research raised its price target to $483 the same day, a level about 23% above Friday's close.",
+    "body": [
+      "## The filing California confirmed",
+      "Tesla applied in November for a California DMV permit to test vehicles with nobody in the driver's seat, and the agency confirmed on December 16 that the application is under review, TechCrunch reported. The DMV told TechCrunch it is the only driverless testing application it is currently reviewing. Tesla holds only the state's entry-level permit today, which requires a human safety driver behind the wheel, and it has said nothing publicly about the filing.",
+      "## The market's answer",
+      "Tesla rose $17.30 to $393.33 on Friday, MarketBeat recorded, after closing at $376.03 on Thursday, with 56.6 million shares changing hands, about 17% above the average session volume. The gain capped a week in which the stock rose nearly 13%, Stocktwits reported, recovering most of the 15% drop that followed the collapse of Tesla's merger talks with SpaceX on December 7. Seaport Research raised its price target to $483 from $475 and kept its Buy rating, citing a constructive setup into fiscal 2027 built on accelerating Full Self-Driving subscriptions, rapid robotaxi expansion and improving vehicle demand.",
+      "\"The California DMV has received an application from Tesla Motors for a driverless testing permit and is currently reviewing the application,\" DMV spokesperson Jonathan Groveman wrote in an email to TechCrunch on December 16, adding that the agency does not comment on pending applications.",
+      "## Two more gates before paid rides",
+      "A driverless testing permit would still not allow Tesla to charge for rides, TechCrunch reported, because the company would then need a DMV deployment permit — a status held by Waymo, Zoox and Nuro — plus a ride-hailing permit from the California Public Utilities Commission. State rules adopted in April 2026 require at least 50,000 miles of testing with a safety driver in the operating area before a driverless testing permit can be issued, and another 50,000 driverless miles before deployment.",
+      "## Europe moves first",
+      "The same week brought a second autonomy milestone, Stocktwits reported, as the European Union approved Tesla's Full Self-Driving driver-assistance technology across the bloc, with Tesla expecting to offer it in EU countries from January. The DMV has not said how long its review will take."
+    ],
+    "tags": [
+      "Tesla",
+      "Robotaxi",
+      "Driverless",
+      "California"
+    ],
+    "sources": [
+      [
+        "TechCrunch",
+        "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+      ],
+      [
+        "Stocktwits",
+        "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s"
+      ],
+      [
+        "MarketBeat",
+        "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-shares-up-46-following-analyst-upgrade-2026-12-18/"
+      ]
+    ],
+    "zh": {
+      "title": "特斯拉大漲 4.6% 至 393.33 美元，加州審查其無人駕駛測試申請",
+      "sum": "特斯拉股價週五收漲 4.6% 至 393.33 美元，全週累計上漲近 13%，此前加州車輛管理局證實正在審查該公司無人駕駛測試申請。這份 11 月提交的申請，是加州目前唯一審查中的無人駕駛測試申請。Seaport Research 將目標價上調至 483 美元並維持買入評級，理由是全自動駕駛訂閱加速與 Robotaxi 擴張。",
+      "lede": "特斯拉週五收在 393.33 美元，單日上漲 4.6%，全週累計上漲近 13%，此前加州車輛管理局證實正在審查該公司無人駕駛測試申請。這份 11 月提交的申請，讓特斯拉距離在全美最大汽車市場營運無人駕駛計程車又近一步；目前其舊金山服務仍由真人駕駛。Seaport Research 同日將目標價上調至 483 美元，較週五收盤價高約 23%。",
+      "body": [
+        "## 加州證實的申請",
+        "特斯拉於 11 月向加州車輛管理局申請無人駕駛測試許可，TechCrunch 報導，管理局於 12 月 16 日證實正在審查該申請。管理局告訴 TechCrunch，這是目前唯一審查中的無人駕駛測試申請。特斯拉目前僅持有加州的入門級許可，測試時車內必須有真人安全駕駛員，該公司也未就此申請公開發表任何評論。",
+        "## 市場的回應",
+        "MarketBeat 記錄，特斯拉週五上漲 17.30 美元至 393.33 美元，前一交易日收在 376.03 美元，成交量達 5,660 萬股，較平均成交量高出約 17%。Stocktwits 報導，這波漲勢讓該股全週上漲近 13%，收復了 12 月 7 日與 SpaceX 合併談判破裂後 15% 跌幅的大部分。Seaport Research 將目標價由 475 美元上調至 483 美元，維持買入評級，理由是 2027 財年前景向好，全自動駕駛訂閱加速、Robotaxi 快速擴張且車輛需求改善。",
+        "「加州車輛管理局已收到 Tesla Motors 的無人駕駛測試許可申請，目前正在審查中，」管理局發言人 Jonathan Groveman 於 12 月 16 日在給 TechCrunch 的電子郵件中寫道，並補充管理局不對審查中的申請發表評論。",
+        "## 收費載客前的另外兩道關卡",
+        "TechCrunch 報導，即使取得無人駕駛測試許可，特斯拉仍不能收費載客，因為之後還需要車輛管理局的部署許可——Waymo、Zoox 與 Nuro 已持有該許可——以及加州公用事業委員會的叫車服務許可。2026 年 4 月生效的州規定要求，申請無人駕駛測試許可前，須先在營運區域內完成至少 5 萬英里有安全駕駛員的測試，部署許可則另需 5 萬英里無人駕駛測試。",
+        "## 歐洲先行一步",
+        "同週還傳出第二項自動駕駛進展，Stocktwits 報導，歐盟已批准特斯拉的全自動駕駛輔助技術在全歐盟使用，特斯拉預計自 1 月起在歐盟國家提供該功能。車輛管理局未說明審查需要多久。"
+      ]
+    }
+  },
+  {
+    "id": "oppenheimer-upgrades-citigroup-outperform-156",
+    "cat": "Forecasts",
+    "date": "Dec 19, 2026",
+    "time": "14:00",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/oppenheimer-upgrades-citigroup-outperform-156.svg",
+    "alt": "Citigroup headquarters tower in New York at dusk, glass facade lit, street level with no people in the foreground",
+    "cover": "THE WATER IS SAFE",
+    "sub": "Oppenheimer wades back into bank stocks after a record sell-off.",
+    "title": "Oppenheimer upgrades Citigroup to Outperform with a $156 target, calling bank stocks cheap again",
+    "sum": "Oppenheimer upgraded Citigroup to Outperform from Perform on December 18 and raised its price target to $156 from $145. The target implies about 44% upside from Thursday's $108.27 close and sits above Citigroup's 52-week high of $147.96. The call came as part of a four-bank sweep after a record 12-day losing streak in bank stocks.",
+    "lede": "Citigroup has a new $156 price target, about 44% above Thursday's $108.27 close, after an upgrade to Outperform from Perform. The call lands after bank stocks fell nearly 11% in a month and the SPDR S&P Bank ETF ended a record 12-day losing streak on Wednesday. The $156 target sits above Citigroup's 52-week high of $147.96 and well above the Street's roughly $145 median target.",
+    "body": [
+      "## A 44% call after a month of selling",
+      "Oppenheimer upgraded Citigroup to Outperform from Perform on Friday, December 18, and lifted its price target to $156 from $145, according to the firm's research note as reported by TradingView. The $156 target implies 44.1% upside from the December 17 close of $108.27, TradingView reported. Citigroup shares rose 2.55% to $111.03 by 11:54 a.m. ET on Friday, according to Finnhub price data cited by Daily Market Digest.",
+      "## The sweep behind the upgrade",
+      "The Citigroup call was one of four bank moves in a single Oppenheimer note, InsiderFinance's December 18 rating table shows: Wells Fargo also rose to Outperform with a $105 target, while Goldman Sachs and Morgan Stanley were lifted to Perform from Underperform. The common thread was valuation, Daily Market Digest reported: a steep selloff across the big banks collided with upward revisions to 2027 earnings estimates. The KBW Bank Index has fallen 23.7% from its mid-July to mid-August peak, while consensus 2027 earnings for Oppenheimer's eight covered large banks rose 4.6% on average since June 30, according to the firm's note as reported by Nashnova.",
+      "\"We can clearly see that while the investment banks have come down hardest from mid-year, on a [year-to-date] basis the market has kind of block booked all the [bank] stocks, even though their business models and fundamental trend[s] are quite distinct,\" analyst Chris Kotowski said Friday in a note to clients, as reported by CNBC. Kotowski added that the firm would \"continue to skew toward commercial banking businesses with C…and WFC,\" CNBC reported.",
+      "## A Street still below $156",
+      "Oppenheimer's target stands apart from the rest of the Street, Daily Market Digest reported: JPMorgan trimmed its Citigroup target to $135.50 on December 17, Truist kept a Buy with a $140 target, and the median target across covering firms sits near $145, according to FundSpec data. GuruFocus data puts Citigroup's trailing price-to-earnings ratio at 10.71 times, below its five-year median of 12.11 times, with a forward P/E of 8.47 times. Citigroup reported third-quarter 2026 earnings of $2.85 a share on revenue of $23.8 billion, and its next report is expected on January 14, 2027.",
+      "## The streak that broke first",
+      "The upgrade followed the end of a record losing streak: the SPDR S&P Bank ETF fell for 12 straight sessions before snapping the run on Wednesday, December 16, its longest losing streak on record, CNBC reported. The ETF had fallen nearly 11% over the past month and 13.6% across the streak. The Wall Street Journal's Market Talk summary of the same Oppenheimer note quoted Kotowski and John Coffey saying \"commercial banks look cheap again\" and \"the water is safe and it's time to get back in.\""
+    ],
+    "tags": [
+      "Citigroup",
+      "Oppenheimer",
+      "Banks",
+      "Price Target"
+    ],
+    "sources": [
+      [
+        "TradingView",
+        "https://www.tradingview.com/news/tradingview:a407df9899bcd:0-oppenheimer-upgrades-citigroup-to-outperform-from-perform-sets-price-target-at-156/"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9264293/c-upgraded-by-oppenheimer-pt-set-at-156"
+      ],
+      [
+        "Daily Market Digest",
+        "https://dailymarketdigest.com/article/citigroup-c-oppenheimer-upgrade-outperform-156-target"
+      ]
+    ],
+    "zh": {
+      "title": "Oppenheimer 將花旗升評至優於大盤，目標價 156 美元，稱銀行股再度便宜",
+      "sum": "Oppenheimer 於 12 月 18 日將花旗由「與大盤持平」升評至「優於大盤」，目標價由 145 美元上調至 156 美元。目標價較週四收盤價 108.27 美元隱含約 44% 上漲空間，高於花旗 52 週高點 147.96 美元。這次升評是四家銀行同步調整的一部分，背景是銀行股剛結束創紀錄的連續 12 日下跌。",
+      "lede": "花旗獲得新的 156 美元目標價，較週四收盤價 108.27 美元高出約 44%，評級同時由「與大盤持平」升至「優於大盤」。這次升評出現在銀行股一個月內下跌近 11%、SPDR 標普銀行 ETF 週三剛結束創紀錄的連續 12 日跌勢之後。156 美元的目標價高於花旗 52 週高點 147.96 美元，也遠高於華爾街約 145 美元的目標價中位數。",
+      "body": [
+        "## 拋售一個月後的大膽喊價",
+        "Oppenheimer 於 12 月 18 日週五將花旗由「與大盤持平」升評至「優於大盤」，目標價由 145 美元上調至 156 美元，據 TradingView 報導的該行研究報告。TradingView 指出，156 美元目標價較 12 月 17 日收盤價 108.27 美元隱含 44.1% 上漲空間。據 Daily Market Digest 引用的 Finnhub 價格數據，花旗股價週五上午 11 時 54 分前上漲 2.55% 至 111.03 美元。",
+        "## 一次調整四家銀行",
+        "據 InsiderFinance 12 月 18 日的評級表，花旗這次升評是 Oppenheimer 同一份報告中四家銀行調整之一：富國銀行同樣升至「優於大盤」，目標價 105 美元，高盛與摩根士丹利則由「落後大盤」升至「與大盤持平」。Daily Market Digest 報導，共同主線是估值：大型銀行股大幅拋售，恰逢 2027 年獲利預估上修。據 Nashnova 報導該行報告，KBW 銀行指數自 7 月中至 8 月中的高點下跌 23.7%，而 Oppenheimer 覆蓋的八家大型銀行 2027 年獲利共識自 6 月 30 日以來平均上調 4.6%。",
+        "「我們可以清楚看到，雖然投資銀行自年中以來跌得最重，但以年初至今來看，市場有點把所有銀行股一概而論，儘管它們的商業模式與基本面趨勢相當不同，」分析師 Chris Kotowski 週五在給客戶的報告中表示，據 CNBC 報導。Kotowski 還表示，該行將「繼續偏向商業銀行業務，也就是花旗與富國銀行」，據 CNBC 報導。",
+        "## 華爾街仍低於 156 美元",
+        "Daily Market Digest 報導，Oppenheimer 的目標價與華爾街其他機構明顯不同：摩根大通 12 月 17 日將花旗目標價下調至 135.50 美元，Truist 維持買進評級、目標價 140 美元，據 FundSpec 數據，覆蓋機構的目標價中位數約為 145 美元。GuruFocus 數據顯示，花旗本益比為 10.71 倍，低於五年中位數 12.11 倍，預估本益比為 8.47 倍。花旗 2026 年第三季每股盈餘 2.85 美元、營收 238 億美元，下一次財報預計於 2027 年 1 月 14 日公布。",
+        "## 先被打破的連跌紀錄",
+        "這次升評之前，銀行股剛結束創紀錄的連跌：SPDR 標普銀行 ETF 連續 12 個交易日下跌，於 12 月 16 日週三止住跌勢，創下有紀錄以來最長連跌，CNBC 報導。該 ETF 過去一個月下跌近 11%，連跌期間跌幅達 13.6%。《華爾街日報》市場談話摘要引用同一份 Oppenheimer 報告中 Kotowski 與 John Coffey 的說法：「商業銀行看起來又便宜了」，「水是安全的，該重新下水了。」"
+      ]
+    }
   }
 ]
