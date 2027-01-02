@@ -10115,5 +10115,437 @@
         "12 月 PMI 終值將於 2027 年 1 月 4 日（製造業）與 1 月 6 日（服務業與綜合）公布。初值調查涵蓋約 650 家製造商與 500 家服務業者的約 80% 至 90% 回覆；11 月初值在終值中被下修 0.7 至 0.9 點，為連續第三個月大幅下修。"
       ]
     }
+  },
+  {
+    "id": "us-existing-home-sales-slowest-since-2010",
+    "cat": "Macro",
+    "date": "Dec 20, 2026",
+    "time": "08:00",
+    "author": "Caleb Morrison",
+    "read": "2 min read",
+    "img": "assets/us-existing-home-sales-slowest-since-2010.svg",
+    "alt": "Row of American houses",
+    "cover": "THE HOUSING FREEZE",
+    "sub": "US home sales fall to their slowest pace since 2010",
+    "title": "US existing-home sales fall to 3.49 million, the slowest pace since 2010",
+    "sum": "Existing-home sales fell 6.2% in November to a seasonally adjusted annual rate of 3.49 million, the weakest pace since July 2010 and 14.7% below a year earlier, the National Association of Realtors reported on December 16. The median price slipped 0.1% from a year earlier to $409,400, the second straight annual decline, while pending home sales fell to a record-low index of 62.7. With 2026 sales on pace to finish below 4 million for the first time since 1995, economists flagged residential construction jobs as the next pressure point in 2027.",
+    "lede": "Existing-home sales fell 6.2% in November to a seasonally adjusted annual rate of 3.49 million, the weakest pace since July 2010 and 14.7% below a year earlier, the National Association of Realtors reported on December 16. The median price slipped 0.1% to $409,400, the second straight annual decline, while pending home sales — the signed contracts that become future closings — fell to a record-low index of 62.7.",
+    "body": [
+      "## The slowest pace since 2010",
+      "Existing-home sales fell 6.2% in November to a seasonally adjusted annual rate of 3.49 million, the National Association of Realtors said on December 16, the weakest pace since July 2010, when the economy was still climbing out of the financial crisis. Economists surveyed by The Wall Street Journal had expected a 4% drop. Sales fell in all four regions, with the West down 21.3% from a year ago, and outside of July 2010, sales have not been this low since the 1990s, when the US population was about 30% smaller. NAR said the decline largely reflects deals negotiated in October, when mortgage rates peaked, since sales are counted at closing, weeks after contracts are signed.",
+      "## Prices flat, not collapsing",
+      "The median existing-home price was $409,400 in November, down 0.1% from a year earlier, the second straight month of annual declines, with October's figure revised to a 0.2% drop. Inventory stood at 1.50 million homes at the end of November, down 3.2% from October but up 4.2% from a year earlier, or 5.2 months of supply at the current sales pace, up from 5.1 in October and 4.2 a year ago. Homes took a median 39 days to sell, up from 35 in October, and distressed sales were 3% of transactions — against 26% in 2010. Redfin put the median monthly mortgage payment at $2,723 for the four weeks ending November 15, up 8.2% from a year earlier.",
+      "\"Home prices are no longer rising nationwide, and sellers are recognizing that they may need to lower their asking price if a home has been on the market for a while and they need to sell.\" — Lawrence Yun, chief economist, National Association of Realtors (via Unbiased Headlines)",
+      "## The rate backdrop",
+      "The average 30-year fixed mortgage rate fell to 7.15% this week from 7.23% last week, Freddie Mac said on December 17, the lowest since mid-November — but it hit 7.40% in mid-October, a three-year high, and has been above 7% since late September, against 6.21% a year ago. Yun said November closings largely reflected October's rates, which he described as the highest since 2000 apart from a single month in 2023. Mortgage rates generally follow the 10-year Treasury yield, which stood at 4.98%.",
+      "## A 2027 warning",
+      "Heather Long, chief economist at Navy Federal Credit Union, wrote that 2026 is on pace to finish below 4 million sales, the first time since 1995, against a historic norm of about 5 million a year. Citi Research economists flagged residential construction employment as a growing risk, writing that as activity declines, builders may employ fewer workers and those jobs \"may become an early source of labor-market weakness in 2027.\" Robert Dietz, chief economist at the National Association of Home Builders, expects single-family construction to decline further in 2027; single-family starts ran at 786,000 in November, the lowest since May 2020, and single-family permits fell 4.4% from October and 18.2% from a year ago. The December existing-home sales report, due in January, will show whether November was the bottom."
+    ],
+    "tags": [
+      "Housing",
+      "Existing-Home Sales",
+      "Mortgage Rates",
+      "NAR"
+    ],
+    "sources": [
+      [
+        "Unbiased Headlines",
+        "https://unbiasedheadlines.com/article/30-year-mortgage-rate-slips-to-715-a-five-week-low-while-existing-home-sales-sit"
+      ],
+      [
+        "Home Value Pros",
+        "https://www.homevaluepros.com/news/home-sales-inventory-fell-3-2-yet-sellers-lost-ground"
+      ],
+      [
+        "Piedmont Crescent Capital",
+        "https://piedmontcrescentcapital.com/four-alarm-housing-fire/"
+      ]
+    ],
+    "zh": {
+      "title": "美國成屋銷售跌至 349 萬戶，創 2010 年以來最慢速度",
+      "sum": "全美不動產協會（NAR）12 月 16 日公布，11 月成屋銷售季調年率下跌 6.2% 至 349 萬戶，為 2010 年 7 月以來最慢，年減 14.7%。中位數房價年減 0.1% 至 409,400 美元，為連續第二個月年減；待售成屋銷售指數則跌至 62.7 的歷史低點。2026 年全年銷售有望跌破 400 萬戶，為 1995 年以來首見，經濟學家警告住宅營建就業將成為 2027 年的下一個壓力點。",
+      "lede": "全美不動產協會（NAR）12 月 16 日公布，11 月成屋銷售季調年率下跌 6.2% 至 349 萬戶，為 2010 年 7 月以來最慢，年減 14.7%。中位數房價年減 0.1% 至 409,400 美元，為連續第二個月年減；待售成屋銷售指數則跌至 62.7 的歷史低點。",
+      "body": [
+        "## 創 2010 年以來最慢速度",
+        "全美不動產協會（NAR）12 月 16 日公布，11 月成屋銷售季調年率下跌 6.2% 至 349 萬戶，為 2010 年 7 月以來最慢，當時美國經濟仍在從金融危機中復甦。接受《華爾街日報》調查的經濟學家原本預期下跌 4%。四個地區銷售全數下滑，西部年減 21.3%；除 2010 年 7 月外，銷售未曾如此低迷——上一次要追溯至 1990 年代，當時美國人口比現在少約三成。NAR 表示，跌幅主要反映 10 月簽約的交易，當時房貸利率觸及多年高點；銷售以過戶時點計算，落後簽約數週。",
+        "## 房價持平，並未崩跌",
+        "11 月成屋中位數房價為 409,400 美元，年減 0.1%，為連續第二個月年減；10 月數據修正為年減 0.2%。11 月底待售房屋為 150 萬戶，較 10 月減少 3.2%，較一年前增加 4.2%；以目前銷售速度計算，庫存可供 5.2 個月，高於 10 月的 5.1 個月與一年前的 4.2 個月。房屋平均 39 天售出，高於 10 月的 35 天；法拍與短售僅占交易量的 3%，遠低於 2010 年的 26%。Redfin 數據顯示，截至 11 月 15 日的四週，房貸月付中位數為 2,723 美元，年增 8.2%。",
+        "「全美房價已不再上漲，賣方也開始意識到，若房屋上市已久又必須出售，可能需要調降開價。」——全美不動產協會首席經濟學家 Lawrence Yun（經 Unbiased Headlines 報導）",
+        "## 利率背景",
+        "房地美（Freddie Mac）12 月 17 日表示，美國 30 年期固定房貸平均利率本週降至 7.15%，低於上週的 7.23%，為 11 月中旬以來最低；但該利率 10 月中旬曾觸及 7.40% 的三年高點，一年前為 6.21%，自 9 月底以來一直高於 7%。Yun 表示，11 月過戶的交易大多反映 10 月的利率，他形容那是除 2023 年單月外，自 2000 年以來最高的水準。房貸利率大致跟隨 10 年期公債殖利率走勢，該殖利率報 4.98%。",
+        "## 2027 年的警訊",
+        "Navy Federal Credit Union 首席經濟學家 Heather Long 表示，2026 年全年銷售有望跌破 400 萬戶，為 1995 年以來首見；歷史常態約為每年 500 萬戶。花旗研究（Citi Research）經濟學家警告，隨著營建活動下滑，建商可能減少聘僱，住宅營建就業「可能成為 2027 年勞動市場疲弱的早期來源」。全美住宅建築商協會首席經濟學家 Robert Dietz 預期，獨棟住宅開工將在 2027 年進一步下滑；11 月獨棟開工年率為 78.6 萬戶，為 2020 年 5 月以來最低，獨棟建照較 10 月減少 4.4%、年減 18.2%。12 月成屋銷售報告將於 1 月公布，屆時可看出 11 月是否為谷底。"
+      ]
+    }
+  },
+  {
+    "id": "us-leading-index-falls-05-percent-november",
+    "cat": "Macro",
+    "date": "Dec 20, 2026",
+    "time": "08:00",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/us-leading-index-falls-05-percent-november.svg",
+    "alt": "US economic chart",
+    "cover": "HEADWINDS AHEAD",
+    "sub": "US leading index falls for a second straight month",
+    "title": "US leading index falls 0.5% in November as building permits hit a 2020 low",
+    "sum": "The Conference Board's Leading Economic Index fell 0.5% in November to 98.8, its second straight monthly decline and five times the 0.1% drop economists expected, the group said on December 18. Building permits were the largest drag for a second straight month, falling to their lowest level since April 2020, while stock prices and consumer expectations also pulled the index lower. The coincident index still rose 0.1% to 115.2, and the Conference Board expects US real GDP growth to slow to 2.4% in 2027 from 2.5% in 2026.",
+    "lede": "The Conference Board's Leading Economic Index fell 0.5% in November to 98.8, its second straight monthly decline, after a 0.2% drop in October that was revised up from 0.3%. Building permits were the largest drag for a second straight month, falling to their lowest level since April 2020, while the index's six-month change turned negative at 0.6%.",
+    "body": [
+      "## A sharper fall than expected",
+      "The Leading Economic Index fell 0.5% in November to 98.8 (2016=100), after falling 0.2% in October, upwardly revised from 0.3%, The Conference Board said on December 18. Economists had expected a 0.1% decline, so the drop was five times consensus. The index stood at 99.5 in September and 99.3 in October, and its six-month change over May to November was -0.6%, a sharper contraction than the -0.2% over the preceding six months. The index is built from ten components and is designed to lead turning points in the business cycle by around seven months.",
+      "## Permits lead the drag",
+      "Building permits were the largest drag on the index for a second straight month, reaching the lowest level since April 2020, at the height of the pandemic, The Conference Board said, with permits declining across most categories and regions by double digits compared with November 2025. Stock prices and consumer expectations also pulled the index lower, and the declines completely offset gains elsewhere in the index.",
+      "\"The LEI's weakness in November was driven by declines in building permits, stock prices, and consumer expectations, which completely offset gains elsewhere.\" — Justyna Zabinska-La Monica, Senior Manager, Business Cycle Indicators, The Conference Board, December 18",
+      "## Current conditions still edge up",
+      "The Coincident Economic Index, which tracks current conditions, increased 0.1% in November to 115.2, after rising 0.1% in October, and rose 0.6% over the six months from May to November. Industrial production and employment were the weakest contributors to the coincident index in November. The Lagging Economic Index rose 0.2% to 121.3. The stock market told a different story on Friday: the S&P 500 rose 1.46% to 7,301.33, the Nasdaq 1.92% to 24,888.18 and the Dow 1.23% to 49,574.63, with the VIX falling to 17.39 — but the leading index's stock-price component reflects November, not Friday's rebound.",
+      "## Growth seen slowing to 2.4%",
+      "The Conference Board expects real GDP growth to slow slightly to 2.4% year over year in 2027 compared with 2.5% in 2026, partly reflecting persistent inflation and additional interest rate hikes in 2027. Growth could weaken further if geopolitical conflicts escalate, trade barriers increase, or AI investment slows. The next leading-index release is scheduled for Thursday, January 21, 2027, at 10 a.m. ET."
+    ],
+    "tags": [
+      "Leading Economic Index",
+      "Conference Board",
+      "Building Permits",
+      "GDP"
+    ],
+    "sources": [
+      [
+        "The Conference Board via Morningstar / PR Newswire",
+        "https://www.morningstar.com/news/pr-newswire/20261218ny24051/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november"
+      ],
+      [
+        "Dow Jones Newswires via Morningstar",
+        "https://www.morningstar.com/news/dow-jones/202612184701/us-leading-indicators-declined-in-november"
+      ],
+      [
+        "TradingView / Seeking Alpha",
+        "https://www.tradingview.com/news/seekingalpha:d66dd6865094b:0-leading-indicator-dips-more-than-expected-in-november/"
+      ]
+    ],
+    "zh": {
+      "title": "美國領先指標 11 月下滑 0.5%，建照降至 2020 年低點",
+      "sum": "世界大型企業聯合會（The Conference Board）12 月 18 日公布，美國領先指標 11 月下滑 0.5% 至 98.8，為連續第二個月下跌，跌幅為經濟學家預期 0.1% 的五倍。建照連續第二個月成為最大拖累，降至 2020 年 4 月以來最低；股價與消費者預期也拉低指數。同步指標仍上升 0.1% 至 115.2；該機構預期美國實質 GDP 成長將由 2026 年的 2.5% 放緩至 2027 年的 2.4%。",
+      "lede": "世界大型企業聯合會（The Conference Board）12 月 18 日公布，美國領先指標 11 月下滑 0.5% 至 98.8，為連續第二個月下跌，10 月跌幅為 0.2%。建照連續第二個月成為最大拖累，降至 2020 年 4 月以來最低；指數六個月變化轉為 -0.6%。",
+      "body": [
+        "## 跌幅大於預期",
+        "世界大型企業聯合會 12 月 18 日表示，領先指標 11 月下滑 0.5% 至 98.8（2016 年＝100），10 月跌幅由 0.3% 上修為 0.2%。經濟學家原本預期僅下滑 0.1%，實際跌幅為預期的五倍。指數 9 月為 99.5、10 月為 99.3；5 月至 11 月的六個月變化為 -0.6%，較前六個月的 -0.2% 更為收縮。該指數由 10 項成分組成，設計用以領先景氣轉折點約七個月。",
+        "## 建照是最大拖累",
+        "建照連續第二個月成為指數的最大拖累，降至 2020 年 4 月疫情高峰以來最低水準；與 2025 年 11 月相比，多數類別與地區的建照均以兩位數下滑。股價與消費者預期也拉低指數，完全抵銷其他成分的漲幅。",
+        "「11 月領先指標疲弱，主因建照、股價與消費者預期下滑，完全抵銷了其他方面的漲幅。」——世界大型企業聯合會商業景氣指標資深經理 Justyna Zabinska-La Monica，12 月 18 日",
+        "## 當前景氣仍小幅上升",
+        "反映當前景氣的同步指標 11 月上升 0.1% 至 115.2，10 月同樣上升 0.1%；5 月至 11 月六個月累計上升 0.6%。工業生產與就業為同步指標中最弱的成分。落後指標上升 0.2% 至 121.3。股市週五走勢不同：標普 500 上漲 1.46% 至 7,301.33 點，那斯達克上漲 1.92% 至 24,888.18 點，道瓊上漲 1.23% 至 49,574.63 點，VIX 回落至 17.39——但領先指標的股價成分反映的是 11 月市況，而非週五的反彈。",
+        "## 成長預期放緩至 2.4%",
+        "世界大型企業聯合會預期，美國實質 GDP 成長將由 2026 年的 2.5% 小幅放緩至 2027 年的 2.4%，部分反映通膨持續與 2027 年進一步升息。該機構表示，若地緣政治衝突升級、貿易壁壘增加或 AI 投資放緩，成長可能進一步走弱。下一份領先指標將於 2027 年 1 月 21 日（週四）美東時間上午 10 點公布。"
+      ]
+    }
+  },
+  {
+    "id": "progress-software-plunges-22-percent-revenue-miss",
+    "cat": "US Stocks",
+    "date": "Dec 20, 2026",
+    "time": "08:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/progress-software-plunges-22-percent-revenue-miss.svg",
+    "alt": "Software company office",
+    "cover": "THE GUIDANCE GAP",
+    "sub": "Progress Software revenue misses its own forecast",
+    "title": "Progress Software plunges 21.7% after revenue misses its own forecast",
+    "sum": "Progress Software fell 21.7% on Friday to $29.16 after reporting preliminary fourth-quarter revenue of about $288 million, below its $297 million to $305 million guidance range, the company said late Thursday. Full-year revenue of about $1.035 billion also missed guidance, with management blaming deals that slipped into fiscal 2027, lower close rates and foreign-exchange headwinds. Non-GAAP earnings beat the company's own range at about $1.37 a share for the quarter, but that was not enough to stop the sell-off on a day software stocks broadly rallied.",
+    "lede": "Progress Software fell 21.7% on Friday to $29.16 after the company said late Thursday that preliminary fourth-quarter revenue came in at about $288 million, below its guidance range of $297 million to $305 million. Full-year fiscal 2026 revenue of about $1.035 billion also missed the $1.044 billion to $1.052 billion range, while non-GAAP earnings beat the company's own forecast.",
+    "body": [
+      "## The miss",
+      "Progress Software said late Thursday that it expects fiscal fourth-quarter revenue of about $288 million for the period ended November 30, below the $297 million to $305 million range management issued on September 30, and below the FactSet consensus of $300.4 million. Full-year fiscal 2026 revenue is expected at about $1.035 billion, against prior guidance of $1.044 billion to $1.052 billion. Shares closed Thursday at $37.26, fell about 15% in premarket trading on Friday, and closed at $29.16, down 21.7%, leaving the stock down 27.8% over three months from $40.41 on September 21.",
+      "## Why revenue fell short",
+      "Management attributed the shortfall to late-quarter slippage of some transactions into fiscal 2027, a lower-than-expected in-quarter close rate across certain products, and meaningful foreign-exchange headwinds. The company said it saw lengthened sales cycles and increased scrutiny of spending by customers in the fourth quarter. The figures are preliminary and unaudited, and the full results are due January 19, 2027.",
+      "\"While we saw some lengthened sales cycles and increased scrutiny of spending by customers in Q4, we are well equipped to address these challenges.\" — Loren Jarrett, President and CEO, Progress Software, December 17 (GlobeNewswire release)",
+      "## Earnings beat, GAAP loss widened",
+      "Fourth-quarter non-GAAP earnings are expected at about $1.37 a share, above the company's own range of $1.24 to $1.33, but short of analysts' forecasts of about $1.43, and fiscal 2026 non-GAAP earnings of about $6.28 beat the $6.15 to $6.23 range, with adjusted free cash flow of about $291 million above the $283 million high end of guidance. On a GAAP basis, the company expects a fourth-quarter loss of about 74 cents a share, against guidance for a loss of 32 to 41 cents, and fiscal 2026 GAAP earnings of about $0.85, against $1.18 to $1.28. The GAAP shortfall reflects an estimated $13 million non-cash stock-based compensation charge from modifying equity awards held by former CEO Yogesh Gupta in connection with his retirement, announced November 30, plus higher-than-expected restructuring and amortization costs tied to the Domo acquisition.",
+      "## Domo was not the problem",
+      "Domo, which Progress acquired in September 2026 for $400 million, performed in line with expectations for revenue in the fourth quarter, and its integration is progressing ahead of plan, the company said. Annual recurring revenue was estimated at $1,152 million including Domo as of November 30; excluding Domo, it grew about 1% year over year on a constant-currency basis, and net revenue retention was 99% excluding Domo and 98% including Domo, all in line with expectations. Friday's sell-off was specific to Progress: software stocks broadly rallied, with CrowdStrike and Zscaler each up 6.6%, Fortinet up 6.4% and Palo Alto Networks up 5.4%. Final results arrive January 19, 2027."
+    ],
+    "tags": [
+      "Progress Software",
+      "Earnings",
+      "Software",
+      "Guidance"
+    ],
+    "sources": [
+      [
+        "GlobeNewswire",
+        "https://www.globenewswire.com/news-release/2026/12/17/3424048/0/en/progress-software-announces-preliminary-fourth-quarter-and-fiscal-year-2026-results.html"
+      ],
+      [
+        "FinancialMarkets.com",
+        "https://www.financialmarkets.com/article/progress-software-missed-its-own-revenue-range-and-beat-its-earnings-range-the-s"
+      ],
+      [
+        "Flash Finance US",
+        "https://flashfinanceusa.com/stock/PRGS/8-k-filings/2026/"
+      ]
+    ],
+    "zh": {
+      "title": "Progress Software 營收未達自家預測，股價暴跌 21.7%",
+      "sum": "Progress Software 週四盤後公布初步財報，第四季營收約 2.88 億美元，低於先前預測的 2.97 億至 3.05 億美元區間；週五股價暴跌 21.7%，收於 29.16 美元。全年營收約 10.35 億美元，同樣未達預測；管理層歸因於交易延至 2027 會計年度、成交率下滑與匯率逆風。非 GAAP 每股盈餘約 1.37 美元，優於公司自家預測，但仍無法阻止拋售——當日軟體股普遍上漲。",
+      "lede": "Progress Software 週五股價暴跌 21.7%，收於 29.16 美元；公司週四盤後表示，初步第四季營收約 2.88 億美元，低於 2.97 億至 3.05 億美元的預測區間。2026 會計年度營收約 10.35 億美元，同樣未達預測；非 GAAP 獲利則優於公司自家預測。",
+      "body": [
+        "## 未達預測的數字",
+        "Progress Software 週四盤後表示，截至 11 月 30 日的第四季營收預計約 2.88 億美元，低於 9 月 30 日給出的 2.97 億至 3.05 億美元預測區間，也低於 FactSet 調查的分析師預期 3.004 億美元。2026 會計年度營收預計約 10.35 億美元，同樣低於 10.44 億至 10.52 億美元的預測。股價週四收於 37.26 美元，週五盤前一度下跌約 15%，收盤報 29.16 美元，單日下跌 21.7%；過去三個月累計下跌 27.8%。",
+        "## 營收短少的原因",
+        "管理層將短少歸因於第四季末部分交易延至 2027 會計年度、部分產品的成交率低於預期，以及明顯的匯率逆風。公司表示，第四季客戶的銷售週期拉長、支出審查趨嚴。這些數字為初步且未經審計，最終財報將於 2027 年 1 月 19 日公布。",
+        "「雖然第四季客戶的銷售週期拉長、支出審查趨嚴，但我們有充分能力應對這些挑戰。」——Progress Software 總裁兼執行長 Loren Jarrett，12 月 17 日（經 GlobeNewswire 新聞稿）",
+        "## 獲利優於預測，GAAP 虧損擴大",
+        "第四季非 GAAP 每股盈餘預計約 1.37 美元，高於公司預測的 1.24 至 1.33 美元，但低於分析師預期的約 1.43 美元；全年非 GAAP 每股盈餘約 6.28 美元，高於預測的 6.15 至 6.23 美元，調整後自由現金流約 2.91 億美元，亦高於 2.83 億美元的預測上限。GAAP 方面則低於預測：第四季每股虧損約 0.74 美元，預測為虧損 0.32 至 0.41 美元；全年 GAAP 每股盈餘約 0.85 美元，預測為 1.18 至 1.28 美元。主因包括一筆約 1,300 萬美元的非現金股權獎勵費用，來自前執行長 Yogesh Gupta 退休相關的股權修改，以及 Domo 併購相關的重組與無形資產攤銷費用高於預期。",
+        "## Domo 不是問題所在",
+        "公司表示，9 月以 4 億美元收購的 Domo 第四季營收符合預期，整合進度超前。截至 11 月 30 日，年度經常性收入（ARR）約 11.52 億美元（含 Domo）；不含 Domo 的 ARR 以固定匯率計年增約 1%，淨收入留存率（NRR）不含 Domo 為 99%、含 Domo 為 98%，均符合預期。週五的拋售屬於個股因素：當日軟體股普遍上漲，CrowdStrike 與 Zscaler 各漲 6.6%，Fortinet 上漲 6.4%，Palo Alto Networks 上漲 5.4%。最終財報將於 2027 年 1 月 19 日公布。"
+      ]
+    }
+  },
+  {
+    "id": "jpmorgan-cuts-stellantis-target-2",
+    "cat": "Forecasts",
+    "date": "Dec 20, 2026",
+    "time": "08:00",
+    "author": "Rachel Kim",
+    "read": "2 min read",
+    "img": "assets/jpmorgan-cuts-stellantis-target-2.svg",
+    "alt": "Car factory assembly line",
+    "cover": "THE €2 CALL",
+    "sub": "JPMorgan cuts Stellantis to Underweight as 2027 output is set to fall",
+    "title": "JPMorgan cuts Stellantis to Underweight and slashes its target to €2 as 2027 output is set to fall",
+    "sum": "JPMorgan analyst Jose Asumendi downgraded Stellantis to Underweight from Neutral on Friday and cut his price target to €2 from €6, saying planned production cuts in the first quarter of 2027 could push North American output into decline. The bank also cut its 2026 and 2027 earnings estimates by an average of 18%, and Barclays cut its own target by 74% to $2.80 with an Underweight rating. Stellantis shares touched a record low of €2.48 in Milan on Friday before recovering to close at €2.70, while the US-listed shares closed at $2.87.",
+    "lede": "JPMorgan downgraded Stellantis to Underweight from Neutral on Friday and cut its price target to €2 from €6, saying planned production cuts in the first quarter of 2027 could push North American output into decline instead of growing. The bank also cut its 2026 and 2027 earnings estimates by an average of 18%, while Barclays cut its own target by 74% to $2.80.",
+    "body": [
+      "## A two-thirds cut to the target",
+      "JPMorgan analyst Jose Asumendi moved Stellantis to Underweight from Neutral, with the price target falling to €2 ($2.14) from €6 ($6.42), Barron's reported, citing ratings aggregators; the bank has not published the full report. Asumendi now expects Stellantis' 2027 production in North America to fall, reversing the bank's earlier expectation of low-single-digit growth, and the 2027 operating profit outlook of about $3.4 billion, up from $2.3 billion in 2026, still leaves the company in what JPMorgan calls a transitional year, TipRanks reported. Only 19% of analysts covering Stellantis rate it a Buy, according to FactSet, down from almost 40% after charges taken in February.",
+      "## The production pause behind the call",
+      "Stellantis said on Monday it will pause production at nine North American assembly plants in the first quarter of 2027 to work down high vehicle inventories and lower costs, GuruFocus reported, and the company had nearly €43 billion of industrial liquidity at the end of the third quarter, including €12.3 billion of unused credit lines. The downgrade followed a Bloomberg report that some suppliers face delays in payments into 2027 as the company tries to preserve cash while it cuts production, with at least four suppliers affected, including one payment worth more than €50 million. Stellantis said on Thursday that talks over payment terms with individual suppliers form part of its normal business, and it denied it was considering a capital increase.",
+      "\"Stellantis is expected to produce 2027 operating profit of about $3.4 billion, up from $2.3 billion in 2026.\" — JPMorgan estimate, via Speculate Money Desk, December 19",
+      "## Barclays piles on",
+      "Barclays also cut its Stellantis target by 74% to $2.80 and kept an Underweight rating, GuruFocus reported, the same day JPMorgan moved. The two calls landed in a week when Stellantis also recalled about 88,000 vehicles in the United States over brake booster and side curtain airbag issues, and confirmed its Melfi plant in Italy will suspend production from December 21 through February 10, 2027. In France, the company reached an agreement on December 15 with consumer group Que Choisir Ensemble on compensation for owners of certain Citroën, DS and Opel vehicles banned from use over Takata airbags.",
+      "## Shares hit a record low, then recovered",
+      "Stellantis shares fell as low as €2.48 in Milan on Friday, a new all-time low, before recovering to close at €2.70, up 2.45% on the day, while the US-listed shares closed at $2.87, up 1.77%, Finnhub and StockAnalysis data showed. The stock is down about 74% this year, and the Xetra close on Friday was €2.64 after a 14.56% fall on the week. JPMorgan's €2 target sits below Friday's close in both Milan and New York."
+    ],
+    "tags": [
+      "Stellantis",
+      "JPMorgan",
+      "Downgrade",
+      "Price Target"
+    ],
+    "sources": [
+      [
+        "Barron's",
+        "https://www.barrons.com/articles/stellantis-stock-jpmorgan-downgrade-f770a8a2"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9263917/jpmorgan-cuts-stellantis-to-underweight-with-a-2-target"
+      ],
+      [
+        "TipRanks",
+        "https://www.tipranks.com/news/the-fly/stellantis-downgraded-to-underweight-from-neutral-at-jpmorgan-thefly-news"
+      ]
+    ],
+    "zh": {
+      "title": "摩根大通將 Stellantis 降評至減碼，目標價砍至 2 歐元，2027 年產量料將下滑",
+      "sum": "摩根大通分析師 Jose Asumendi 週五將 Stellantis 由中性降評至減碼，目標價由 6 歐元大砍至 2 歐元，理由是 2027 年第一季的計畫減產可能使北美產量轉為下滑。該行同時將 2026 與 2027 年盈餘預估平均下調 18%；巴克萊也將目標價下調 74% 至 2.80 美元，評級同為減碼。Stellantis 股價週五在米蘭一度觸及 2.48 歐元的歷史低點，隨後回升收於 2.70 歐元；美國上市股票收於 2.87 美元。",
+      "lede": "摩根大通週五將 Stellantis 由中性降評至減碼，目標價由 6 歐元大砍至 2 歐元，理由是 2027 年第一季的計畫減產可能使北美產量轉為下滑，而非成長。該行同時將 2026 與 2027 年盈餘預估平均下調 18%；巴克萊也將目標價下調 74% 至 2.80 美元。",
+      "body": [
+        "## 目標價砍掉三分之二",
+        "《Barron's》引述評級彙整機構報導，摩根大通分析師 Jose Asumendi 將 Stellantis 由中性降評至減碼，目標價由 6 歐元（6.42 美元）降至 2 歐元（2.14 美元）；該行尚未公布完整報告。TipRanks 報導，Asumendi 如今預期 Stellantis 2027 年北美產量將下滑，扭轉該行原先預期的低個位數成長；2027 年營業利益預估約 34 億美元，高於 2026 年的 23 億美元，但摩根大通仍稱 2027 年為過渡年。FactSet 數據顯示，僅 19% 的覆蓋分析師給予 Stellantis 買進評級，低於 2 月提列費用後的近 40%。",
+        "## 降評背後的停產計畫",
+        "GuruFocus 報導，Stellantis 週一宣布，2027 年第一季將暫停九座北美組裝廠的生產，以消化高庫存並降低成本；該公司第三季末工業流動性近 430 億歐元，包括 123 億歐元未動用信貸額度。降評之前，彭博報導部分供應商面臨付款延至 2027 年的情況，該公司試圖在減產之際保留現金，至少四家供應商受影響，其中一筆付款逾 5,000 萬歐元。Stellantis 週四表示，與個別供應商商討付款條件屬於正常業務，並否認正考慮增資。",
+        "「Stellantis 2027 年營業利益預計約 34 億美元，高於 2026 年的 23 億美元。」——摩根大通預估，經 Speculate Money Desk 報導，12 月 19 日",
+        "## 巴克萊跟進下調",
+        "GuruFocus 報導，巴克萊也在同一天將 Stellantis 目標價下調 74% 至 2.80 美元，維持減碼評級。兩家投行的下調出現在同一週：Stellantis 因煞車增壓器與側邊簾式氣囊問題，在美國召回約 8.8 萬輛車，並確認義大利 Melfi 工廠將於 2026 年 12 月 21 日至 2027 年 2 月 10 日停產。在法國，該公司於 12 月 15 日與消費者組織 Que Choisir Ensemble 達成協議，就因高田氣囊而被禁止使用的部分 Citroën、DS 與 Opel 車輛向車主提供賠償。",
+        "## 股價觸及歷史低點後回升",
+        "Finnhub 與 StockAnalysis 數據顯示，Stellantis 股價週五在米蘭一度跌至 2.48 歐元的歷史新低，隨後回升，收於 2.70 歐元，當日上漲 2.45%；美國上市股票收於 2.87 美元，上漲 1.77%。該股今年以來已下跌約 74%，Xetra 週五收於 2.64 歐元，整週下跌 14.56%。摩根大通 2 歐元的目標價低於週五米蘭與紐約的收盤價。"
+      ]
+    }
+  },
+  {
+    "id": "meta-muse-glimmer-1-5-local-30b",
+    "cat": "AI Tech",
+    "date": "Dec 20, 2026",
+    "time": "08:00",
+    "author": "Ethan Cole",
+    "read": "2 min read",
+    "img": "assets/meta-muse-glimmer-1-5-local-30b.svg",
+    "alt": "Laptop running code",
+    "cover": "A CODING AGENT ON YOUR LAPTOP",
+    "sub": "Meta's 30B open model runs on a single consumer GPU",
+    "title": "Meta releases Muse Glimmer 1.5, a 30B open model that runs on a single consumer GPU",
+    "sum": "Meta released Muse Glimmer 1.5 on December 18, a 30-billion-parameter dense multimodal model under the Apache 2.0 license, built to run agentic coding work on a Mac or PC with a single consumer GPU and no internet connection. The model reads text, images and video, carries a 1,048,576-token context window, and scores 74.1 on the DeepSWE v1.1 coding benchmark, up from 4.4 for Glimmer 1.0. Artificial Analysis scores it 31 on its Intelligence Index v5.1, the highest of any open-weights model under 40 billion parameters.",
+    "lede": "Meta released Muse Glimmer 1.5 on December 18, a 30-billion-parameter dense multimodal model under the Apache 2.0 license, built to run agentic coding work on a Mac or PC with a single consumer GPU and no internet connection. The model reads text, images and video, carries a 1,048,576-token context window, and scores 74.1 on the DeepSWE v1.1 coding benchmark — up from 4.4 for its predecessor.",
+    "body": [
+      "## A 30B model that fits on one card",
+      "Muse Glimmer 1.5 keeps the 52-layer dense decoder architecture of Glimmer 1.0, released in August 2026, with new weights distilled from Meta's closed Muse Wonder model, The Diary of AI reported, citing Meta's developer documentation. Meta ships full-precision BF16 weights plus two 4-bit builds — INT4 for Apple Silicon, older Nvidia, AMD and Intel GPUs and CPUs, and NVFP4 for Nvidia Blackwell cards — each paired with a DFlash-2 speculative-decoding draft model. The 4-bit builds need about 22 GiB for weights plus a 1-million-token cache, Meta said, so a 24 GiB card such as an RTX 4090 fits 512,000 tokens of context, or the full 1 million if the vision encoder runs on the CPU, while a 32 GB Mac fits the full window.",
+      "## The benchmark jump",
+      "At its highest reasoning setting, Muse Glimmer 1.5 scores 74.1 on DeepSWE v1.1, against 4.4 for Glimmer 1.0 and 63.0 for Alibaba's Qwen4-35B-A3B, and 34.9 on Terminal-Bench 4.1, against 0.5 for its predecessor, Meta's evaluation table showed. Artificial Analysis, testing independently of Meta's launch table, scores the model 31 on version 5.1 of its Intelligence Index, the highest of any open-weights model under 40 billion parameters and well above the class median of 17. Meta's own announcement charts the older v5.0.2 of the index, where the model scores 34 — a version difference, not a dispute over the result.",
+      "\"It marks a major leap in agentic and coding capability, reasons more efficiently with fewer tool calls, and runs faster on local hardware.\" — Meta, on Muse Glimmer 1.5 (via AI with Rahish)",
+      "## Open weights, with a runtime to match",
+      "Meta released the weights on dev.meta.ai and Hugging Face with no access request needed, and published muse-inference, an open-source inference engine that starts a local OpenAI-compatible server with tool calling in three commands, AI with Rahish reported. The model also runs under llama.cpp and ExecuTorch locally, and vLLM and SGLang for serving at scale. The licence is looser than Meta's own bigger open model: Muse Spark Open, published in October, carries a custom licence requiring a 'Built with Muse Spark Open' notice, while Glimmer 1.5 carries neither that clause nor the revenue limits in Mistral 5 Nano's licence, The Diary of AI reported.",
+      "## The limits Meta concedes",
+      "The model still struggles with factual knowledge: it declines to answer 51% of the hardest test questions, which cuts its hallucination rate from 84% to 34%, Artificial Analysis found via The Decoder, and its knowledge accuracy sits at 21%, among the lowest in its comparison set. Meta is not serving the model on its own API at launch, so the local path is the only way to use it today, and Meta measured about 272 tokens per second on an RTX 5090 and 56 on an Apple M5 Max. The weights are available now on Hugging Face and dev.meta.ai."
+    ],
+    "tags": [
+      "Meta",
+      "Muse Glimmer",
+      "Open Model",
+      "AI Agents"
+    ],
+    "sources": [
+      [
+        "Meta AI Research",
+        "https://research.meta.ai/blog/muse-glimmer-1-5-pushing-the-frontier-of-local-agentic-models/"
+      ],
+      [
+        "AI with Rahish",
+        "https://aiwithrahish.com/blog/meta-muse-glimmer-1-5-30b-local-open-model.html"
+      ],
+      [
+        "The Diary of AI",
+        "https://thediaryofai.com/open-source/meta-muse-glimmer-1-5-local-open-model/"
+      ]
+    ],
+    "zh": {
+      "title": "Meta 推出 Muse Glimmer 1.5，300 億參數開源模型可在單張消費級顯卡上運行",
+      "sum": "Meta 於 12 月 18 日推出 Muse Glimmer 1.5，這是一款 300 億參數的密集多模態模型，採 Apache 2.0 授權，設計用於在 Mac 或 PC 的單張消費級顯卡上執行代理式編程工作，無需連網。該模型可讀取文字、圖像與影片，上下文窗口為 1,048,576 個 token；在 DeepSWE v1.1 編程基準測試中得分 74.1，遠高於 Glimmer 1.0 的 4.4。Artificial Analysis 在其 Intelligence Index v5.1 中給予 31 分，為 400 億參數以下開源模型中最高。",
+      "lede": "Meta 於 12 月 18 日推出 Muse Glimmer 1.5，這是一款 300 億參數的密集多模態模型，採 Apache 2.0 授權，設計用於在 Mac 或 PC 的單張消費級顯卡上執行代理式編程工作，無需連網。該模型可讀取文字、圖像與影片，上下文窗口為 1,048,576 個 token；在 DeepSWE v1.1 編程基準測試中得分 74.1，遠高於前代的 4.4。",
+      "body": [
+        "## 可裝進單張顯卡的 300 億參數模型",
+        "The Diary of AI 引述 Meta 開發者文件報導，Muse Glimmer 1.5 沿用 2026 年 8 月推出的 Glimmer 1.0 的 52 層密集解碼器架構，權重改由 Meta 未公開的 Muse Wonder 模型蒸餾而來。Meta 提供全精度 BF16 權重，以及兩種 4 位元版本——INT4 適用於 Apple Silicon、較舊的 Nvidia、AMD 與 Intel GPU 及 CPU，NVFP4 適用於 Nvidia Blackwell 顯卡——各搭配一個 DFlash-2 推測解碼草稿模型。Meta 表示，4 位元版本約需 22 GiB 存放權重加 100 萬 token 快取，因此 RTX 4090 等 24 GiB 顯卡可容納 51.2 萬 token 上下文，若將視覺編碼器交由 CPU 執行則可達完整 100 萬；32 GB 的 Mac 則可容納完整窗口。",
+        "## 基準測試的大幅躍升",
+        "Meta 評測表顯示，在最高推理設定下，Muse Glimmer 1.5 在 DeepSWE v1.1 得分 74.1，前代為 4.4，阿里巴巴 Qwen4-35B-A3B 為 63.0；在 Terminal-Bench 4.1 得分 34.9，前代僅 0.5。獨立於 Meta 發布表的 Artificial Analysis 在其 Intelligence Index v5.1 中給予該模型 31 分，為 400 億參數以下開源模型中最高，遠高於同級中位數 17。Meta 自己的公告引用較舊的 v5.0.2 版本，該模型得分 34——這是版本差異，並非對結果的爭議。",
+        "「它在代理式與編程能力上邁出一大步，以更少的工具呼叫更有效率地推理，並在本地硬體上運行得更快。」——Meta，談 Muse Glimmer 1.5（經 AI with Rahish 報導）",
+        "## 開源權重，搭配對應的運行環境",
+        "AI with Rahish 報導，Meta 將權重發布於 dev.meta.ai 與 Hugging Face，無需申請存取權限，並同時發布開源推理引擎 muse-inference，只需三個指令即可啟動支援工具呼叫的本地 OpenAI 相容伺服器。該模型亦可在 llama.cpp 與 ExecuTorch 上本地運行，並以 vLLM 與 SGLang 大規模部署。授權條件比 Meta 自家更大的開源模型更寬鬆：The Diary of AI 報導，10 月發布的 Muse Spark Open 採用客製授權，要求產品標示「Built with Muse Spark Open」，而 Glimmer 1.5 沒有這類條款，也沒有 Mistral 5 Nano 授權中的營收限制。",
+        "## Meta 承認的限制",
+        "該模型在事實知識上仍有不足：Artificial Analysis 經 The Decoder 報導發現，它對最難的測試問題有 51% 選擇拒答，使幻覺率由 84% 降至 34%；其知識準確率為 21%，在比較組中屬於最低之列。Meta 在發布時並未透過自家 API 提供該模型，因此本地運行是目前唯一的使用方式；Meta 測得 RTX 5090 每秒約 272 個 token，Apple M5 Max 每秒 56 個 token。權重現已可在 Hugging Face 與 dev.meta.ai 下載。"
+      ]
+    }
+  },
+  {
+    "id": "coinbase-drops-au10tix-after-vendor-breach",
+    "cat": "Crypto",
+    "date": "Dec 19, 2026",
+    "time": "20:00",
+    "author": "Ava Sullivan",
+    "read": "2 min read",
+    "img": "assets/coinbase-drops-au10tix-after-vendor-breach.svg",
+    "alt": "An ID card and a padlock on a dark desk",
+    "cover": "THE VENDOR PROBLEM",
+    "sub": "Coinbase cuts its ID-check provider after a breach",
+    "title": "Coinbase drops its ID-check vendor after a breach exposed customer data",
+    "sum": "Coinbase cut ties with identity-verification provider Au10tix on December 18 after a breach at the vendor exposed data belonging to a small group of its customers. The exchange said its own systems were never breached and no customer funds, Social Security numbers, payment details or login credentials were accessed. It is the second vendor breach Coinbase has disclosed in about two months, after an October incident at analytics provider Amplitude.",
+    "lede": "Coinbase cut ties with identity-verification provider Au10tix on December 18 after a breach at the vendor exposed data belonging to a small group of the exchange's customers. The exchange said its own systems were never breached and no customer funds, Social Security numbers, payment details or login credentials were accessed. The incident is the second vendor breach Coinbase has disclosed in about two months, and it lands in a month when hardware wallet makers Ledger and Trezor reported separate third-party data incidents of their own.",
+    "body": [
+      "## What happened at Au10tix",
+      "Au10tix, an Israeli identity-verification company, detected unauthorized access to its systems on November 25 and disclosed the incident on December 5, Decrypt reported. The attacker used legitimate verification links issued through one of the vendor's client accounts to exploit a platform vulnerability and reach data belonging to a limited number of client organizations, according to reporting by Protos and Decrypt. Au10tix said it patched the flaw within hours and hired an independent cybersecurity firm to investigate the breach. Coinbase said on December 18 that it had stopped sending data to Au10tix, moved identity verification to another provider, and taken additional measures to protect customer information still held by the vendor.",
+      "## What stayed safe — and what is still unknown",
+      "Coinbase drew a clear line around what was not compromised: no Social Security numbers, no payment or bank account information, and no login credentials were accessed, PlainBTC reported, and customer funds remain safe. Neither Coinbase nor Au10tix has publicly said how many customers were affected or exactly which data fields were exposed. KYC verification firms typically process government-issued identification documents and photographs of customers' faces, Decrypt noted, and Au10tix is the same provider used by X. Coinbase said it has contacted all potentially affected customers directly.",
+      "\"We take these situations seriously and hold all vendors to a high security standard, and will not continue business with any vendor that cannot uphold the trust our customers provide to us,\" — Coinbase, statement carried by Decrypt, December 18, 2026",
+      "## A pattern, not a one-off",
+      "For Coinbase, Au10tix is the second third-party vendor breach disclosed in roughly two months, PlainBTC reported. In October 2026, the exchange confirmed that a breach at analytics provider Amplitude exposed contact information belonging to a small subset of customers. Earlier, in May 2025, Coinbase disclosed a larger insider incident affecting nearly 70,000 users after criminals bribed overseas customer support agents to obtain personal information, Decrypt reported, and the exchange refused to pay a $20 million ransom, offering the same amount as a reward for information leading to the criminals' arrest and conviction.",
+      "## The vendor risk behind every exchange",
+      "Regulated exchanges are required by law to verify customer identities, so the personal data at stake sits with outside firms even when an exchange's own infrastructure stays intact, PlainBTC noted. Leaked contact or KYC details often fuel targeted phishing emails, fake support calls and SIM-swap attempts. Coinbase has not named its replacement provider, and neither company has said how many customers were affected."
+    ],
+    "tags": [
+      "Coinbase",
+      "Au10tix",
+      "Data Breach",
+      "KYC"
+    ],
+    "sources": [
+      [
+        "Decrypt",
+        "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+      ],
+      [
+        "PlainBTC",
+        "https://plainbtc.com/articles/coinbase-drops-au10tix-after-third-party-customer-data-breach-dec-2026"
+      ],
+      [
+        "U.Today via TradingView",
+        "https://www.tradingview.com/news/u_today:8be2f6dcf094b:0-coinbase-dismisses-hack-rumors-as-vendor-breach-leaves-funds-unaffected/"
+      ]
+    ],
+    "zh": {
+      "title": "Coinbase 因資料外洩與身分驗證廠商 Au10tix 解約",
+      "sum": "Coinbase 於 12 月 18 日宣布與身分驗證廠商 Au10tix 解約，此前該廠商遭入侵，導致一小群 Coinbase 客戶的資料外洩。Coinbase 表示自身系統未遭入侵，客戶資金、社會安全號碼、付款資料與登入憑證均未外洩。這是 Coinbase 約兩個月內揭露的第二起廠商外洩事件，先前 10 月分析廠商 Amplitude 也曾發生類似事件。",
+      "lede": "Coinbase 於 12 月 18 日宣布與身分驗證廠商 Au10tix 解約，此前該廠商遭入侵，導致一小群客戶的資料外洩。Coinbase 表示自身系統未遭入侵，客戶資金、社會安全號碼、付款資料與登入憑證均未外洩。這是 Coinbase 約兩個月內揭露的第二起廠商外洩事件，而硬體錢包廠商 Ledger 與 Trezor 本月也各自通報了第三方資料事件。",
+      "body": [
+        "## Au10tix 發生了什麼事",
+        "以色列身分驗證公司 Au10tix 於 11 月 25 日偵測到系統遭未經授權存取，並於 12 月 5 日公開揭露，Decrypt 報導。根據 Protos 與 Decrypt 的報導，攻擊者利用透過其中一家客戶帳戶核發的合法驗證連結，結合平台漏洞，存取了少數客戶組織的資料。Au10tix 表示已在數小時內修補漏洞，並聘請獨立資安公司調查。Coinbase 於 12 月 18 日表示，已停止向 Au10tix 提供資料，將身分驗證轉移至另一家廠商，並採取額外措施保護仍存放於該廠商的客戶資料。",
+        "## 哪些資料安全，哪些仍未知",
+        "Coinbase 明確劃出未受影響的範圍：社會安全號碼、付款或銀行帳戶資料與登入憑證均未遭存取，客戶資金安全，PlainBTC 報導。Coinbase 與 Au10tix 均未公開說明受影響的客戶人數或確切外洩的資料欄位。Decrypt 指出，身分驗證公司通常處理政府核發的身分證件與客戶臉部照片，而 Au10tix 同時也是 X 的服務廠商。Coinbase 表示已直接聯繫所有可能受影響的客戶。",
+        "「我們嚴肅看待這類情況，對所有廠商都要求高標準的安全措施，無法維護客戶信任的廠商，我們不會繼續合作。」——Coinbase 聲明，經 Decrypt 報導，2026 年 12 月 18 日",
+        "## 不是單一事件，而是一種模式",
+        "對 Coinbase 而言，Au10tix 是約兩個月內揭露的第二起第三方廠商外洩事件，PlainBTC 報導。2026 年 10 月，Coinbase 證實分析廠商 Amplitude 遭入侵，導致一小部分客戶的聯絡資料外洩。更早之前，2025 年 5 月，Coinbase 揭露一起較大規模的內部事件：犯罪分子賄賂海外客服人員取得個人資料，影響近 7 萬名用戶，Decrypt 報導；Coinbase 拒絕支付 2,000 萬美元贖金，改以相同金額懸賞提供線索協助逮捕罪犯。",
+        "## 每家交易所背後的廠商風險",
+        "受監管的交易所依法必須驗證客戶身分，因此即使交易所自身系統完好無損，個人資料仍存放於外部廠商手中，PlainBTC 指出。外洩的聯絡或身分驗證資料常被用於針對性釣魚郵件、假冒客服電話與 SIM 卡交換攻擊。Coinbase 尚未公布替代廠商名稱，兩家公司也未說明受影響的客戶人數。"
+      ]
+    }
+  },
+  {
+    "id": "us-current-account-deficit-widens-ai-imports",
+    "cat": "Macro",
+    "date": "Dec 19, 2026",
+    "time": "20:00",
+    "author": "Dylan Foster",
+    "read": "2 min read",
+    "img": "assets/us-current-account-deficit-widens-ai-imports.svg",
+    "alt": "Container ships unloading at a US port at dusk",
+    "cover": "THE AI IMPORT BILL",
+    "sub": "Record imports widen the US deficit to $361 billion",
+    "title": "AI spending pushes the US current account deficit to $361.4 billion",
+    "sum": "The US current account deficit jumped 39% to $361.4 billion in the third quarter, the Bureau of Economic Analysis said on December 18, as aggressive AI spending pushed goods imports to a record $1.01 trillion. The gap equalled 4.4% of GDP, its highest since the first quarter of 2025, and came in well above the $320 billion economists polled by Reuters had forecast. The goods trade deficit alone widened to $392.2 billion and cut 3.21 percentage points from GDP growth, even as tariffs were meant to shrink it.",
+    "lede": "The US current account deficit widened 39% to $361.4 billion in the third quarter, the Bureau of Economic Analysis said on December 18, the largest shortfall since the first quarter of 2025. Aggressive spending on artificial intelligence pushed goods imports to a record $1.01 trillion while exports fell, and the gap came in well above the $320 billion economists polled by Reuters had expected. At 4.4% of gross domestic product, the deficit is now at its widest ratio since early 2025.",
+    "body": [
+      "## Record imports, falling exports",
+      "Goods imports jumped to a record high of $1.01 trillion in the third quarter, up from $935.2 billion in the second quarter, while exports of goods fell to $618.0 billion from $640.3 billion, Reuters reported. The goods trade deficit widened to $392.2 billion, the largest shortfall since the first quarter of 2025, from $294.8 billion in the second quarter, and it sliced 3.21 percentage points from GDP growth last quarter. Data for the April-June quarter was revised to show the shortfall at $260.0 billion instead of the previously estimated $246.0 billion.",
+      "## The AI bill behind the numbers",
+      "Aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high, Reuters reported, and resilient consumer spending also contributed to the import surge. The trade deficit has subtracted from GDP for four straight quarters, though the drag has been more than offset by robust domestic demand. The goods trade deficit has ballooned despite President Donald Trump's aggressive import tariffs, which he has defended as necessary to address the trade imbalance and rejuvenate the United States' manufacturing sector.",
+      "## The income side widened too",
+      "The primary income deficit widened to $26.4 billion last quarter, the largest since the third quarter of 2024, from $18.3 billion in the April-June quarter, Reuters reported. Primary income receipts rose to a record $423.6 billion from $415.1 billion in the prior quarter, while payments increased to an all-time high of $450.0 billion from $433.34 billion. The nation's net international investment position deteriorated slightly to a $23.18 trillion deficit at the end of the July-September quarter, from a $22.43 trillion gap in the second quarter, with assets of $47.27 trillion against liabilities of $70.45 trillion.",
+      "## Pressure carries into the fourth quarter",
+      "The current account is likely to remain under pressure as the trade deficit continued to deteriorate early in the fourth quarter, with AI-related imports the main driver, Reuters reported. The next read on the trade picture comes December 23, when the Bureau of Economic Analysis releases final third-quarter GDP alongside November core PCE."
+    ],
+    "tags": [
+      "Current Account",
+      "BEA",
+      "AI Spending",
+      "Trade Deficit"
+    ],
+    "sources": [
+      [
+        "Reuters",
+        "https://www.reuters.com/business/us-current-account-widens-sharply-third-quarter-ai-spending-boosts-imports-2026-12-18/"
+      ],
+      [
+        "AJOT",
+        "https://www.ajot.com/news/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports"
+      ],
+      [
+        "Markets Daily Digest",
+        "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
+      ]
+    ],
+    "zh": {
+      "title": "AI 支出推升美國經常帳赤字至 3,614 億美元",
+      "sum": "美國商務部經濟分析局於 12 月 18 日表示，美國第三季經常帳赤字擴大 39% 至 3,614 億美元，因企業積極投入 AI，商品進口衝上創紀錄的 1.01 兆美元。赤字相當於 GDP 的 4.4%，為 2025 年第一季以來最高，遠高於路透調查經濟學家預期的 3,200 億美元。商品貿易逆差單獨擴大至 3,922 億美元，拖累 GDP 成長 3.21 個百分點，儘管關稅原本旨在縮小逆差。",
+      "lede": "美國商務部經濟分析局於 12 月 18 日表示，美國第三季經常帳赤字擴大 39% 至 3,614 億美元，為 2025 年第一季以來最大缺口。企業積極投入人工智慧，使商品進口衝上創紀錄的 1.01 兆美元，出口則下滑，缺口遠高於路透調查經濟學家預期的 3,200 億美元。赤字相當於國內生產毛額的 4.4%，為 2025 年初以來最高占比。",
+      "body": [
+        "## 進口創新高，出口下滑",
+        "第三季商品進口躍升至創紀錄的 1.01 兆美元，高於第二季的 9,352 億美元，商品出口則由 6,403 億美元降至 6,180 億美元，路透報導。商品貿易逆差擴大至 3,922 億美元，為 2025 年第一季以來最大，高於第二季的 2,948 億美元，拖累上季 GDP 成長 3.21 個百分點。第二季赤字數據修正為 2,600 億美元，先前估計為 2,460 億美元。",
+        "## 數字背後的 AI 帳單",
+        "企業積極投入人工智慧，使商品進口衝上歷史新高，路透報導；具韌性的消費者支出也助長了進口激增。貿易逆差已連續四季拖累 GDP，不過強勁的國內需求已抵銷這項拖累。儘管川普總統祭出積極的進口關稅，並稱其為解決貿易失衡、振興美國製造業所必需，商品貿易逆差仍持續擴大。",
+        "## 所得帳也同步擴大",
+        "上季初次所得逆差擴大至 264 億美元，為 2024 年第三季以來最大，高於 4 至 6 月季度的 183 億美元，路透報導。初次所得收入升至創紀錄的 4,236 億美元，高於前一季的 4,151 億美元；支出則升至歷史新高 4,500 億美元，高於第二季的 4,333.4 億美元。美國 7 至 9 月底的淨國際投資部位小幅惡化至 23.18 兆美元逆差，第二季為 22.43 兆美元，資產 47.27 兆美元，負債 70.45 兆美元。",
+        "## 壓力延續至第四季",
+        "路透報導，貿易逆差在第四季初持續惡化，AI 相關進口是主要推手，經常帳可能持續承壓。下一個貿易數據觀察點在 12 月 23 日，屆時經濟分析局將公布第三季 GDP 終值與 11 月核心 PCE。"
+      ]
+    }
   }
 ]
